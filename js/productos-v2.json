@@ -1,6 +1,6 @@
 {
   "source": "Nexcom — API pública (sku = referencia)",
-  "count": 863,
+  "count": 865,
   "products": [
     {
       "id": "19182",
@@ -55,7 +55,7 @@
       "category": "Componentes",
       "subcategory": "Gabinetes / Case",
       "brand": "Corsair",
-      "price": 9400.0,
+      "price": 9800.0,
       "stock": true,
       "image": "img/catalogo/b98e9077678311cc0f2b.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/e5af54fe-5432-4874-a68d-b2fe13a718f4.png",
@@ -104,7 +104,7 @@
       "category": "Componentes",
       "subcategory": "Gabinetes / Case",
       "brand": "Corsair",
-      "price": 6800.0,
+      "price": 7100.0,
       "stock": true,
       "image": "img/catalogo/6dc47aa2f57e90717ae2.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/b2c0cbaa-e9fc-446b-95fc-68b1df3ff297.png",
@@ -149,8 +149,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 9,
-      "stockText": "9 disponibles",
+      "stockQuantity": 10,
+      "stockText": "10 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -335,8 +335,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 120,
-      "stockText": "120 disponibles",
+      "stockQuantity": 118,
+      "stockText": "118 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -721,8 +721,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 261,
-      "stockText": "261 disponibles",
+      "stockQuantity": 258,
+      "stockText": "258 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -1020,8 +1020,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 3,
-      "stockText": "3 disponibles",
+      "stockQuantity": 2,
+      "stockText": "2 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -1190,8 +1190,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 39,
-      "stockText": "39 disponibles",
+      "stockQuantity": 32,
+      "stockText": "32 disponibles",
       "model": "DTXG2/256GB",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1236,8 +1236,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "model": "DTXG2/64GB",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1282,8 +1282,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 26,
-      "stockText": "26 disponibles",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "model": "Data Traveler Exodia",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1328,8 +1328,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
+      "stockQuantity": 5,
+      "stockText": "5 disponibles",
       "model": "Data Traveler Exodia",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1512,8 +1512,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 114,
-      "stockText": "114 disponibles",
+      "stockQuantity": 112,
+      "stockText": "112 disponibles",
       "model": "DataTraveler Exodia",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1604,8 +1604,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 751,
-      "stockText": "751 disponibles",
+      "stockQuantity": 662,
+      "stockText": "662 disponibles",
       "model": "DataTraveler Exodia M",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1715,8 +1715,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 32,
-      "stockText": "32 disponibles",
+      "stockQuantity": 27,
+      "stockText": "27 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -1768,8 +1768,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 32,
-      "stockText": "32 disponibles",
+      "stockQuantity": 31,
+      "stockText": "31 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -1841,8 +1841,8 @@
       ],
       "collections": [],
       "sourceCategory": "Gaming",
-      "stockQuantity": 5,
-      "stockText": "5 disponibles",
+      "stockQuantity": 3,
+      "stockText": "3 disponibles",
       "model": "LS32H804UANXZA",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -2263,8 +2263,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Gaming",
-      "stockQuantity": 152,
-      "stockText": "152 disponibles",
+      "stockQuantity": 140,
+      "stockText": "140 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -2353,8 +2353,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 161,
-      "stockText": "161 disponibles",
+      "stockQuantity": 154,
+      "stockText": "154 disponibles",
       "model": "M100",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -2491,8 +2491,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 613,
-      "stockText": "613 disponibles",
+      "stockQuantity": 607,
+      "stockText": "607 disponibles",
       "model": "ARGOM 360",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -2953,8 +2953,8 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 107,
-      "stockText": "107 disponibles",
+      "stockQuantity": 106,
+      "stockText": "106 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -3340,8 +3340,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 19,
-      "stockText": "19 disponibles",
+      "stockQuantity": 17,
+      "stockText": "17 disponibles",
       "model": "KCK-265E",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -3386,8 +3386,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 81,
-      "stockText": "81 disponibles",
+      "stockQuantity": 29,
+      "stockText": "29 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -3478,8 +3478,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "model": "xtk-160e",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -3570,8 +3570,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 55,
-      "stockText": "55 disponibles",
+      "stockQuantity": 54,
+      "stockText": "54 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -3611,8 +3611,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 1375,
-      "stockText": "1375 disponibles",
+      "stockQuantity": 1352,
+      "stockText": "1352 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -3845,8 +3845,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 61,
-      "stockText": "61 disponibles",
+      "stockQuantity": 58,
+      "stockText": "58 disponibles",
       "model": "Mk370",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -3895,8 +3895,8 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 303,
-      "stockText": "303 disponibles",
+      "stockQuantity": 293,
+      "stockText": "293 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -3940,8 +3940,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 35,
-      "stockText": "35 disponibles",
+      "stockQuantity": 34,
+      "stockText": "34 disponibles",
       "model": "Mk370",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -3986,8 +3986,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 1306,
-      "stockText": "1306 disponibles",
+      "stockQuantity": 1276,
+      "stockText": "1276 disponibles",
       "model": "ARG-AC-1233R",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -4044,8 +4044,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 6,
-      "stockText": "6 disponibles",
+      "stockQuantity": 7,
+      "stockText": "7 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -4193,8 +4193,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 70,
-      "stockText": "70 disponibles",
+      "stockQuantity": 68,
+      "stockText": "68 disponibles",
       "model": "Expansion",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -4239,8 +4239,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 31,
-      "stockText": "31 disponibles",
+      "stockQuantity": 30,
+      "stockText": "30 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -4379,8 +4379,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 457,
-      "stockText": "457 disponibles",
+      "stockQuantity": 446,
+      "stockText": "446 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -4843,8 +4843,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 52,
-      "stockText": "52 disponibles",
+      "stockQuantity": 51,
+      "stockText": "51 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -5059,8 +5059,8 @@
       ],
       "collections": [],
       "sourceCategory": "Bocina",
-      "stockQuantity": 144,
-      "stockText": "144 disponibles",
+      "stockQuantity": 132,
+      "stockText": "132 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -5204,8 +5204,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 85,
-      "stockText": "85 disponibles",
+      "stockQuantity": 83,
+      "stockText": "83 disponibles",
       "model": "KCK-265S",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -5303,8 +5303,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 139,
-      "stockText": "139 disponibles",
+      "stockQuantity": 115,
+      "stockText": "115 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -5472,8 +5472,8 @@
       ],
       "collections": [],
       "sourceCategory": "Bocina",
-      "stockQuantity": 148,
-      "stockText": "148 disponibles",
+      "stockQuantity": 127,
+      "stockText": "127 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -5541,8 +5541,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 4,
-      "stockText": "4 disponibles",
+      "stockQuantity": 3,
+      "stockText": "3 disponibles",
       "model": "LS32H704EANXZA",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -5599,8 +5599,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 57,
-      "stockText": "57 disponibles",
+      "stockQuantity": 56,
+      "stockText": "56 disponibles",
       "model": "WD44PURZ",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -5695,8 +5695,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 26,
-      "stockText": "26 disponibles",
+      "stockQuantity": 25,
+      "stockText": "25 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -5854,8 +5854,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 23,
-      "stockText": "23 disponibles",
+      "stockQuantity": 19,
+      "stockText": "19 disponibles",
       "model": "AGI-9895",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -6055,7 +6055,7 @@
       "category": "Componentes",
       "subcategory": "Gabinetes / Case",
       "brand": "Corsair",
-      "price": 6300.0,
+      "price": 6600.0,
       "stock": true,
       "image": "img/catalogo/025717c97c694259b76a.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/e1a5243a-3fc1-464b-aafb-f5e9ce586741.png",
@@ -6100,8 +6100,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 34,
-      "stockText": "34 disponibles",
+      "stockQuantity": 33,
+      "stockText": "33 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -6206,8 +6206,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 50,
-      "stockText": "50 disponibles",
+      "stockQuantity": 49,
+      "stockText": "49 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -6251,8 +6251,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 34,
-      "stockText": "34 disponibles",
+      "stockQuantity": 26,
+      "stockText": "26 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -6329,7 +6329,7 @@
       "category": "Componentes",
       "subcategory": "Gabinetes / Case",
       "brand": "Corsair",
-      "price": 4500.0,
+      "price": 4700.0,
       "stock": true,
       "image": "img/catalogo/5b6d35485e0daae887ae.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/1b26fc42-2d1e-4cff-8afb-3112e88c8905.png",
@@ -6486,7 +6486,7 @@
       "subcategory": "Teclados",
       "brand": "Logitech",
       "price": 3500.0,
-      "stock": true,
+      "stock": false,
       "image": "img/catalogo/b6377576363e5960dd48.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/63934cd5-2aa4-4d4a-9716-02f1b1c35bca.png",
       "description": "<p>🔌 <strong>Conectividad:</strong> USB Wireless Receiver 2.4GHz y Bluetooth 5.1</p>\n<p>📶 <strong>Alcance:</strong> 10 metros</p>\n<p>🖐️ <strong>Característica:</strong> Reposa manos integrado</p>\n<p>🔋 <strong>Duración de batería:</strong> 36 meses</p>\n<p>💻 <strong>Compatibilidad:</strong> Windows y Mac OS 10.15 o posteriores</p>",
@@ -6518,9 +6518,10 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 3,
-      "stockText": "3 disponibles",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
+      "stockQuantity": 0,
+      "stockText": "Agotado",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "20284",
@@ -6659,8 +6660,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 17,
-      "stockText": "17 disponibles",
+      "stockQuantity": 15,
+      "stockText": "15 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -6869,8 +6870,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 13,
-      "stockText": "13 disponibles",
+      "stockQuantity": 11,
+      "stockText": "11 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -7114,7 +7115,7 @@
       "category": "Audio y Video",
       "subcategory": "Audífonos",
       "brand": "Logitech",
-      "price": 3300.0,
+      "price": 3600.0,
       "stock": true,
       "image": "img/catalogo/e7b15330f770f6792a2b.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/463fc39b-3eaf-49b6-8f9c-4f5545e49c5b.png",
@@ -7259,8 +7260,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 306,
-      "stockText": "306 disponibles",
+      "stockQuantity": 302,
+      "stockText": "302 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -7271,7 +7272,7 @@
       "category": "Periféricos",
       "subcategory": "Controles de juego",
       "brand": "MSI",
-      "price": 3600.0,
+      "price": 3900.0,
       "stock": true,
       "image": "img/catalogo/7c3f6ca64077972a5176.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/d0293208-5781-4b08-98f1-5d5c07c1c353.png",
@@ -7367,8 +7368,8 @@
       ],
       "collections": [],
       "sourceCategory": "",
-      "stockQuantity": 208,
-      "stockText": "208 disponibles",
+      "stockQuantity": 202,
+      "stockText": "202 disponibles",
       "model": "Exodia DTXM",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -7433,8 +7434,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -7446,7 +7447,7 @@
       "subcategory": "De escritorio",
       "brand": "Lenovo",
       "price": 7700.0,
-      "stock": false,
+      "stock": true,
       "image": "img/catalogo/0863ecb7c84051d67b98.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/cda8e927-b84c-4a83-a826-261a54e73a3c.png",
       "description": "<p>🖥️ <strong>Tamaño de pantalla:</strong> 24″</p>\n<p>🎯 <strong>Resolución:</strong> Full HD (1920 x 1080)</p>\n<p>📐 <strong>Relación de aspecto:</strong> 16:9</p>\n<p>📱 <strong>Tecnología de panel:</strong> IPS</p>\n<p>🎨 <strong>Colores de pantalla:</strong> 16.7 millones</p>\n<p>☀️ <strong>Brillo:</strong> 300 nits</p>\n<p>⚡ <strong>Tiempo de respuesta:</strong> 4 ms</p>\n<p>🔄 <strong>Tasa de refresco:</strong> 100 Hz</p>\n<p>🔌 <strong>Conectividad:</strong> HDMI, VGA</p>\n<p>🛡️ <strong>Tratamiento de pantalla:</strong> Antirreflejo</p>\n<p>📊 <strong>Relación de contraste:</strong> 1500:1</p>\n<p>🏗️ <strong>Ajuste de base:</strong> Inclinación</p>\n<p>🔲 <strong>Montaje VESA:</strong> 100 x 100 mm</p>",
@@ -7510,10 +7511,9 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 0,
-      "stockText": "Agotado",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
-      "sourceUnavailable": true
+      "stockQuantity": 2,
+      "stockText": "2 disponibles",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
       "id": "21462",
@@ -7683,7 +7683,7 @@
       "category": "Componentes",
       "subcategory": "Fuentes de poder",
       "brand": "Corsair",
-      "price": 4000.0,
+      "price": 4400.0,
       "stock": true,
       "image": "img/catalogo/524392d8b12cddb8a80c.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/d9a3b872-bf33-4fa6-a674-406996999365.png",
@@ -7867,8 +7867,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 16,
-      "stockText": "16 disponibles",
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
       "model": "M170",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -7913,8 +7913,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 100,
-      "stockText": "100 disponibles",
+      "stockQuantity": 99,
+      "stockText": "99 disponibles",
       "model": "M170",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -8190,8 +8190,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Gaming",
-      "stockQuantity": 14,
-      "stockText": "14 disponibles",
+      "stockQuantity": 13,
+      "stockText": "13 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -8413,8 +8413,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 142,
-      "stockText": "142 disponibles",
+      "stockQuantity": 137,
+      "stockText": "137 disponibles",
       "model": "AC260KLX01",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -8911,8 +8911,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 164,
-      "stockText": "164 disponibles",
+      "stockQuantity": 153,
+      "stockText": "153 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9065,8 +9065,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 31,
-      "stockText": "31 disponibles",
+      "stockQuantity": 19,
+      "stockText": "19 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9228,8 +9228,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 15,
-      "stockText": "15 disponibles",
+      "stockQuantity": 14,
+      "stockText": "14 disponibles",
       "model": "SXS2000/1000G",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -9274,8 +9274,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 27,
-      "stockText": "27 disponibles",
+      "stockQuantity": 4,
+      "stockText": "4 disponibles",
       "model": "XTM-185",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -9389,8 +9389,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 36,
-      "stockText": "36 disponibles",
+      "stockQuantity": 28,
+      "stockText": "28 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9587,8 +9587,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 188,
-      "stockText": "188 disponibles",
+      "stockQuantity": 185,
+      "stockText": "185 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9632,8 +9632,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 26,
-      "stockText": "26 disponibles",
+      "stockQuantity": 23,
+      "stockText": "23 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9677,8 +9677,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 6,
-      "stockText": "6 disponibles",
+      "stockQuantity": 2,
+      "stockText": "2 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9722,8 +9722,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 30,
-      "stockText": "30 disponibles",
+      "stockQuantity": 25,
+      "stockText": "25 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9866,8 +9866,8 @@
       ],
       "collections": [],
       "sourceCategory": "Abanico Para Cpu",
-      "stockQuantity": 31,
-      "stockText": "31 disponibles",
+      "stockQuantity": 29,
+      "stockText": "29 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9911,8 +9911,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 570,
-      "stockText": "570 disponibles",
+      "stockQuantity": 531,
+      "stockText": "531 disponibles",
       "model": "M170",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -10650,8 +10650,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 74,
-      "stockText": "74 disponibles",
+      "stockQuantity": 69,
+      "stockText": "69 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -10695,8 +10695,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 128,
-      "stockText": "128 disponibles",
+      "stockQuantity": 122,
+      "stockText": "122 disponibles",
       "model": "920-007901",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -10825,8 +10825,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Teclados",
-      "stockQuantity": 33,
-      "stockText": "33 disponibles",
+      "stockQuantity": 28,
+      "stockText": "28 disponibles",
       "model": "Forge GK110",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -11836,8 +11836,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 52,
-      "stockText": "52 disponibles",
+      "stockQuantity": 51,
+      "stockText": "51 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -12131,8 +12131,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 71,
-      "stockText": "71 disponibles",
+      "stockQuantity": 68,
+      "stockText": "68 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -12176,8 +12176,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 107,
-      "stockText": "107 disponibles",
+      "stockQuantity": 105,
+      "stockText": "105 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -12447,7 +12447,7 @@
       "subcategory": "Gabinetes / Case",
       "brand": "Antec",
       "price": 7700.0,
-      "stock": true,
+      "stock": false,
       "image": "img/catalogo/483432c17f409f2aceb8.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/076b3264-86a5-4bbb-96af-f00c9065229d.png",
       "description": "<p>🖥️ <strong>Tipo y aplicación:</strong><br>🎮 Gabinete gamer Mid-Tower de la serie Constellation<br>🖥️ Compatible con placas base E-ATX, ATX, Micro-ATX e ITX</p>\n<p>🎨 <strong>Diseño y materiales:</strong><br>⚪ Color blanco con acabado moderno<br>🪟 Panel frontal curvo y lateral en vidrio templado para vista panorámica de 270°<br>🧩 Diseño de doble cámara para mejor gestión de cables y refrigeración óptima</p>\n<p>🌀 <strong>Ventilación y refrigeración:</strong><br>🌬️ 2 ventiladores ARGB de 140 mm preinstalados en el costado<br>❄️ Soporta disipador de CPU de hasta 175 mm<br>🎮 Espacio disponible para GPU de hasta 440 mm<br>🔄 Filtros de polvo removibles en parte superior, inferior y lateral</p>\n<p>📡 <strong>Conectividad y puertos:</strong><br>🔌 2 × USB 3.0 frontales<br>⚡ 1 × USB Tipo-C<br>🎧 1 × puerto de audio HD</p>\n<p>🧩 <strong>Acceso y mantenimiento:</strong><br>📦 Gestión de cables con 90 mm en cámara trasera<br>📀 Espacio para 4 unidades de 3.5″ y 5 de 2.5″<br>⚡ Fuente de poder ATX de hasta 240 mm</p>\n<p>📏 <strong>Dimensiones y peso:</strong><br>📐 Chasis Mid-Tower amplio y bien estructurado</p>",
@@ -12483,9 +12483,10 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 3,
-      "stockText": "3 disponibles",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
+      "stockQuantity": 0,
+      "stockText": "Agotado",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "29173",
@@ -12668,7 +12669,7 @@
       "category": "Audio y Video",
       "subcategory": "Audífonos",
       "brand": "Logitech",
-      "price": 3300.0,
+      "price": 3600.0,
       "stock": true,
       "image": "img/catalogo/5592875c9ae2301e454a.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/6f782165-336b-4e20-9bc9-54dadceba007.png",
@@ -12874,7 +12875,7 @@
       "category": "Componentes",
       "subcategory": "Gabinetes / Case",
       "brand": "MSI",
-      "price": 6000.0,
+      "price": 6300.0,
       "stock": true,
       "image": "img/catalogo/669ba771c40c768b7a4a.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/431753b2-aba0-4855-92db-c9c8e61f36bb.png",
@@ -12910,8 +12911,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 19,
-      "stockText": "19 disponibles",
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -12955,8 +12956,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 106,
-      "stockText": "106 disponibles",
+      "stockQuantity": 101,
+      "stockText": "101 disponibles",
       "model": "M190",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -13070,8 +13071,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 48,
-      "stockText": "48 disponibles",
+      "stockQuantity": 47,
+      "stockText": "47 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -13549,8 +13550,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 86,
-      "stockText": "86 disponibles",
+      "stockQuantity": 84,
+      "stockText": "84 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -13683,8 +13684,8 @@
       ],
       "collections": [],
       "sourceCategory": "Audifono Con Microfono",
-      "stockQuantity": 13,
-      "stockText": "13 disponibles",
+      "stockQuantity": 5,
+      "stockText": "5 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -14378,8 +14379,8 @@
       ],
       "collections": [],
       "sourceCategory": "Bocina",
-      "stockQuantity": 16,
-      "stockText": "16 disponibles",
+      "stockQuantity": 14,
+      "stockText": "14 disponibles",
       "model": "Z313",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -14424,8 +14425,8 @@
       ],
       "collections": [],
       "sourceCategory": "Media Cd & Dvd",
-      "stockQuantity": 515,
-      "stockText": "515 disponibles",
+      "stockQuantity": 514,
+      "stockText": "514 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -14846,8 +14847,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 146,
-      "stockText": "146 disponibles",
+      "stockQuantity": 145,
+      "stockText": "145 disponibles",
       "model": "Data Traveler Kyson G1",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -15148,7 +15149,7 @@
       "category": "Audio y Video",
       "subcategory": "Audífonos",
       "brand": "MSI",
-      "price": 5200.0,
+      "price": 5700.0,
       "stock": true,
       "image": "img/catalogo/ff403d30b4cec252a731.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/50d214d3-5b8a-432b-814a-caee222b5904.png",
@@ -15219,7 +15220,7 @@
       "category": "Audio y Video",
       "subcategory": "Audífonos",
       "brand": "MSI",
-      "price": 5200.0,
+      "price": 5700.0,
       "stock": true,
       "image": "img/catalogo/dcc005137aa2d79213e1.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/1d1f4d06-919e-46b5-8519-d94dd853d23c.png",
@@ -15360,7 +15361,7 @@
       "category": "Componentes",
       "subcategory": "Fuentes de poder",
       "brand": "MSI",
-      "price": 2900.0,
+      "price": 3200.0,
       "stock": true,
       "image": "img/catalogo/1bb68037aede8dffebc1.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/36206b30-531f-4200-b8a4-88e620a2dc8d.png",
@@ -15577,8 +15578,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 97,
-      "stockText": "97 disponibles",
+      "stockQuantity": 95,
+      "stockText": "95 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -15770,8 +15771,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 10,
+      "stockText": "10 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -15957,7 +15958,7 @@
       "subcategory": "Teclados",
       "brand": "Logitech",
       "price": 3400.0,
-      "stock": true,
+      "stock": false,
       "image": "img/catalogo/b6377576363e5960dd48.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/eae82514-d5d5-4386-98ae-60bce017e80a.png",
       "description": "<p>🔗 <strong>Conectividad:</strong> Bluetooth® de bajo consumo (Bluetooth 5.1) o receptor USB Logi Bolt<br>📡 <strong>Alcance inalámbrico:</strong> 10 metros<br>🔋 <strong>Duración de batería:</strong> 36 meses<br>💡 <strong>Indicadores luminosos:</strong> bloqueo de mayúsculas, tecla de conexión y estado de baterías<br>🖥️ <strong>Compatibilidad software:</strong> Logi Options+ en Windows y macOS<br>♻️ <strong>Material reciclado (grafito):</strong> 28% posconsumo<br>♻️ <strong>Material reciclado (blanco crudo):</strong> 21% posconsumo</p>",
@@ -15997,9 +15998,10 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
+      "stockQuantity": 0,
+      "stockText": "Agotado",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "21207",
@@ -16186,8 +16188,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 17,
-      "stockText": "17 disponibles",
+      "stockQuantity": 16,
+      "stockText": "16 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -16500,7 +16502,7 @@
       "category": "Monitores",
       "subcategory": "Portátiles",
       "brand": "AOC",
-      "price": 5400.0,
+      "price": 5900.0,
       "stock": true,
       "image": "img/catalogo/2588108a0c9c121eb48d.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/c4ab6ee6-f836-4e0f-a543-231d95055a8b.png",
@@ -16715,8 +16717,8 @@
       ],
       "collections": [],
       "sourceCategory": "Laptop",
-      "stockQuantity": 26,
-      "stockText": "26 disponibles",
+      "stockQuantity": 25,
+      "stockText": "25 disponibles",
       "model": "HP ProBook 4 G2i",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -16944,8 +16946,8 @@
       ],
       "collections": [],
       "sourceCategory": "Laptop",
-      "stockQuantity": 8,
-      "stockText": "8 disponibles",
+      "stockQuantity": 7,
+      "stockText": "7 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -16956,7 +16958,7 @@
       "category": "Componentes",
       "subcategory": "Fuentes de poder",
       "brand": "Corsair",
-      "price": 5200.0,
+      "price": 5700.0,
       "stock": true,
       "image": "img/catalogo/7eac10007040384cc48e.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/6d906fc4-0ef1-4298-bdc4-90c27993aca1.png",
@@ -17788,8 +17790,8 @@
       ],
       "collections": [],
       "sourceCategory": "Abanico Para Cpu",
-      "stockQuantity": 4,
-      "stockText": "4 disponibles",
+      "stockQuantity": 7,
+      "stockText": "7 disponibles",
       "model": "MAG COREFROZR AA13",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -17802,7 +17804,7 @@
       "subcategory": "Portátiles",
       "brand": "Lenovo",
       "price": 98700.0,
-      "stock": false,
+      "stock": true,
       "image": "img/catalogo/aa4aa60003f40b392d7f.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/01fdd93f-871b-47ea-ad84-06eadb34abdf.png",
       "description": "<p>💻 <strong>Marca:</strong> Lenovo</p>\n<p>💻 <strong>Modelo:</strong> ThinkPad T14 G5</p>\n<p>🧠 <strong>Procesador:</strong> Core Ultra 5</p>\n<p>💾 <strong>Memoria RAM:</strong> 16GB</p>\n<p>💽 <strong>Almacenamiento:</strong> 512GB SSD</p>\n<p>⚙️ <strong>Sistema Operativo:</strong> Windows 11 Pro</p>\n<p>🛡️ <strong>Garantia:</strong> 3 años</p>",
@@ -17838,11 +17840,10 @@
       ],
       "collections": [],
       "sourceCategory": "Laptop",
-      "stockQuantity": 0,
-      "stockText": "Agotado",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "model": "ThinkPad T14 G5",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
-      "sourceUnavailable": true
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
       "id": "8068",
@@ -17852,7 +17853,7 @@
       "category": "Componentes",
       "subcategory": "Fuentes de poder",
       "brand": "Corsair",
-      "price": 4300.0,
+      "price": 4700.0,
       "stock": true,
       "image": "img/catalogo/62e95010950fb22a2e89.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/79ffa750-52be-46d0-84b7-f277f9d2481e.png",
@@ -18164,8 +18165,8 @@
       ],
       "collections": [],
       "sourceCategory": "Abanico Para Cpu",
-      "stockQuantity": 31,
-      "stockText": "31 disponibles",
+      "stockQuantity": 29,
+      "stockText": "29 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -18258,8 +18259,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 13,
-      "stockText": "13 disponibles",
+      "stockQuantity": 8,
+      "stockText": "8 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -18494,8 +18495,8 @@
       ],
       "collections": [],
       "sourceCategory": "Accesorios De Computadoras",
-      "stockQuantity": 33,
-      "stockText": "33 disponibles",
+      "stockQuantity": 30,
+      "stockText": "30 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -18560,7 +18561,7 @@
       "category": "Componentes",
       "subcategory": "Refrigeración",
       "brand": "Corsair",
-      "price": 3200.0,
+      "price": 3300.0,
       "stock": true,
       "image": "img/catalogo/1f88ed936e9112389229.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/840226d6-8b2e-4531-9f62-6b50e58c2727.png",
@@ -18710,7 +18711,7 @@
       "category": "Componentes",
       "subcategory": "Fuentes de poder",
       "brand": "MSI",
-      "price": 4800.0,
+      "price": 5300.0,
       "stock": true,
       "image": "img/catalogo/57e83ce9af902acbc15f.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/aa3e919e-7c3b-49fb-a052-2c6db9f577fe.png",
@@ -18915,8 +18916,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 123,
-      "stockText": "123 disponibles",
+      "stockQuantity": 120,
+      "stockText": "120 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -18964,8 +18965,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 22,
-      "stockText": "22 disponibles",
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
       "model": "MHC201",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -19575,7 +19576,7 @@
       "category": "Componentes",
       "subcategory": "Refrigeración",
       "brand": "Corsair",
-      "price": 2300.0,
+      "price": 2400.0,
       "stock": true,
       "image": "img/catalogo/38c397eaa48da5ba4406.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/0c6e3dbf-a2b2-4fdd-921a-0cc554aefa6e.png",
@@ -19796,8 +19797,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 144,
-      "stockText": "144 disponibles",
+      "stockQuantity": 143,
+      "stockText": "143 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -19853,8 +19854,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 65,
-      "stockText": "65 disponibles",
+      "stockQuantity": 59,
+      "stockText": "59 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -19949,8 +19950,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Gaming",
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -20050,8 +20051,8 @@
       ],
       "collections": [],
       "sourceCategory": "Perifericos>pc",
-      "stockQuantity": 577,
-      "stockText": "577 disponibles",
+      "stockQuantity": 575,
+      "stockText": "575 disponibles",
       "model": "AGI-6845",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -20228,8 +20229,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 30,
-      "stockText": "30 disponibles",
+      "stockQuantity": 29,
+      "stockText": "29 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -20301,7 +20302,7 @@
       "subcategory": "De escritorio",
       "brand": "AOC",
       "price": 5700.0,
-      "stock": false,
+      "stock": true,
       "image": "img/catalogo/b366387685034e9c40a3.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/6bd95130-a57b-4e9e-b39e-4a7c87495032.png",
       "description": "<p>🖥️ <strong>Marca:</strong> AOC<br>📐 <strong>Tamaño de pantalla:</strong> 22 pulgadas (21.5”)<br>🔍 <strong>Resolución:</strong> FHD 1920 × 1080<br>⚡ <strong>Frecuencia de actualización:</strong> 120 Hz<br>💡 <strong>Tecnología de pantalla:</strong> LED<br>🔌 <strong>Conectividad:</strong> HDMI y VGA<br>🧱 <strong>Compatibilidad VESA:</strong> Sí<br>🎚️ <strong>Ajuste de inclinación:</strong> Sí<br>👁️ <strong>Tecnología sin parpadeo:</strong> Sí<br>🌙 <strong>Luz azul baja:</strong> Sí<br>🌈 <strong>Adaptabilidad HDR:</strong> Sí</p>",
@@ -20357,10 +20358,9 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 0,
-      "stockText": "Agotado",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
-      "sourceUnavailable": true
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
       "id": "12316",
@@ -20835,8 +20835,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 52,
-      "stockText": "52 disponibles",
+      "stockQuantity": 49,
+      "stockText": "49 disponibles",
       "model": "S30B (LS32B300NWNXGO)",
       "specificationsUpdated": "2026-10-24T13:52:58+00:00"
     },
@@ -21034,8 +21034,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 22,
-      "stockText": "22 disponibles",
+      "stockQuantity": 18,
+      "stockText": "18 disponibles",
       "model": "C32G3E",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -21157,8 +21157,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 45,
-      "stockText": "45 disponibles",
+      "stockQuantity": 44,
+      "stockText": "44 disponibles",
       "model": "Forge GK320 Combo Red US",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -21216,7 +21216,7 @@
       "subcategory": "De escritorio",
       "brand": "MSI",
       "price": 9900.0,
-      "stock": true,
+      "stock": false,
       "image": "img/catalogo/b03678354fe3e0a75083.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/e534d716-67f3-4de1-a49d-d5c34223c0ef.png",
       "description": "<p>🖥️ <strong>Pantalla:</strong> 27 pulgadas IPS</p>\n<p>🎯 <strong>Resolución:</strong> Full HD</p>\n<p>⚡ <strong>Frecuencia:</strong> 144Hz</p>\n<p>🔌 <strong>Entradas:</strong> 1x HDMI 2.0, 1x DisplayPort 1.2a, 1x D-Sub (VGA)</p>\n<p>⏱️ <strong>Tiempo de respuesta:</strong> 1ms (MPRT) / 4ms (GTG)</p>\n<p>🖥️ <strong>Tecnología:</strong> Adaptive-Sync, HDR Ready</p>\n<p>🔊 <strong>Audio:</strong> Altavoces integrados, jack de audio</p>\n<p>🛠️ <strong>Soporte:</strong> Ergonómico ajustable</p>\n<p>🛡️ <strong>Acabado:</strong> Anti-glare</p>\n<p>🎨 <strong>Color:</strong> Negro</p>",
@@ -21268,9 +21268,10 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
+      "stockQuantity": 0,
+      "stockText": "Agotado",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "21374",
@@ -21344,7 +21345,7 @@
       "category": "Componentes",
       "subcategory": "Fuentes de poder",
       "brand": "MSI",
-      "price": 4100.0,
+      "price": 4500.0,
       "stock": true,
       "image": "img/catalogo/18b73bae04131acf7290.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/aaf57eba-d215-430c-a91a-a70df2db6279.png",
@@ -21502,7 +21503,7 @@
       "subcategory": "Fuentes de poder",
       "brand": "MSI",
       "price": 2800.0,
-      "stock": true,
+      "stock": false,
       "image": "img/catalogo/6d8e9720ba7158ec5715.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/105af198-f7bc-4c87-816e-ab2b7ada1ac1.png",
       "description": "<p>🏷️ <strong>Marca:</strong> MSI</p>\n<p>🆔 <strong>Modelo:</strong> MAG A600DN II</p>\n<p>⚡ <strong>Potencia:</strong> 600W</p>\n<p>🎖️ <strong>Certificación:</strong> 80 Plus</p>\n<p>🔌 <strong>Tipo de cableado:</strong> No modular</p>\n<p>🔢 <strong>SKU:</strong> 111329</p>",
@@ -21538,10 +21539,11 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 0,
+      "stockText": "Agotado",
       "model": "MAG A600DN II",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "30204",
@@ -21598,8 +21600,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 39,
-      "stockText": "39 disponibles",
+      "stockQuantity": 35,
+      "stockText": "35 disponibles",
       "model": "C27G2",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -21666,8 +21668,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 16,
-      "stockText": "16 disponibles",
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -22327,8 +22329,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Gaming",
-      "stockQuantity": 153,
-      "stockText": "153 disponibles",
+      "stockQuantity": 122,
+      "stockText": "122 disponibles",
       "model": "LS24D366GANXZ",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -22407,8 +22409,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Gaming",
-      "stockQuantity": 33,
-      "stockText": "33 disponibles",
+      "stockQuantity": 31,
+      "stockText": "31 disponibles",
       "model": "LS27D366GANXZA",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -22475,7 +22477,7 @@
       "category": "Periféricos",
       "subcategory": "Otros accesorios",
       "brand": "MSI",
-      "price": 4200.0,
+      "price": 4600.0,
       "stock": true,
       "image": "img/catalogo/bc1a6b7d3fd2e0d8174a.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/73fd0aec-f0f2-4158-a1f4-d0d1fa8b68be.png",
@@ -22715,8 +22717,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 24,
-      "stockText": "24 disponibles",
+      "stockQuantity": 18,
+      "stockText": "18 disponibles",
       "model": "G242L E14",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -23156,8 +23158,8 @@
       ],
       "collections": [],
       "sourceCategory": "Television",
-      "stockQuantity": 56,
-      "stockText": "56 disponibles",
+      "stockQuantity": 55,
+      "stockText": "55 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -23335,7 +23337,7 @@
       "category": "Periféricos",
       "subcategory": "Controles de juego",
       "brand": "MSI",
-      "price": 3600.0,
+      "price": 3900.0,
       "stock": true,
       "image": "img/catalogo/96ac581ae853244dda9c.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/b5caa605-65b0-4a00-ad45-e7daa6c11c4b.png",
@@ -23654,8 +23656,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 95,
-      "stockText": "95 disponibles",
+      "stockQuantity": 94,
+      "stockText": "94 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -23845,7 +23847,7 @@
       "subcategory": "Otros productos",
       "brand": "Samsung",
       "price": 15200.0,
-      "stock": true,
+      "stock": false,
       "image": "img/catalogo/c017d6bd3234be772731.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/77268062-e44b-4256-84e7-4fbc7ff3c0e2.png",
       "description": "<p>📱 <strong>Pantalla:</strong> 8.7 pulgadas</p>\n<p>💾 <strong>Memoria RAM:</strong> 8GB</p>\n<p>💽 <strong>Almacenamiento:</strong> 128GB</p>\n<p>📷 <strong>Cámara:</strong> 8.0 MP</p>\n<p>📡 <strong>Conectividad:</strong> Wi-Fi, Bluetooth</p>\n<p>⚙️ <strong>Sistema operativo:</strong> Android</p>\n<p>🔌 <strong>Incluye:</strong> Cable tipo C</p>\n<p>⚖️ <strong>Peso:</strong> 337 gramos</p>\n<p>🎨 <strong>Color:</strong> Gris</p>",
@@ -23893,9 +23895,10 @@
       ],
       "collections": [],
       "sourceCategory": "Tablet Y Accesorios",
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
+      "stockQuantity": 0,
+      "stockText": "Agotado",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "900000109636",
@@ -24030,8 +24033,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 44,
-      "stockText": "44 disponibles",
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
       "model": "Forge GK110 Combo US",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -24374,8 +24377,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 16,
-      "stockText": "16 disponibles",
+      "stockQuantity": 14,
+      "stockText": "14 disponibles",
       "model": "CQ27G4H",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -24634,8 +24637,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 56,
-      "stockText": "56 disponibles",
+      "stockQuantity": 55,
+      "stockText": "55 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -24974,8 +24977,8 @@
       ],
       "collections": [],
       "sourceCategory": "Audifono Con Microfono",
-      "stockQuantity": 847,
-      "stockText": "847 disponibles",
+      "stockQuantity": 763,
+      "stockText": "763 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -25027,8 +25030,8 @@
       ],
       "collections": [],
       "sourceCategory": "Perifericos>pc",
-      "stockQuantity": 347,
-      "stockText": "347 disponibles",
+      "stockQuantity": 345,
+      "stockText": "345 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -25170,8 +25173,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 389,
-      "stockText": "389 disponibles",
+      "stockQuantity": 386,
+      "stockText": "386 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -25388,8 +25391,8 @@
       ],
       "collections": [],
       "sourceCategory": "Electros",
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 18,
+      "stockText": "18 disponibles",
       "model": "TM30",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -25434,8 +25437,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 65,
-      "stockText": "65 disponibles",
+      "stockQuantity": 58,
+      "stockText": "58 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -26044,8 +26047,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 9,
-      "stockText": "9 disponibles",
+      "stockQuantity": 10,
+      "stockText": "10 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -26510,7 +26513,7 @@
       "subcategory": "Audífonos",
       "brand": "JBL",
       "price": 1000.0,
-      "stock": false,
+      "stock": true,
       "image": "img/catalogo/41c4c0f080624967a29a.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/79dcbb2e-29cd-4858-b016-52bd66ce65ee.png",
       "description": "<p>🎧 <strong>Tipo:</strong> Audifonos intrauditivos</p>\n<p>🎤 <strong>Microfono:</strong> Integrado</p>\n<p>🎛️ <strong>Control remoto:</strong> 3 botones</p>\n<p>🔌 <strong>Conexion:</strong> USB-C</p>\n<p>🎨 <strong>Color:</strong> Negro</p>",
@@ -26542,10 +26545,9 @@
       ],
       "collections": [],
       "sourceCategory": "Audifono Con Microfono",
-      "stockQuantity": 0,
-      "stockText": "Agotado",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
-      "sourceUnavailable": true
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
       "id": "90000097015",
@@ -26878,8 +26880,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Gaming",
-      "stockQuantity": 3,
-      "stockText": "3 disponibles",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -27296,8 +27298,8 @@
       ],
       "collections": [],
       "sourceCategory": "Bocina",
-      "stockQuantity": 12,
-      "stockText": "12 disponibles",
+      "stockQuantity": 11,
+      "stockText": "11 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -27547,7 +27549,7 @@
       "category": "Componentes",
       "subcategory": "Gabinetes / Case",
       "brand": "Corsair",
-      "price": 5600.0,
+      "price": 5800.0,
       "stock": true,
       "image": "img/catalogo/1a4cb1f6ad35d25e8477.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/977f060f-1dae-4488-995c-abfa1c876206.png",
@@ -27687,8 +27689,8 @@
       ],
       "collections": [],
       "sourceCategory": "Bocina",
-      "stockQuantity": 7,
-      "stockText": "7 disponibles",
+      "stockQuantity": 6,
+      "stockText": "6 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -28377,7 +28379,7 @@
       "category": "Audio y Video",
       "subcategory": "Audífonos",
       "brand": "Corsair",
-      "price": 3900.0,
+      "price": 4300.0,
       "stock": true,
       "image": "img/catalogo/396bb19d6fa26c8db72d.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/55b287fc-e326-48fe-a3f2-71e25168f067.png",
@@ -28428,8 +28430,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Audifono Con Microfono",
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
+      "stockQuantity": 2,
+      "stockText": "2 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -28440,7 +28442,7 @@
       "category": "Audio y Video",
       "subcategory": "Audífonos",
       "brand": "Corsair",
-      "price": 3900.0,
+      "price": 4300.0,
       "stock": true,
       "image": "img/catalogo/c90cc895b89e81ed80db.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/97270926-3005-4414-a8f9-0fdcab9e28de.png",
@@ -29066,7 +29068,7 @@
       "category": "Audio y Video",
       "subcategory": "Audífonos",
       "brand": "JBL",
-      "price": 2000.0,
+      "price": 2200.0,
       "stock": true,
       "image": "img/catalogo/0463eca50ad2f3654e04.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/pna.png",
@@ -29635,7 +29637,7 @@
       "name": "Monitor Gamer 27″ AOC 27G50F Full HD 260Hz G-Sync Freesync",
       "spec": "Monitor gamer AOC 27G50F con pantalla LCD de 27″ y resolución Full HD. Soporta G-Sync y FreeSync con frecuencia de 260Hz.",
       "price": 10500.0,
-      "stock": false,
+      "stock": true,
       "specifications": [
         {
           "label": "Tamaño de pantalla",
@@ -29684,10 +29686,9 @@
       "subcategory": "De escritorio",
       "description": "<p>🖥️ <strong>Tamaño de pantalla:</strong> 27 pulgadas</p>\n<p>📺 <strong>Tipo de pantalla:</strong> LCD</p>\n<p>🎯 <strong>Resolución:</strong> 1920 x 1080 Full HD</p>\n<p>⚡ <strong>Frecuencia de actualización:</strong> 260 Hz</p>\n<p>🔄 <strong>Tecnologías:</strong> G-Sync, FreeSync</p>\n<p>🔌 <strong>Entradas:</strong> HDMI, DisplayPort</p>\n<p>🎨 <strong>Color:</strong> Negro</p>\n<p>🌈 <strong>HDR:</strong> High Dynamic Range</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/05/bd654487-38bc-448f-a8f5-4abd4ea32bf8.png",
-      "stockQuantity": 0,
-      "stockText": "Agotado",
-      "specificationsUpdated": "2026-10-21T14:55:09+00:00",
-      "sourceUnavailable": true
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
+      "specificationsUpdated": "2026-10-21T14:55:09+00:00"
     },
     {
       "id": "80000088700",
@@ -30119,7 +30120,7 @@
       "name": "Regleta Agiler 120V 15Amp 6 Salidas Cable 1.8M 1800W Power On Off",
       "spec": "Regleta 6 Salidas 120v 15amp 1800w Con Cable 1.8m Y Proteccion Sobrecarga",
       "price": 1200.0,
-      "stock": false,
+      "stock": true,
       "specifications": [
         {
           "label": "Voltaje",
@@ -30158,8 +30159,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104834/"
       ],
-      "stockQuantity": 0,
-      "stockText": "Agotado",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "image": "img/catalogo/6237c0f1832ae7380967.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -30168,8 +30169,7 @@
       "subcategory": "Otros accesorios",
       "description": "<p>🔌 <strong>Voltaje:</strong> 120V</p>\n<p>⚡ <strong>Corriente:</strong> 15AMP</p>\n<p>🔋 <strong>Potencia:</strong> 1800W</p>\n<p>🔌 <strong>Salidas:</strong> 6</p>\n<p>📏 <strong>Longitud Cable:</strong> 1.8 metros (6 pies)</p>\n<p>🔄 <strong>Interruptor:</strong> Power On/Off</p>\n<p>🛡️ <strong>Protección:</strong> Sobrecarga</p>\n<p>🔌 <strong>Calibre Cable:</strong> 16AWG</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/05/674cd1e4-8135-4678-8b93-27baa51c87ac.png",
-      "specificationsUpdated": "2026-10-25T14:09:03+00:00",
-      "sourceUnavailable": true
+      "specificationsUpdated": "2026-10-25T14:09:03+00:00"
     },
     {
       "id": "800000106199",
@@ -30346,8 +30346,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/88445/"
       ],
-      "stockQuantity": 30,
-      "stockText": "30 disponibles",
+      "stockQuantity": 31,
+      "stockText": "31 disponibles",
       "image": "img/catalogo/bd9fcbb5101333b92b9f.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -30903,8 +30903,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/95035/"
       ],
-      "stockQuantity": 30,
-      "stockText": "30 disponibles",
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
       "image": "img/catalogo/01630fbbe46241d1fae1.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -30997,8 +30997,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/95746/"
       ],
-      "stockQuantity": 36,
-      "stockText": "36 disponibles",
+      "stockQuantity": 35,
+      "stockText": "35 disponibles",
       "image": "img/catalogo/b01eae7d0a918e0bc71d.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31153,8 +31153,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104627/"
       ],
-      "stockQuantity": 145,
-      "stockText": "145 disponibles",
+      "stockQuantity": 139,
+      "stockText": "139 disponibles",
       "image": "img/catalogo/c2c5e67f66aba80986aa.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31358,8 +31358,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104665/"
       ],
-      "stockQuantity": 66,
-      "stockText": "66 disponibles",
+      "stockQuantity": 64,
+      "stockText": "64 disponibles",
       "image": "img/catalogo/c80a07cf78e30db29b5d.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31594,8 +31594,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104751/"
       ],
-      "stockQuantity": 145,
-      "stockText": "145 disponibles",
+      "stockQuantity": 148,
+      "stockText": "148 disponibles",
       "image": "img/catalogo/13de8e31b7aa3c842a27.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31688,8 +31688,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104937/"
       ],
-      "stockQuantity": 81,
-      "stockText": "81 disponibles",
+      "stockQuantity": 71,
+      "stockText": "71 disponibles",
       "image": "img/catalogo/7c8e09174f51d0df3637.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31831,8 +31831,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104944/"
       ],
-      "stockQuantity": 66,
-      "stockText": "66 disponibles",
+      "stockQuantity": 65,
+      "stockText": "65 disponibles",
       "image": "img/catalogo/514780ee0d8ac3560099.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -33396,8 +33396,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/109039/"
       ],
-      "stockQuantity": 4,
-      "stockText": "4 disponibles",
+      "stockQuantity": 3,
+      "stockText": "3 disponibles",
       "image": "img/catalogo/33117e459cb3a07da698.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -33547,8 +33547,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/109402/"
       ],
-      "stockQuantity": 22,
-      "stockText": "22 disponibles",
+      "stockQuantity": 27,
+      "stockText": "27 disponibles",
       "image": "img/catalogo/90d1b1f8060799f0fb28.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -33747,8 +33747,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/110762/"
       ],
-      "stockQuantity": 17,
-      "stockText": "17 disponibles",
+      "stockQuantity": 9,
+      "stockText": "9 disponibles",
       "image": "img/catalogo/ae467fb6499a43c7d469.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -33849,8 +33849,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/110771/"
       ],
-      "stockQuantity": 388,
-      "stockText": "388 disponibles",
+      "stockQuantity": 400,
+      "stockText": "400 disponibles",
       "image": "img/catalogo/ebde8cabe56c43c3563c.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -33902,8 +33902,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/110776/"
       ],
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 14,
+      "stockText": "14 disponibles",
       "image": "img/catalogo/b987f2ae2c9fbe323250.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -34192,8 +34192,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/95753/"
       ],
-      "stockQuantity": 1900,
-      "stockText": "1900 disponibles",
+      "stockQuantity": 1864,
+      "stockText": "1864 disponibles",
       "image": "img/catalogo/f051c789613431237a9b.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -34555,8 +34555,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/107286/"
       ],
-      "stockQuantity": 11,
-      "stockText": "11 disponibles",
+      "stockQuantity": 13,
+      "stockText": "13 disponibles",
       "image": "img/catalogo/eb36910b21287f115b40.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -34573,7 +34573,7 @@
       "name": "Laptop Dell Latitude 5450 14″ FHD Touch Intel Core Ultra 5 135U",
       "spec": "Laptop 14″ FHD Touch Con Intel Core Ultra 5 16GB RAM Y 256GB SSD",
       "price": 76600.0,
-      "stock": false,
+      "stock": true,
       "specifications": [
         {
           "label": "Pantalla",
@@ -34620,8 +34620,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/108944/"
       ],
-      "stockQuantity": 0,
-      "stockText": "Agotado",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "image": "img/catalogo/65c45da677e0d9a561a7.jpg",
       "sourceCategory": "",
       "category": "Laptops",
@@ -34630,8 +34630,7 @@
       "subcategory": "Portátiles",
       "description": "<p>💻 <strong>Pantalla:</strong> 14″ FHD Touch</p>\n<p>⚙️ <strong>Procesador:</strong> Intel Core Ultra 5 135U vPro</p>\n<p>🧠 <strong>Memoria RAM:</strong> 16GB</p>\n<p>💾 <strong>Almacenamiento:</strong> 256GB SSD</p>\n<p>🔐 <strong>Sistema Operativo:</strong> Windows 11 Pro Inglés</p>\n<p>⌨️ <strong>Teclado:</strong> Retroiluminado</p>\n<p>🔒 <strong>Seguridad:</strong> Lector de huellas</p>\n<p>🔌 <strong>Puertos USB:</strong> 2x USB-A 3.2, 2x USB-C</p>\n<p>📺 <strong>Salida de video:</strong> 1x HDMI 2.11</p>\n<p>🎨 <strong>Color:</strong> Titan Gray</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/05/ec64026f-6f9f-49a9-8ea1-f7d180e6424a.png",
-      "specificationsUpdated": "2026-10-27T15:46:52+00:00",
-      "sourceUnavailable": true
+      "specificationsUpdated": "2026-10-27T15:46:52+00:00"
     },
     {
       "id": "800000109400",
@@ -34723,8 +34722,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/109403/"
       ],
-      "stockQuantity": 22,
-      "stockText": "22 disponibles",
+      "stockQuantity": 21,
+      "stockText": "21 disponibles",
       "image": "img/catalogo/a5db07a28a0539f1ba7e.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -34776,8 +34775,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/109431/"
       ],
-      "stockQuantity": 18,
-      "stockText": "18 disponibles",
+      "stockQuantity": 9,
+      "stockText": "9 disponibles",
       "image": "img/catalogo/a02fafc3fd839430ea1c.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -34849,8 +34848,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/109517/"
       ],
-      "stockQuantity": 22,
-      "stockText": "22 disponibles",
+      "stockQuantity": 18,
+      "stockText": "18 disponibles",
       "image": "img/catalogo/a68c0fce0351389779e1.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -35096,8 +35095,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111193/"
       ],
-      "stockQuantity": 1753,
-      "stockText": "1753 disponibles",
+      "stockQuantity": 1750,
+      "stockText": "1750 disponibles",
       "image": "img/catalogo/45d743bcce5fb9ac4bba.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -35141,8 +35140,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111197/"
       ],
-      "stockQuantity": 4,
-      "stockText": "4 disponibles",
+      "stockQuantity": 3,
+      "stockText": "3 disponibles",
       "image": "img/catalogo/7e83add27d8bfd46dba5.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -35412,8 +35411,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111713/"
       ],
-      "stockQuantity": 13,
-      "stockText": "13 disponibles",
+      "stockQuantity": 9,
+      "stockText": "9 disponibles",
       "image": "img/catalogo/360288a2285928644554.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -35530,8 +35529,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/87213/"
       ],
-      "stockQuantity": 33,
-      "stockText": "33 disponibles",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "image": "img/catalogo/97c6ab9a497af2caf080.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -36119,8 +36118,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/84541/"
       ],
-      "stockQuantity": 9,
-      "stockText": "9 disponibles",
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
       "image": "img/catalogo/bf7852c1f970bce54f89.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -36164,8 +36163,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/89200/"
       ],
-      "stockQuantity": 55,
-      "stockText": "55 disponibles",
+      "stockQuantity": 54,
+      "stockText": "54 disponibles",
       "image": "img/catalogo/b60967ef1c1d49506cc5.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -36183,7 +36182,7 @@
       "name": "Impresora Multifuncional Epson Ecotank L15150 A3",
       "spec": "Impresora multifuncional A3 Epson EcoTank L15150 con tecnología EcoFit, conexión USB y velocidad de impresión de hasta 25 ISO ppm en negro y 12 ISO ppm a color.",
       "price": 92300.0,
-      "stock": true,
+      "stock": false,
       "specifications": [
         {
           "label": "Marca",
@@ -36226,8 +36225,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/90407/"
       ],
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 0,
+      "stockText": "Agotado",
       "image": "img/catalogo/d0f406c6d370dd15bdb4.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -36237,7 +36236,8 @@
       "description": "<p>🏷️ <strong>Marca:</strong> Epson</p>\n<p>📌 <strong>Modelo:</strong> EcoTank L15150 (Reemplazo de L1455)</p>\n<p>🖨️ <strong>Tipo:</strong> Sistema Multifuncional</p>\n<p>📄 <strong>Formato:</strong> A3</p>\n<p>⚙️ <strong>Tecnología:</strong> EcoFit</p>\n<p>⚡ <strong>Velocidad impresión negro:</strong> Hasta 25 ISO ppm</p>\n<p>🎨 <strong>Velocidad impresión color:</strong> Hasta 12 ISO ppm</p>\n<p>🔌 <strong>Conectividad:</strong> USB</p>\n<p>🎯 <strong>Resolución:</strong> 4800 x 24000 DPI</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/08/8dbd6ea8-20e0-4293-8649-853a469d72ba.png",
       "model": "EcoTank L15150 (Reemplazo de L1455)",
-      "specificationsUpdated": "2026-11-02T01:03:24+00:00"
+      "specificationsUpdated": "2026-11-02T01:03:24+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "80000090974",
@@ -36318,8 +36318,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/91231/"
       ],
-      "stockQuantity": 4,
-      "stockText": "4 disponibles",
+      "stockQuantity": 2,
+      "stockText": "2 disponibles",
       "image": "img/catalogo/d3651670a638ef645f19.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -36825,8 +36825,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111690/"
       ],
-      "stockQuantity": 78,
-      "stockText": "78 disponibles",
+      "stockQuantity": 77,
+      "stockText": "77 disponibles",
       "image": "img/catalogo/d4ff8661a67bfc35ab0e.png",
       "sourceCategory": "",
       "category": "Laptops",
@@ -37789,7 +37789,7 @@
       "reference": "95563",
       "name": "Case Gaming Corsair 3000D RGB Airflow",
       "spec": "Case torre intermedia en color blanco con vidrio templado, compatible con radiadores de hasta 360 mm, GPUs de hasta 360 mm y enfriadores de CPU de hasta 170 mm. Incluye 7 ranuras de expansión verticales, soporte para fuentes ATX y puertos frontales USB 3.2 Gen 1. Ofrece 2 bahías internas para unidades de 3,5″/2,5″",
-      "price": 5300.0,
+      "price": 5500.0,
       "stock": true,
       "specifications": [
         {
@@ -38526,8 +38526,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/107471/"
       ],
-      "stockQuantity": 11,
-      "stockText": "11 disponibles",
+      "stockQuantity": 9,
+      "stockText": "9 disponibles",
       "image": "img/catalogo/0891ffb9a9ccb681f18c.webp",
       "sourceCategory": "",
       "category": "Monitores",
@@ -39247,8 +39247,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/110792/"
       ],
-      "stockQuantity": 40,
-      "stockText": "40 disponibles",
+      "stockQuantity": 30,
+      "stockText": "30 disponibles",
       "image": "img/catalogo/51a6b33df1aab161ee7b.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -39599,7 +39599,7 @@
       "name": "Controlador De Acceso Hikvision De 2 Puertas Poe",
       "spec": "Controlador de acceso Hikvision para 2 puertas con suministro de energía PoE y capacidad de expansión de hasta 62 módulos DS-K2M002X.",
       "price": 29300.0,
-      "stock": true,
+      "stock": false,
       "specifications": [
         {
           "label": "Marca",
@@ -39626,8 +39626,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111862/"
       ],
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 0,
+      "stockText": "Agotado",
       "image": "img/catalogo/f7fa90878321e518d7eb.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -39636,7 +39636,8 @@
       "subcategory": "Controles de juego",
       "description": "<p>🏢 <strong>Marca:</strong> Hikvision</p>\n<p>🚪 <strong>Puertas soportadas:</strong> 2 puertas</p>\n<p>🔌 <strong>Alimentación:</strong> PoE</p>\n<p>🧩 <strong>Capacidad de expansión:</strong> Hasta 62 módulos DS-K2M002X</p>\n<p>🔢 <strong>SKU:</strong> 111862</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/11/eef3e915-ebce-4046-a1d4-c960ae27bd5e.png",
-      "specificationsUpdated": "2026-11-05T17:54:27+00:00"
+      "specificationsUpdated": "2026-11-05T17:54:27+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "800000111863",
@@ -39972,8 +39973,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/79659/"
       ],
-      "stockQuantity": 118,
-      "stockText": "118 disponibles",
+      "stockQuantity": 113,
+      "stockText": "113 disponibles",
       "image": "img/catalogo/d97579f2f6a3433ed46c.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -40070,8 +40071,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/96984/"
       ],
-      "stockQuantity": 14,
-      "stockText": "14 disponibles",
+      "stockQuantity": 13,
+      "stockText": "13 disponibles",
       "image": "img/catalogo/7b829574dafa00711aa0.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -40185,8 +40186,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/107564/"
       ],
-      "stockQuantity": 8,
-      "stockText": "8 disponibles",
+      "stockQuantity": 2,
+      "stockText": "2 disponibles",
       "image": "img/catalogo/c6c6d3ce0922d983a2fc.webp",
       "sourceCategory": "",
       "category": "Mobiliario",
@@ -41020,8 +41021,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/89546/"
       ],
-      "stockQuantity": 44,
-      "stockText": "44 disponibles",
+      "stockQuantity": 43,
+      "stockText": "43 disponibles",
       "image": "img/catalogo/30501f8dfe5f5a51cbcf.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -41066,8 +41067,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/90859/"
       ],
-      "stockQuantity": 66,
-      "stockText": "66 disponibles",
+      "stockQuantity": 65,
+      "stockText": "65 disponibles",
       "image": "img/catalogo/a244d7ed65a73027adfa.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -41392,8 +41393,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111644/"
       ],
-      "stockQuantity": 97,
-      "stockText": "97 disponibles",
+      "stockQuantity": 91,
+      "stockText": "91 disponibles",
       "image": "img/catalogo/6f8f9ee34150d8ad4701.png",
       "sourceCategory": "",
       "category": "Monitores",
@@ -41927,7 +41928,7 @@
       "reference": "630070",
       "name": "Audifono Gamer Fantech HG30 Carbon 7.1 RGB USB con Micrófono",
       "spec": "El headset gamer Fantech HG30 Carbon ofrece una experiencia de audio envolvente con sonido virtual 7.1 e iluminación RGB para complementar tu configuración gamer. Su conexión USB y micrófono integrado lo convierten en una opción práctica para videojuegos, comunicación en línea y entretenimiento.",
-      "price": 2700.0,
+      "price": 2900.0,
       "stock": true,
       "specifications": [
         {
@@ -42693,8 +42694,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111960/"
       ],
-      "stockQuantity": 26,
-      "stockText": "26 disponibles",
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
       "image": "img/catalogo/10eeb70fc6db9b922de2.webp",
       "sourceCategory": "",
       "category": "Computadoras",
@@ -42800,8 +42801,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112190/"
       ],
-      "stockQuantity": 135,
-      "stockText": "135 disponibles",
+      "stockQuantity": 128,
+      "stockText": "128 disponibles",
       "image": "img/catalogo/26412dbb29a78e33fb28.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -43589,8 +43590,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/105759/"
       ],
-      "stockQuantity": 16,
-      "stockText": "16 disponibles",
+      "stockQuantity": 15,
+      "stockText": "15 disponibles",
       "image": "img/catalogo/708074d9db028b3dfa42.webp",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -43774,8 +43775,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/107745/"
       ],
-      "stockQuantity": 10,
-      "stockText": "10 disponibles",
+      "stockQuantity": 9,
+      "stockText": "9 disponibles",
       "image": "img/catalogo/77082b27f4cd9abb77b4.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -43934,8 +43935,8 @@
       "collections": [],
       "subcategory": "Otros accesorios",
       "description": "<p>🏷️ <strong>Marca:</strong> Hikvision</p>\n<p>🎯 <strong>Resolución:</strong> 4 MP</p>\n<p>📦 <strong>Contenido del kit:</strong> 1 Cámara Bullet, 1 Cámara Turret y 1 Grabadora Wi-Fi</p>\n<p>📶 <strong>Conectividad:</strong> Wi-Fi</p>\n<p>💾 <strong>Almacenamiento:</strong> Hasta 512 GB (No incluye memoria SD)</p>\n<p>🎙️ <strong>Audio:</strong> Micrófono y altavoz integrados</p>\n<p>🛡️ <strong>Grado de protección:</strong> IP66</p>",
-      "specificationsUpdated": "2026-11-20T18:23:22+00:00",
-      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/11/a9f286e2-cb65-4dbe-9665-b9723e98690a.png"
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/11/a9f286e2-cb65-4dbe-9665-b9723e98690a.png",
+      "specificationsUpdated": "2026-11-20T18:23:22+00:00"
     },
     {
       "id": "800000111648",
@@ -44082,8 +44083,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112172/"
       ],
-      "stockQuantity": 10,
-      "stockText": "10 disponibles",
+      "stockQuantity": 9,
+      "stockText": "9 disponibles",
       "image": "img/catalogo/905c1903dd35e2508286.webp",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -44363,7 +44364,7 @@
       "name": "Tóner Hp 105A W1105A Negro 1000 Páginas",
       "spec": "Cartucho de tóner HP 105A W1105A color negro con rendimiento aproximado de 1,000 páginas. Presentación con caja deteriorada.",
       "price": 3600.0,
-      "stock": false,
+      "stock": true,
       "specifications": [
         {
           "label": "Marca",
@@ -44394,8 +44395,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112182/"
       ],
-      "stockQuantity": 0,
-      "stockText": "Agotado",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "image": "img/catalogo/305b662bb00984aa1598.webp",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -44405,8 +44406,7 @@
       "description": "<p>🏷️ <strong>Marca:</strong> HP</p>\n<p>🔢 <strong>Modelo:</strong> 105A (W1105A)</p>\n<p>🎨 <strong>Color:</strong> Negro</p>\n<p>📄 <strong>Rendimiento:</strong> 1,000 páginas</p>\n<p>🖨️ <strong>Compatibilidad:</strong> LaserJet 103A, 107A, 107R, 107W, 108A, 108W, 131A, 133PN, 135AG, 135R, 135W, 135WG, M137FNW</p>\n<p>📦 <strong>Estado del empaque:</strong> Caja deteriorada</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/11/hp-w1105a-105a-black-toner-58-98.webp",
       "model": "105A (W1105A)",
-      "specificationsUpdated": "2026-11-20T18:23:22+00:00",
-      "sourceUnavailable": true
+      "specificationsUpdated": "2026-11-20T18:23:22+00:00"
     },
     {
       "id": "80000093783",
@@ -45131,8 +45131,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111664/"
       ],
-      "stockQuantity": 3,
-      "stockText": "3 disponibles",
+      "stockQuantity": 5,
+      "stockText": "5 disponibles",
       "image": "img/catalogo/c0157c97efcdd987fb2d.webp",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -45188,8 +45188,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111940/"
       ],
-      "stockQuantity": 95,
-      "stockText": "95 disponibles",
+      "stockQuantity": 65,
+      "stockText": "65 disponibles",
       "image": "img/catalogo/7c6b6a7d07bc23df0ce3.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -45241,8 +45241,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111941/"
       ],
-      "stockQuantity": 95,
-      "stockText": "95 disponibles",
+      "stockQuantity": 55,
+      "stockText": "55 disponibles",
       "image": "img/catalogo/7629ba0550fa251f336e.webp",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -45519,8 +45519,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112070/"
       ],
-      "stockQuantity": 4,
-      "stockText": "4 disponibles",
+      "stockQuantity": 6,
+      "stockText": "6 disponibles",
       "image": "img/catalogo/6e0e20e28c34cd1432f9.webp",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -45617,8 +45617,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/87585/"
       ],
-      "stockQuantity": 43,
-      "stockText": "43 disponibles",
+      "stockQuantity": 44,
+      "stockText": "44 disponibles",
       "image": "img/catalogo/735ca37e8939e4763d9d.jpg",
       "sourceCategory": "",
       "category": "Almacenamiento",
@@ -46292,8 +46292,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/109404/"
       ],
-      "stockQuantity": 91,
-      "stockText": "91 disponibles",
+      "stockQuantity": 103,
+      "stockText": "103 disponibles",
       "image": "img/catalogo/6f1e433877b6cf040b1c.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -46310,7 +46310,7 @@
       "name": "Computadora Dell Optiplex 7040 Mff Core I5-6500T 8Gb 240Gb SSD",
       "spec": "Computadora de escritorio Dell OptiPlex 7040 MFF reacondicionada, con procesador Intel Core i5-6500T, 8GB RAM DDR4, almacenamiento SSD de 240GB y Windows 10 Pro. Incluye teclado y mouse.",
       "price": 16000.0,
-      "stock": true,
+      "stock": false,
       "specifications": [
         {
           "label": "Modelo",
@@ -46349,8 +46349,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/106664/"
       ],
-      "stockQuantity": 7,
-      "stockText": "7 disponibles",
+      "stockQuantity": 0,
+      "stockText": "Agotado",
       "image": "img/catalogo/e0cf09f582a50c65497a.png",
       "sourceCategory": "",
       "category": "Computadoras",
@@ -46360,7 +46360,8 @@
       "description": "<p>🖥️ <strong>Modelo:</strong> Dell OptiPlex 7040 MFF</p>\n<p>🔄 <strong>Estado:</strong> Reacondicionado</p>\n<p>🧠 <strong>Procesador:</strong> Intel Core i5-6500T @ 2.50GHz</p>\n<p>💾 <strong>Memoria RAM:</strong> 8GB DDR4</p>\n<p>🪛 <strong>Almacenamiento:</strong> 240GB SSD</p>\n<p>🔌 <strong>Puertos de video:</strong> DisplayPort, HDMI x1</p>\n<p>💻 <strong>Sistema Operativo:</strong> Windows 10 Pro</p>\n<p>⌨️ <strong>Accesorios incluidos:</strong> Teclado y mouse</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/11/809aa6c9-169e-45cf-bf31-cff315143448.png",
       "model": "Dell OptiPlex 7040 MFF",
-      "specificationsUpdated": "2026-11-26T19:27:25+00:00"
+      "specificationsUpdated": "2026-11-26T19:27:25+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "800000111527",
@@ -46580,8 +46581,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/110112/"
       ],
-      "stockQuantity": 40,
-      "stockText": "40 disponibles",
+      "stockQuantity": 39,
+      "stockText": "39 disponibles",
       "image": "img/catalogo/dcac79bdb881d664393f.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -47067,8 +47068,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111602/"
       ],
-      "stockQuantity": 66,
-      "stockText": "66 disponibles",
+      "stockQuantity": 64,
+      "stockText": "64 disponibles",
       "image": "img/catalogo/d1b99afa085bb2a76170.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -47227,8 +47228,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/108499/"
       ],
-      "stockQuantity": 5,
-      "stockText": "5 disponibles",
+      "stockQuantity": 8,
+      "stockText": "8 disponibles",
       "image": "img/catalogo/f4066af73aecb26a64ed.jpg",
       "sourceCategory": "",
       "category": "Componentes",
@@ -47236,10 +47237,105 @@
       "collections": [],
       "subcategory": "Fuentes de poder",
       "description": "<p>🔌 <strong>Tipo:</strong> Fuente de poder para impresora térmica</p>\n<p>⚙️ <strong>Compatibilidad:</strong> Impresoras térmicas de 80mm</p>\n<p>🔧 <strong>Modelo:</strong> AGI-PSTH01</p>\n<p>🔄 <strong>Uso:</strong> Fuente universal para casi todas las impresoras térmicas</p>\n<p>📦 <strong>SKU:</strong> 108499</p>",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/05/ea7b74c7-6406-4acf-b3b5-248dd740d7a5.png",
       "model": "AGI-PSTH01",
-      "specificationsUpdated": "2026-11-30T23:10:32+00:00",
-      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/05/ea7b74c7-6406-4acf-b3b5-248dd740d7a5.png"
+      "specificationsUpdated": "2026-11-30T23:10:32+00:00"
+    },
+    {
+      "id": "80000088265",
+      "reference": "88265",
+      "name": "Disco De Estado Solido Kingston SSD 256GB 2.5 Sata3 Negro",
+      "spec": "Disco solido 256GB 2.5 pulgadas SATA3 con velocidades de hasta 550MB/s lectura",
+      "price": 7900.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Capacidad",
+          "value": "256GB"
+        },
+        {
+          "label": "Formato",
+          "value": "2.5 pulgadas"
+        },
+        {
+          "label": "Interfaz",
+          "value": "SATA3"
+        },
+        {
+          "label": "Velocidad De Lectura",
+          "value": "Hasta 550 MB/s"
+        },
+        {
+          "label": "Velocidad De Escritura",
+          "value": "Hasta 520 MB/s"
+        },
+        {
+          "label": "Color",
+          "value": "Negro"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/88265/"
+      ],
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
+      "image": "img/catalogo/cda845dd38fb5720bd52.jpg",
+      "sourceCategory": "",
+      "category": "Almacenamiento",
+      "brand": "Kingston",
+      "collections": [],
+      "subcategory": "Discos SSD",
+      "description": "<p>💾 <strong>Capacidad:</strong> 256GB</p>\n<p>📏 <strong>Formato:</strong> 2.5 pulgadas</p>\n<p>🔗 <strong>Interfaz:</strong> SATA3</p>\n<p>⚡ <strong>Velocidad De Lectura:</strong> Hasta 550 MB/s</p>\n<p>⚡ <strong>Velocidad De Escritura:</strong> Hasta 520 MB/s</p>\n<p>🎨 <strong>Color:</strong> Negro</p>",
+      "specificationsUpdated": "2026-12-02T07:37:16+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/22584dce-d20a-40c9-824e-b696e8d4e9f8.png"
+    },
+    {
+      "id": "800000107236",
+      "reference": "107236",
+      "name": "Audífonos Inalámbricos Xtech Xound Tws Bluetooth 5.1 Negro Xth-701",
+      "spec": "Audífonos True Wireless Stereo (TWS) Xtech Xound con micrófono integrado y conectividad Bluetooth 5.1. Ofrecen una autonomía total de hasta 12 horas de reproducción utilizando el estuche de carga.",
+      "price": 800.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo",
+          "value": "Audífonos inalámbricos TWS con micrófono"
+        },
+        {
+          "label": "Conectividad",
+          "value": "Bluetooth 5.1"
+        },
+        {
+          "label": "Autonomía",
+          "value": "Hasta 12 horas de reproducción (con estuche de carga)"
+        },
+        {
+          "label": "Color",
+          "value": "Negro"
+        },
+        {
+          "label": "Modelo",
+          "value": "Xound (XTH-701)"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/107236/"
+      ],
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
+      "image": "img/catalogo/eaa7aecac553e8f668f7.webp",
+      "sourceCategory": "",
+      "category": "Audio y Video",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Audífonos",
+      "description": "<p>🎧 <strong>Tipo:</strong> Audífonos inalámbricos TWS con micrófono</p>\n<p>📶 <strong>Conectividad:</strong> Bluetooth 5.1</p>\n<p>🔋 <strong>Autonomía:</strong> Hasta 12 horas de reproducción (con estuche de carga)</p>\n<p>🎨 <strong>Color:</strong> Negro</p>\n<p>🏷️ <strong>Modelo:</strong> Xound (XTH-701)</p>",
+      "model": "Xound (XTH-701)",
+      "specificationsUpdated": "2026-12-02T07:37:16+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/181f4dcf-4860-4f26-86aa-00609e5ef600.webp"
     }
   ],
-  "updated": "2026-11-30T23:10:32+00:00"
+  "updated": "2026-12-02T07:37:16+00:00"
 }
