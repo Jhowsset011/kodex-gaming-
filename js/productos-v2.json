@@ -1,6 +1,6 @@
 {
   "source": "Nexcom — API pública (sku = referencia)",
-  "count": 865,
+  "count": 905,
   "products": [
     {
       "id": "19182",
@@ -149,8 +149,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 10,
-      "stockText": "10 disponibles",
+      "stockQuantity": 4,
+      "stockText": "4 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -272,8 +272,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 179,
-      "stockText": "179 disponibles",
+      "stockQuantity": 170,
+      "stockText": "170 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -335,8 +335,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 118,
-      "stockText": "118 disponibles",
+      "stockQuantity": 102,
+      "stockText": "102 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -627,8 +627,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 26,
-      "stockText": "26 disponibles",
+      "stockQuantity": 22,
+      "stockText": "22 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -721,8 +721,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 258,
-      "stockText": "258 disponibles",
+      "stockQuantity": 256,
+      "stockText": "256 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -1190,8 +1190,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 32,
-      "stockText": "32 disponibles",
+      "stockQuantity": 30,
+      "stockText": "30 disponibles",
       "model": "DTXG2/256GB",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1328,8 +1328,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 5,
-      "stockText": "5 disponibles",
+      "stockQuantity": 3,
+      "stockText": "3 disponibles",
       "model": "Data Traveler Exodia",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1466,8 +1466,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 29,
-      "stockText": "29 disponibles",
+      "stockQuantity": 28,
+      "stockText": "28 disponibles",
       "model": "DataTraveler Exodia",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1512,8 +1512,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 112,
-      "stockText": "112 disponibles",
+      "stockQuantity": 108,
+      "stockText": "108 disponibles",
       "model": "DataTraveler Exodia",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1558,8 +1558,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 49,
-      "stockText": "49 disponibles",
+      "stockQuantity": 46,
+      "stockText": "46 disponibles",
       "model": "DataTraveler Exodia",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1604,8 +1604,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 662,
-      "stockText": "662 disponibles",
+      "stockQuantity": 534,
+      "stockText": "534 disponibles",
       "model": "DataTraveler Exodia M",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1715,8 +1715,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 27,
-      "stockText": "27 disponibles",
+      "stockQuantity": 24,
+      "stockText": "24 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -1768,8 +1768,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 31,
-      "stockText": "31 disponibles",
+      "stockQuantity": 25,
+      "stockText": "25 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -2030,8 +2030,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 196,
-      "stockText": "196 disponibles",
+      "stockQuantity": 195,
+      "stockText": "195 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -2263,8 +2263,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Gaming",
-      "stockQuantity": 140,
-      "stockText": "140 disponibles",
+      "stockQuantity": 139,
+      "stockText": "139 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -2353,8 +2353,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 154,
-      "stockText": "154 disponibles",
+      "stockQuantity": 143,
+      "stockText": "143 disponibles",
       "model": "M100",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -2491,8 +2491,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 607,
-      "stockText": "607 disponibles",
+      "stockQuantity": 600,
+      "stockText": "600 disponibles",
       "model": "ARGOM 360",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -2822,8 +2822,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
+      "stockQuantity": 121,
+      "stockText": "121 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -2953,8 +2953,8 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 106,
-      "stockText": "106 disponibles",
+      "stockQuantity": 99,
+      "stockText": "99 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -3340,8 +3340,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 17,
-      "stockText": "17 disponibles",
+      "stockQuantity": 217,
+      "stockText": "217 disponibles",
       "model": "KCK-265E",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -3386,8 +3386,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 29,
-      "stockText": "29 disponibles",
+      "stockQuantity": 11,
+      "stockText": "11 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -3478,8 +3478,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
+      "stockQuantity": 186,
+      "stockText": "186 disponibles",
       "model": "xtk-160e",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -3524,8 +3524,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
+      "stockQuantity": 401,
+      "stockText": "401 disponibles",
       "model": "xtk-160s",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -3570,8 +3570,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 54,
-      "stockText": "54 disponibles",
+      "stockQuantity": 51,
+      "stockText": "51 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -3611,8 +3611,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 1352,
-      "stockText": "1352 disponibles",
+      "stockQuantity": 1329,
+      "stockText": "1329 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -3751,8 +3751,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 7,
-      "stockText": "7 disponibles",
+      "stockQuantity": 6,
+      "stockText": "6 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -3986,8 +3986,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 1276,
-      "stockText": "1276 disponibles",
+      "stockQuantity": 1246,
+      "stockText": "1246 disponibles",
       "model": "ARG-AC-1233R",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -4044,8 +4044,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 7,
-      "stockText": "7 disponibles",
+      "stockQuantity": 5,
+      "stockText": "5 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -4193,8 +4193,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 68,
-      "stockText": "68 disponibles",
+      "stockQuantity": 65,
+      "stockText": "65 disponibles",
       "model": "Expansion",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -4239,8 +4239,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 30,
-      "stockText": "30 disponibles",
+      "stockQuantity": 19,
+      "stockText": "19 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -4379,8 +4379,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 446,
-      "stockText": "446 disponibles",
+      "stockQuantity": 445,
+      "stockText": "445 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -4596,8 +4596,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 17,
-      "stockText": "17 disponibles",
+      "stockQuantity": 14,
+      "stockText": "14 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -4790,8 +4790,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 10,
-      "stockText": "10 disponibles",
+      "stockQuantity": 9,
+      "stockText": "9 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -4843,8 +4843,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 51,
-      "stockText": "51 disponibles",
+      "stockQuantity": 48,
+      "stockText": "48 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -5204,8 +5204,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 83,
-      "stockText": "83 disponibles",
+      "stockQuantity": 82,
+      "stockText": "82 disponibles",
       "model": "KCK-265S",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -5258,8 +5258,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 15,
-      "stockText": "15 disponibles",
+      "stockQuantity": 14,
+      "stockText": "14 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -5303,8 +5303,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 115,
-      "stockText": "115 disponibles",
+      "stockQuantity": 114,
+      "stockText": "114 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -5599,8 +5599,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 56,
-      "stockText": "56 disponibles",
+      "stockQuantity": 52,
+      "stockText": "52 disponibles",
       "model": "WD44PURZ",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -5744,8 +5744,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 9,
-      "stockText": "9 disponibles",
+      "stockQuantity": 4,
+      "stockText": "4 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -5801,8 +5801,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 10,
-      "stockText": "10 disponibles",
+      "stockQuantity": 9,
+      "stockText": "9 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -5980,8 +5980,8 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 40,
-      "stockText": "40 disponibles",
+      "stockQuantity": 37,
+      "stockText": "37 disponibles",
       "model": "AGI-PS700",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -6042,8 +6042,8 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 65,
-      "stockText": "65 disponibles",
+      "stockQuantity": 63,
+      "stockText": "63 disponibles",
       "model": "AGI-PS800",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -6100,8 +6100,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 33,
-      "stockText": "33 disponibles",
+      "stockQuantity": 27,
+      "stockText": "27 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -6206,8 +6206,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 49,
-      "stockText": "49 disponibles",
+      "stockQuantity": 168,
+      "stockText": "168 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -6251,8 +6251,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 26,
-      "stockText": "26 disponibles",
+      "stockQuantity": 25,
+      "stockText": "25 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -6374,8 +6374,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 27,
-      "stockText": "27 disponibles",
+      "stockQuantity": 21,
+      "stockText": "21 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -6419,8 +6419,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 192,
-      "stockText": "192 disponibles",
+      "stockQuantity": 185,
+      "stockText": "185 disponibles",
       "model": "xta-526",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -6660,8 +6660,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 15,
-      "stockText": "15 disponibles",
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -6870,8 +6870,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 11,
-      "stockText": "11 disponibles",
+      "stockQuantity": 6,
+      "stockText": "6 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -7260,8 +7260,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 302,
-      "stockText": "302 disponibles",
+      "stockQuantity": 298,
+      "stockText": "298 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -7447,7 +7447,7 @@
       "subcategory": "De escritorio",
       "brand": "Lenovo",
       "price": 7700.0,
-      "stock": true,
+      "stock": false,
       "image": "img/catalogo/0863ecb7c84051d67b98.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/cda8e927-b84c-4a83-a826-261a54e73a3c.png",
       "description": "<p>🖥️ <strong>Tamaño de pantalla:</strong> 24″</p>\n<p>🎯 <strong>Resolución:</strong> Full HD (1920 x 1080)</p>\n<p>📐 <strong>Relación de aspecto:</strong> 16:9</p>\n<p>📱 <strong>Tecnología de panel:</strong> IPS</p>\n<p>🎨 <strong>Colores de pantalla:</strong> 16.7 millones</p>\n<p>☀️ <strong>Brillo:</strong> 300 nits</p>\n<p>⚡ <strong>Tiempo de respuesta:</strong> 4 ms</p>\n<p>🔄 <strong>Tasa de refresco:</strong> 100 Hz</p>\n<p>🔌 <strong>Conectividad:</strong> HDMI, VGA</p>\n<p>🛡️ <strong>Tratamiento de pantalla:</strong> Antirreflejo</p>\n<p>📊 <strong>Relación de contraste:</strong> 1500:1</p>\n<p>🏗️ <strong>Ajuste de base:</strong> Inclinación</p>\n<p>🔲 <strong>Montaje VESA:</strong> 100 x 100 mm</p>",
@@ -7511,9 +7511,10 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
+      "stockQuantity": 0,
+      "stockText": "Agotado",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "21462",
@@ -7558,8 +7559,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Mouse",
-      "stockQuantity": 5,
-      "stockText": "5 disponibles",
+      "stockQuantity": 205,
+      "stockText": "205 disponibles",
       "model": "Voyager XTA-180",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -7671,8 +7672,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 72,
-      "stockText": "72 disponibles",
+      "stockQuantity": 69,
+      "stockText": "69 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -7724,8 +7725,8 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 331,
-      "stockText": "331 disponibles",
+      "stockQuantity": 330,
+      "stockText": "330 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -7867,8 +7868,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 12,
-      "stockText": "12 disponibles",
+      "stockQuantity": 8,
+      "stockText": "8 disponibles",
       "model": "M170",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -7913,8 +7914,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 99,
-      "stockText": "99 disponibles",
+      "stockQuantity": 92,
+      "stockText": "92 disponibles",
       "model": "M170",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -8239,8 +8240,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 8,
-      "stockText": "8 disponibles",
+      "stockQuantity": 48,
+      "stockText": "48 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -8413,8 +8414,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 137,
-      "stockText": "137 disponibles",
+      "stockQuantity": 337,
+      "stockText": "337 disponibles",
       "model": "AC260KLX01",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -8718,8 +8719,8 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 17,
-      "stockText": "17 disponibles",
+      "stockQuantity": 15,
+      "stockText": "15 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -8911,8 +8912,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 153,
-      "stockText": "153 disponibles",
+      "stockQuantity": 149,
+      "stockText": "149 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -8958,8 +8959,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Mouse",
-      "stockQuantity": 31,
-      "stockText": "31 disponibles",
+      "stockQuantity": 30,
+      "stockText": "30 disponibles",
       "model": "combat",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -9012,8 +9013,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 113,
-      "stockText": "113 disponibles",
+      "stockQuantity": 112,
+      "stockText": "112 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9179,8 +9180,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 60,
-      "stockText": "60 disponibles",
+      "stockQuantity": 51,
+      "stockText": "51 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9389,8 +9390,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 28,
-      "stockText": "28 disponibles",
+      "stockQuantity": 34,
+      "stockText": "34 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9587,8 +9588,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 185,
-      "stockText": "185 disponibles",
+      "stockQuantity": 184,
+      "stockText": "184 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9677,8 +9678,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 122,
+      "stockText": "122 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9722,8 +9723,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 25,
-      "stockText": "25 disponibles",
+      "stockQuantity": 28,
+      "stockText": "28 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9767,8 +9768,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 37,
-      "stockText": "37 disponibles",
+      "stockQuantity": 36,
+      "stockText": "36 disponibles",
       "model": "DataTraveler 70",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -9813,8 +9814,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 392,
+      "stockText": "392 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9911,8 +9912,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 531,
-      "stockText": "531 disponibles",
+      "stockQuantity": 482,
+      "stockText": "482 disponibles",
       "model": "M170",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -10650,8 +10651,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 69,
-      "stockText": "69 disponibles",
+      "stockQuantity": 59,
+      "stockText": "59 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -10695,8 +10696,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 122,
-      "stockText": "122 disponibles",
+      "stockQuantity": 116,
+      "stockText": "116 disponibles",
       "model": "920-007901",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -10934,8 +10935,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
+      "stockQuantity": 61,
+      "stockText": "61 disponibles",
       "model": "XTK-140S",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -11067,8 +11068,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 24,
-      "stockText": "24 disponibles",
+      "stockQuantity": 22,
+      "stockText": "22 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -11116,8 +11117,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 74,
-      "stockText": "74 disponibles",
+      "stockQuantity": 178,
+      "stockText": "178 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -11221,8 +11222,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 42,
+      "stockText": "42 disponibles",
       "model": "KCK-300S (KeyRoll Wireless)",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -11458,8 +11459,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 478,
-      "stockText": "478 disponibles",
+      "stockQuantity": 476,
+      "stockText": "476 disponibles",
       "model": "AGI-C015",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -11656,8 +11657,8 @@
       ],
       "collections": [],
       "sourceCategory": "Abanico Para Cpu",
-      "stockQuantity": 73,
-      "stockText": "73 disponibles",
+      "stockQuantity": 58,
+      "stockText": "58 disponibles",
       "model": "Luna 360 ARGB",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -12447,7 +12448,7 @@
       "subcategory": "Gabinetes / Case",
       "brand": "Antec",
       "price": 7700.0,
-      "stock": false,
+      "stock": true,
       "image": "img/catalogo/483432c17f409f2aceb8.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/076b3264-86a5-4bbb-96af-f00c9065229d.png",
       "description": "<p>🖥️ <strong>Tipo y aplicación:</strong><br>🎮 Gabinete gamer Mid-Tower de la serie Constellation<br>🖥️ Compatible con placas base E-ATX, ATX, Micro-ATX e ITX</p>\n<p>🎨 <strong>Diseño y materiales:</strong><br>⚪ Color blanco con acabado moderno<br>🪟 Panel frontal curvo y lateral en vidrio templado para vista panorámica de 270°<br>🧩 Diseño de doble cámara para mejor gestión de cables y refrigeración óptima</p>\n<p>🌀 <strong>Ventilación y refrigeración:</strong><br>🌬️ 2 ventiladores ARGB de 140 mm preinstalados en el costado<br>❄️ Soporta disipador de CPU de hasta 175 mm<br>🎮 Espacio disponible para GPU de hasta 440 mm<br>🔄 Filtros de polvo removibles en parte superior, inferior y lateral</p>\n<p>📡 <strong>Conectividad y puertos:</strong><br>🔌 2 × USB 3.0 frontales<br>⚡ 1 × USB Tipo-C<br>🎧 1 × puerto de audio HD</p>\n<p>🧩 <strong>Acceso y mantenimiento:</strong><br>📦 Gestión de cables con 90 mm en cámara trasera<br>📀 Espacio para 4 unidades de 3.5″ y 5 de 2.5″<br>⚡ Fuente de poder ATX de hasta 240 mm</p>\n<p>📏 <strong>Dimensiones y peso:</strong><br>📐 Chasis Mid-Tower amplio y bien estructurado</p>",
@@ -12483,10 +12484,9 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 0,
-      "stockText": "Agotado",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
-      "sourceUnavailable": true
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
       "id": "29173",
@@ -12769,8 +12769,8 @@
       ],
       "collections": [],
       "sourceCategory": "Television",
-      "stockQuantity": 31,
-      "stockText": "31 disponibles",
+      "stockQuantity": 29,
+      "stockText": "29 disponibles",
       "model": "UN32H5000FGXPE",
       "specificationsUpdated": "2026-11-25T19:49:18+00:00"
     },
@@ -12956,8 +12956,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 101,
-      "stockText": "101 disponibles",
+      "stockQuantity": 78,
+      "stockText": "78 disponibles",
       "model": "M190",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -13071,8 +13071,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 47,
-      "stockText": "47 disponibles",
+      "stockQuantity": 32,
+      "stockText": "32 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -13174,8 +13174,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 4,
-      "stockText": "4 disponibles",
+      "stockQuantity": 3,
+      "stockText": "3 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -13550,8 +13550,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 84,
-      "stockText": "84 disponibles",
+      "stockQuantity": 83,
+      "stockText": "83 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -14230,8 +14230,8 @@
       ],
       "collections": [],
       "sourceCategory": "Bocina",
-      "stockQuantity": 86,
-      "stockText": "86 disponibles",
+      "stockQuantity": 85,
+      "stockText": "85 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -14425,8 +14425,8 @@
       ],
       "collections": [],
       "sourceCategory": "Media Cd & Dvd",
-      "stockQuantity": 514,
-      "stockText": "514 disponibles",
+      "stockQuantity": 498,
+      "stockText": "498 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -14739,8 +14739,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -15418,8 +15418,8 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 11,
-      "stockText": "11 disponibles",
+      "stockQuantity": 8,
+      "stockText": "8 disponibles",
       "model": "MAG A550BN",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -15578,8 +15578,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 95,
-      "stockText": "95 disponibles",
+      "stockQuantity": 92,
+      "stockText": "92 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -15623,8 +15623,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 35,
-      "stockText": "35 disponibles",
+      "stockQuantity": 10,
+      "stockText": "10 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -15958,7 +15958,7 @@
       "subcategory": "Teclados",
       "brand": "Logitech",
       "price": 3400.0,
-      "stock": false,
+      "stock": true,
       "image": "img/catalogo/b6377576363e5960dd48.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/eae82514-d5d5-4386-98ae-60bce017e80a.png",
       "description": "<p>🔗 <strong>Conectividad:</strong> Bluetooth® de bajo consumo (Bluetooth 5.1) o receptor USB Logi Bolt<br>📡 <strong>Alcance inalámbrico:</strong> 10 metros<br>🔋 <strong>Duración de batería:</strong> 36 meses<br>💡 <strong>Indicadores luminosos:</strong> bloqueo de mayúsculas, tecla de conexión y estado de baterías<br>🖥️ <strong>Compatibilidad software:</strong> Logi Options+ en Windows y macOS<br>♻️ <strong>Material reciclado (grafito):</strong> 28% posconsumo<br>♻️ <strong>Material reciclado (blanco crudo):</strong> 21% posconsumo</p>",
@@ -15998,10 +15998,9 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 0,
-      "stockText": "Agotado",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
-      "sourceUnavailable": true
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
       "id": "21207",
@@ -16188,8 +16187,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 16,
-      "stockText": "16 disponibles",
+      "stockQuantity": 13,
+      "stockText": "13 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -16490,8 +16489,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 13,
-      "stockText": "13 disponibles",
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -16543,8 +16542,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 3,
-      "stockText": "3 disponibles",
+      "stockQuantity": 2,
+      "stockText": "2 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -16610,8 +16609,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Bocina",
-      "stockQuantity": 14,
-      "stockText": "14 disponibles",
+      "stockQuantity": 13,
+      "stockText": "13 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -17067,8 +17066,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 32,
-      "stockText": "32 disponibles",
+      "stockQuantity": 27,
+      "stockText": "27 disponibles",
       "model": "MAG 245C X24",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -17281,8 +17280,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 35,
-      "stockText": "35 disponibles",
+      "stockQuantity": 29,
+      "stockText": "29 disponibles",
       "model": "MAG 245F X24",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -17930,8 +17929,8 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 198,
-      "stockText": "198 disponibles",
+      "stockQuantity": 147,
+      "stockText": "147 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -18259,8 +18258,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 8,
-      "stockText": "8 disponibles",
+      "stockQuantity": 13,
+      "stockText": "13 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -18425,8 +18424,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 149,
-      "stockText": "149 disponibles",
+      "stockQuantity": 148,
+      "stockText": "148 disponibles",
       "model": "MAG PANO M110A",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -18699,8 +18698,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 81,
-      "stockText": "81 disponibles",
+      "stockQuantity": 65,
+      "stockText": "65 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -18916,8 +18915,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 120,
-      "stockText": "120 disponibles",
+      "stockQuantity": 104,
+      "stockText": "104 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -18965,8 +18964,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 40,
-      "stockText": "40 disponibles",
+      "stockQuantity": 57,
+      "stockText": "57 disponibles",
       "model": "MHC201",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -19072,8 +19071,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 84,
-      "stockText": "84 disponibles",
+      "stockQuantity": 63,
+      "stockText": "63 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -19690,8 +19689,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 68,
-      "stockText": "68 disponibles",
+      "stockQuantity": 66,
+      "stockText": "66 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -19797,8 +19796,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 143,
-      "stockText": "143 disponibles",
+      "stockQuantity": 140,
+      "stockText": "140 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -19854,8 +19853,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 59,
-      "stockText": "59 disponibles",
+      "stockQuantity": 62,
+      "stockText": "62 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -20051,8 +20050,8 @@
       ],
       "collections": [],
       "sourceCategory": "Perifericos>pc",
-      "stockQuantity": 575,
-      "stockText": "575 disponibles",
+      "stockQuantity": 668,
+      "stockText": "668 disponibles",
       "model": "AGI-6845",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -20229,8 +20228,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 29,
-      "stockText": "29 disponibles",
+      "stockQuantity": 28,
+      "stockText": "28 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -20419,7 +20418,7 @@
       "subcategory": "Gabinetes / Case",
       "brand": "Antec",
       "price": 2800.0,
-      "stock": true,
+      "stock": false,
       "image": "img/catalogo/4a73f0c499003d5fdaf8.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/08ebc599-2471-4ca9-8d9f-0fcd538ba47a.png",
       "description": "<p>🖥️ <strong>Tipo y aplicación:</strong><br>🔄 Gabinete gaming Mid-Tower compatible con ATX, Micro-ATX e ITX<br>🏠 Diseñado para alto rendimiento y sistemas con refrigeración avanzada</p>\n<p>🚪 <strong>Puerta y visibilidad:</strong><br>🪟 Panel lateral de vidrio templado para exhibición del hardware<br>🌬️ Panel frontal de malla para alto flujo de aire y ventilación óptima</p>\n<p>🌀 <strong>Ventilación y refrigeración:</strong><br>💨 Incluye 4 ventiladores ARGB de 120 mm preinstalados, sincronizables con la placa base<br>🌬️ Capacidad para instalar hasta 8 ventiladores de 120 mm simultáneamente<br>💧 Compatible con radiadores frontales de hasta 360 mm</p>\n<p>📡 <strong>Conectividad y puertos:</strong><br>🔌 2 × USB 2.0, 1 × USB 3.0, audio HD<br>🎛️ Botón dedicado para control de iluminación LED</p>\n<p>🧩 <strong>Capacidad interna:</strong><br>💾 Soporte para 2 unidades de 3.5″ y 3 unidades de 2.5″<br>📦 Gestión de cables: 24 mm (izquierda) / 13 mm (derecha)</p>\n<p>📏 <strong>Dimensiones y compatibilidad:</strong><br>🖱️ Altura máxima disipador CPU: 160 mm<br>🎮 Longitud máxima GPU:<br>✔️ 345 mm (con ventilador frontal)<br>✔️ 320 mm (con ventilador trasero)<br>✔️ 290 mm (con radiador frontal de 360 mm)<br>🔌 Fuente ATX compatible:<br>✔️ Hasta 165 mm con HDD<br>✔️ Hasta 205 mm con HDD movido a la izquierda<br>✔️ Hasta 345 mm sin HDD</p>\n<p>🎨 <strong>Diseño y materiales:</strong><br>⚫ Color negro con estilo gamer sobrio y elegante<br>🦾 Estructura reforzada para mayor durabilidad</p>\n<p>🛡️ <strong>Estándares y certificaciones:</strong><br>✅ Cumple con estándares de calidad internacional<br>🌍 Materiales resistentes y confiables para hardware moderno</p>",
@@ -20472,9 +20471,10 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
+      "stockQuantity": 0,
+      "stockText": "Agotado",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "23771",
@@ -20709,8 +20709,8 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 183,
-      "stockText": "183 disponibles",
+      "stockQuantity": 182,
+      "stockText": "182 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -20835,8 +20835,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 49,
-      "stockText": "49 disponibles",
+      "stockQuantity": 45,
+      "stockText": "45 disponibles",
       "model": "S30B (LS32B300NWNXGO)",
       "specificationsUpdated": "2026-10-24T13:52:58+00:00"
     },
@@ -20891,8 +20891,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 52,
-      "stockText": "52 disponibles",
+      "stockQuantity": 32,
+      "stockText": "32 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -21034,8 +21034,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 18,
-      "stockText": "18 disponibles",
+      "stockQuantity": 19,
+      "stockText": "19 disponibles",
       "model": "C32G3E",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -21157,8 +21157,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 44,
-      "stockText": "44 disponibles",
+      "stockQuantity": 33,
+      "stockText": "33 disponibles",
       "model": "Forge GK320 Combo Red US",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -21378,8 +21378,8 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 4,
-      "stockText": "4 disponibles",
+      "stockQuantity": 2,
+      "stockText": "2 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -21668,8 +21668,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 12,
-      "stockText": "12 disponibles",
+      "stockQuantity": 13,
+      "stockText": "13 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -22002,8 +22002,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Gaming",
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -22200,8 +22200,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Tarjeta Madre",
-      "stockQuantity": 14,
-      "stockText": "14 disponibles",
+      "stockQuantity": 13,
+      "stockText": "13 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -22329,8 +22329,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Gaming",
-      "stockQuantity": 122,
-      "stockText": "122 disponibles",
+      "stockQuantity": 150,
+      "stockText": "150 disponibles",
       "model": "LS24D366GANXZ",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -22409,8 +22409,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Gaming",
-      "stockQuantity": 31,
-      "stockText": "31 disponibles",
+      "stockQuantity": 23,
+      "stockText": "23 disponibles",
       "model": "LS27D366GANXZA",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -22717,8 +22717,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 18,
-      "stockText": "18 disponibles",
+      "stockQuantity": 16,
+      "stockText": "16 disponibles",
       "model": "G242L E14",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -22789,8 +22789,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 6,
-      "stockText": "6 disponibles",
+      "stockQuantity": 5,
+      "stockText": "5 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -23158,8 +23158,8 @@
       ],
       "collections": [],
       "sourceCategory": "Television",
-      "stockQuantity": 55,
-      "stockText": "55 disponibles",
+      "stockQuantity": 64,
+      "stockText": "64 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -23441,8 +23441,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 73,
-      "stockText": "73 disponibles",
+      "stockQuantity": 72,
+      "stockText": "72 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -23587,8 +23587,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 99,
-      "stockText": "99 disponibles",
+      "stockQuantity": 97,
+      "stockText": "97 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -24033,8 +24033,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 40,
-      "stockText": "40 disponibles",
+      "stockQuantity": 37,
+      "stockText": "37 disponibles",
       "model": "Forge GK110 Combo US",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -24377,8 +24377,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 14,
-      "stockText": "14 disponibles",
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
       "model": "CQ27G4H",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -24431,8 +24431,8 @@
       ],
       "collections": [],
       "sourceCategory": "Misc.",
-      "stockQuantity": 14,
-      "stockText": "14 disponibles",
+      "stockQuantity": 13,
+      "stockText": "13 disponibles",
       "model": "MAG MT201DW",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -24977,8 +24977,8 @@
       ],
       "collections": [],
       "sourceCategory": "Audifono Con Microfono",
-      "stockQuantity": 763,
-      "stockText": "763 disponibles",
+      "stockQuantity": 730,
+      "stockText": "730 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -25030,8 +25030,8 @@
       ],
       "collections": [],
       "sourceCategory": "Perifericos>pc",
-      "stockQuantity": 345,
-      "stockText": "345 disponibles",
+      "stockQuantity": 342,
+      "stockText": "342 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -25173,8 +25173,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 386,
-      "stockText": "386 disponibles",
+      "stockQuantity": 385,
+      "stockText": "385 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -25313,7 +25313,7 @@
       "subcategory": "Otros accesorios",
       "brand": "Logitech",
       "price": 900.0,
-      "stock": true,
+      "stock": false,
       "image": "img/catalogo/285bad1d914345d67c14.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/42cf080a-36e8-4335-b479-b0ed9346c471.png",
       "description": "<p>🔌 <strong>Conectividad:</strong> USB</p>\n<p>🎯 <strong>Compatibilidad:</strong> Hasta 6 teclados y mouse</p>\n<p>🖥️ <strong>Requiere software:</strong> Logitech Unifying Software</p>\n<p>🔧 <strong>Modelo:</strong> 910-005235</p>\n<p>⚙️ <strong>Función:</strong> Unificación de dispositivos inalámbricos</p>",
@@ -25345,10 +25345,11 @@
       ],
       "collections": [],
       "sourceCategory": "Perifericos>pc",
-      "stockQuantity": 5,
-      "stockText": "5 disponibles",
+      "stockQuantity": 0,
+      "stockText": "Agotado",
       "model": "910-005235",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "90000088407",
@@ -25391,8 +25392,8 @@
       ],
       "collections": [],
       "sourceCategory": "Electros",
-      "stockQuantity": 18,
-      "stockText": "18 disponibles",
+      "stockQuantity": 17,
+      "stockText": "17 disponibles",
       "model": "TM30",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -25540,8 +25541,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 44,
-      "stockText": "44 disponibles",
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
       "model": "M650 Medium",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -25590,8 +25591,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 32,
-      "stockText": "32 disponibles",
+      "stockQuantity": 28,
+      "stockText": "28 disponibles",
       "model": "M650 Large",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -27135,8 +27136,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 5,
-      "stockText": "5 disponibles",
+      "stockQuantity": 4,
+      "stockText": "4 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -27594,8 +27595,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 6,
-      "stockText": "6 disponibles",
+      "stockQuantity": 4,
+      "stockText": "4 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -28367,8 +28368,8 @@
       ],
       "collections": [],
       "sourceCategory": "Bocina",
-      "stockQuantity": 8,
-      "stockText": "8 disponibles",
+      "stockQuantity": 4,
+      "stockText": "4 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -28860,8 +28861,8 @@
       ],
       "collections": [],
       "sourceCategory": "Audifono Con Microfono",
-      "stockQuantity": 7,
-      "stockText": "7 disponibles",
+      "stockQuantity": 6,
+      "stockText": "6 disponibles",
       "model": "Tune 730",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -28922,8 +28923,8 @@
       ],
       "collections": [],
       "sourceCategory": "Perifericos>pc",
-      "stockQuantity": 11,
-      "stockText": "11 disponibles",
+      "stockQuantity": 8,
+      "stockText": "8 disponibles",
       "model": "M850 Large",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -29265,8 +29266,8 @@
       ],
       "collections": [],
       "sourceCategory": "Audifono Con Microfono",
-      "stockQuantity": 4,
-      "stockText": "4 disponibles",
+      "stockQuantity": 5,
+      "stockText": "5 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -29637,7 +29638,7 @@
       "name": "Monitor Gamer 27″ AOC 27G50F Full HD 260Hz G-Sync Freesync",
       "spec": "Monitor gamer AOC 27G50F con pantalla LCD de 27″ y resolución Full HD. Soporta G-Sync y FreeSync con frecuencia de 260Hz.",
       "price": 10500.0,
-      "stock": true,
+      "stock": false,
       "specifications": [
         {
           "label": "Tamaño de pantalla",
@@ -29686,9 +29687,10 @@
       "subcategory": "De escritorio",
       "description": "<p>🖥️ <strong>Tamaño de pantalla:</strong> 27 pulgadas</p>\n<p>📺 <strong>Tipo de pantalla:</strong> LCD</p>\n<p>🎯 <strong>Resolución:</strong> 1920 x 1080 Full HD</p>\n<p>⚡ <strong>Frecuencia de actualización:</strong> 260 Hz</p>\n<p>🔄 <strong>Tecnologías:</strong> G-Sync, FreeSync</p>\n<p>🔌 <strong>Entradas:</strong> HDMI, DisplayPort</p>\n<p>🎨 <strong>Color:</strong> Negro</p>\n<p>🌈 <strong>HDR:</strong> High Dynamic Range</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/05/bd654487-38bc-448f-a8f5-4abd4ea32bf8.png",
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
-      "specificationsUpdated": "2026-10-21T14:55:09+00:00"
+      "stockQuantity": 0,
+      "stockText": "Agotado",
+      "specificationsUpdated": "2026-10-21T14:55:09+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "80000088700",
@@ -30120,7 +30122,7 @@
       "name": "Regleta Agiler 120V 15Amp 6 Salidas Cable 1.8M 1800W Power On Off",
       "spec": "Regleta 6 Salidas 120v 15amp 1800w Con Cable 1.8m Y Proteccion Sobrecarga",
       "price": 1200.0,
-      "stock": true,
+      "stock": false,
       "specifications": [
         {
           "label": "Voltaje",
@@ -30159,8 +30161,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104834/"
       ],
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
+      "stockQuantity": 0,
+      "stockText": "Agotado",
       "image": "img/catalogo/6237c0f1832ae7380967.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -30169,7 +30171,8 @@
       "subcategory": "Otros accesorios",
       "description": "<p>🔌 <strong>Voltaje:</strong> 120V</p>\n<p>⚡ <strong>Corriente:</strong> 15AMP</p>\n<p>🔋 <strong>Potencia:</strong> 1800W</p>\n<p>🔌 <strong>Salidas:</strong> 6</p>\n<p>📏 <strong>Longitud Cable:</strong> 1.8 metros (6 pies)</p>\n<p>🔄 <strong>Interruptor:</strong> Power On/Off</p>\n<p>🛡️ <strong>Protección:</strong> Sobrecarga</p>\n<p>🔌 <strong>Calibre Cable:</strong> 16AWG</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/05/674cd1e4-8135-4678-8b93-27baa51c87ac.png",
-      "specificationsUpdated": "2026-10-25T14:09:03+00:00"
+      "specificationsUpdated": "2026-10-25T14:09:03+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "800000106199",
@@ -30204,8 +30207,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/106199/"
       ],
-      "stockQuantity": 118,
-      "stockText": "118 disponibles",
+      "stockQuantity": 114,
+      "stockText": "114 disponibles",
       "image": "img/catalogo/9cf20fff0e0a8ceff8c2.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -30250,8 +30253,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/106200/"
       ],
-      "stockQuantity": 120,
-      "stockText": "120 disponibles",
+      "stockQuantity": 117,
+      "stockText": "117 disponibles",
       "image": "img/catalogo/7b0c2b6e293ec00b4ab5.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -30631,8 +30634,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/93772/"
       ],
-      "stockQuantity": 4,
-      "stockText": "4 disponibles",
+      "stockQuantity": 3,
+      "stockText": "3 disponibles",
       "image": "img/catalogo/24ed5eae6e7bd9434bb0.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -30800,7 +30803,7 @@
       "name": "NVR Hikvision 32 Canales, DS-7732NXI-K4/16P",
       "spec": "32 Canales\nIP, 4K, hasta 10TB\n16 Canales fisicos poe\n16 Canales por red\n4 Bahias de disco duro",
       "price": 86200.0,
-      "stock": true,
+      "stock": false,
       "specifications": [],
       "features": [
         "Hasta 32 entradas de cámara IP, plug & play con 16 interfaces de alimentación a través de Ethernet (PoE)",
@@ -30812,8 +30815,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/95029/"
       ],
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
+      "stockQuantity": 0,
+      "stockText": "Agotado",
       "image": "img/catalogo/d007515bdcff8e2e2e95.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -30822,7 +30825,8 @@
       "subcategory": "Otros accesorios",
       "description": "<p>Hasta 32 entradas de cámara IP, plug &amp; play con 16 interfaces de alimentación a través de Ethernet (PoE)</p>\n<p>Formatos de vídeo H.265+/H.265/H.264+/H.264</p>\n<p>Capacidad de decodificación de hasta 2 canales, 12 MP o 3 canales, 8 MP o 6 canales, 4 MP o 12 canales 1080p</p>\n<p>Hasta 256 Mbps de ancho de banda entrante</p>\n<p>Adopte la tecnología Hikvision Acusense para minimizar el esfuerzo manual y los costos de seguridad.</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/39f4c15a-6fc6-403a-8314-87ffe12b5d50.png",
-      "specificationsUpdated": "2026-10-26T16:35:49+00:00"
+      "specificationsUpdated": "2026-10-26T16:35:49+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "80000095032",
@@ -30857,8 +30861,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/95032/"
       ],
-      "stockQuantity": 168,
-      "stockText": "168 disponibles",
+      "stockQuantity": 167,
+      "stockText": "167 disponibles",
       "image": "img/catalogo/22bca6b0ff259569e518.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31100,8 +31104,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/96688/"
       ],
-      "stockQuantity": 13,
-      "stockText": "13 disponibles",
+      "stockQuantity": 11,
+      "stockText": "11 disponibles",
       "image": "img/catalogo/46e5127a34232bb633b3.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31309,8 +31313,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104662/"
       ],
-      "stockQuantity": 94,
-      "stockText": "94 disponibles",
+      "stockQuantity": 88,
+      "stockText": "88 disponibles",
       "image": "img/catalogo/c80a07cf78e30db29b5d.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31688,8 +31692,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104937/"
       ],
-      "stockQuantity": 71,
-      "stockText": "71 disponibles",
+      "stockQuantity": 70,
+      "stockText": "70 disponibles",
       "image": "img/catalogo/7c8e09174f51d0df3637.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31831,8 +31835,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104944/"
       ],
-      "stockQuantity": 65,
-      "stockText": "65 disponibles",
+      "stockQuantity": 57,
+      "stockText": "57 disponibles",
       "image": "img/catalogo/514780ee0d8ac3560099.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -32099,8 +32103,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/106085/"
       ],
-      "stockQuantity": 226,
-      "stockText": "226 disponibles",
+      "stockQuantity": 218,
+      "stockText": "218 disponibles",
       "image": "img/catalogo/742b2b8fb857b3f1ea45.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -32337,8 +32341,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/106630/"
       ],
-      "stockQuantity": 350,
-      "stockText": "350 disponibles",
+      "stockQuantity": 360,
+      "stockText": "360 disponibles",
       "image": "img/catalogo/7c60f9f771613cff6cf3.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -32739,7 +32743,7 @@
       "reference": "106933",
       "name": "Bulto Para Laptop Klip Xtreme Xpandpack 15.6″ Resistente Al Agua",
       "spec": "Mochila Resistente Al Agua Para Laptop 15.6″ Con Compartimento Para Tableta",
-      "price": 1700.0,
+      "price": 1600.0,
       "stock": true,
       "specifications": [
         {
@@ -32771,8 +32775,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/106933/"
       ],
-      "stockQuantity": 27,
-      "stockText": "27 disponibles",
+      "stockQuantity": 247,
+      "stockText": "247 disponibles",
       "image": "img/catalogo/0c233d8f51e56ee37a13.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -33350,8 +33354,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/108785/"
       ],
-      "stockQuantity": 38,
-      "stockText": "38 disponibles",
+      "stockQuantity": 10,
+      "stockText": "10 disponibles",
       "image": "img/catalogo/d36f3901edb4ec7be292.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -33902,8 +33906,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/110776/"
       ],
-      "stockQuantity": 14,
-      "stockText": "14 disponibles",
+      "stockQuantity": 17,
+      "stockText": "17 disponibles",
       "image": "img/catalogo/b987f2ae2c9fbe323250.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -34453,8 +34457,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104951/"
       ],
-      "stockQuantity": 47,
-      "stockText": "47 disponibles",
+      "stockQuantity": 31,
+      "stockText": "31 disponibles",
       "image": "img/catalogo/7f734bd09c1e441b8d20.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -34722,8 +34726,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/109403/"
       ],
-      "stockQuantity": 21,
-      "stockText": "21 disponibles",
+      "stockQuantity": 22,
+      "stockText": "22 disponibles",
       "image": "img/catalogo/a5db07a28a0539f1ba7e.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -34939,8 +34943,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/110684/"
       ],
-      "stockQuantity": 380,
-      "stockText": "380 disponibles",
+      "stockQuantity": 368,
+      "stockText": "368 disponibles",
       "image": "img/catalogo/66a46f029bd7e3956043.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -35095,8 +35099,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111193/"
       ],
-      "stockQuantity": 1750,
-      "stockText": "1750 disponibles",
+      "stockQuantity": 1747,
+      "stockText": "1747 disponibles",
       "image": "img/catalogo/45d743bcce5fb9ac4bba.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -35641,7 +35645,7 @@
       "name": "Mouse Gamer Myo Serie 4 6 Botones Velocidad Ajustable 800-3200 Dpi RGB Lighting",
       "spec": "Mouse Gamer Con 6 Botones Y DPI Ajustable Entre 800 Y 3200 Con Iluminacion RGB",
       "price": 500.0,
-      "stock": true,
+      "stock": false,
       "specifications": [
         {
           "label": "Botones",
@@ -35668,8 +35672,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/86693/"
       ],
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 0,
+      "stockText": "Agotado",
       "image": "img/catalogo/93a60b4aa06fcea49489.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -35680,7 +35684,8 @@
       "subcategory": "Mouse",
       "description": "<p>🖱️ <strong>Botones:</strong> 6</p>\n<p>🎛️ <strong>Velocidad Ajustable:</strong> 800 a 3200 DPI</p>\n<p>💡 <strong>Iluminacion:</strong> RGB Lighting</p>\n<p>🎮 <strong>Categoria:</strong> 278</p>\n<p>🔖 <strong>SKU:</strong> 86693</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/48a9ca30-4d3d-41f0-a9d5-3fcdc1cab80c.png",
-      "specificationsUpdated": "2026-10-29T16:41:20+00:00"
+      "specificationsUpdated": "2026-10-29T16:41:20+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "80000087677",
@@ -36163,8 +36168,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/89200/"
       ],
-      "stockQuantity": 54,
-      "stockText": "54 disponibles",
+      "stockQuantity": 50,
+      "stockText": "50 disponibles",
       "image": "img/catalogo/b60967ef1c1d49506cc5.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -36318,8 +36323,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/91231/"
       ],
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "image": "img/catalogo/d3651670a638ef645f19.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -36385,8 +36390,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/94293/"
       ],
-      "stockQuantity": 47,
-      "stockText": "47 disponibles",
+      "stockQuantity": 23,
+      "stockText": "23 disponibles",
       "image": "img/catalogo/a7e5e8fb9a88b1f2cf7b.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -36588,8 +36593,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/110388/"
       ],
-      "stockQuantity": 38,
-      "stockText": "38 disponibles",
+      "stockQuantity": 34,
+      "stockText": "34 disponibles",
       "image": "img/catalogo/e3e529a08227ee8eeb8e.jpg",
       "sourceCategory": "",
       "category": "Computadoras",
@@ -36699,8 +36704,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111235/"
       ],
-      "stockQuantity": 48,
-      "stockText": "48 disponibles",
+      "stockQuantity": 98,
+      "stockText": "98 disponibles",
       "image": "img/catalogo/6dda65cfaaf70e22b86b.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -36825,8 +36830,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111690/"
       ],
-      "stockQuantity": 77,
-      "stockText": "77 disponibles",
+      "stockQuantity": 75,
+      "stockText": "75 disponibles",
       "image": "img/catalogo/d4ff8661a67bfc35ab0e.png",
       "sourceCategory": "",
       "category": "Laptops",
@@ -36886,8 +36891,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111806/"
       ],
-      "stockQuantity": 16,
-      "stockText": "16 disponibles",
+      "stockQuantity": 14,
+      "stockText": "14 disponibles",
       "image": "img/catalogo/8428a77fa52febb2c53b.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -38034,8 +38039,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104628/"
       ],
-      "stockQuantity": 144,
-      "stockText": "144 disponibles",
+      "stockQuantity": 140,
+      "stockText": "140 disponibles",
       "image": "img/catalogo/0e15f33c496a0cccb3b2.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -38526,8 +38531,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/107471/"
       ],
-      "stockQuantity": 9,
-      "stockText": "9 disponibles",
+      "stockQuantity": 3,
+      "stockText": "3 disponibles",
       "image": "img/catalogo/0891ffb9a9ccb681f18c.webp",
       "sourceCategory": "",
       "category": "Monitores",
@@ -40071,8 +40076,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/96984/"
       ],
-      "stockQuantity": 13,
-      "stockText": "13 disponibles",
+      "stockQuantity": 9,
+      "stockText": "9 disponibles",
       "image": "img/catalogo/7b829574dafa00711aa0.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -40089,7 +40094,7 @@
       "name": "Teclado Multimedia Con Cable Dell Kb216 USB – Inglés Negro",
       "spec": "Teclado multimedia con cable Dell KB216 con conexión USB, distribución en idioma inglés y diseño en color negro.",
       "price": 800.0,
-      "stock": true,
+      "stock": false,
       "specifications": [
         {
           "label": "Tipo",
@@ -40120,8 +40125,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/107428/"
       ],
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
+      "stockQuantity": 0,
+      "stockText": "Agotado",
       "image": "img/catalogo/3df10fad1813be2e107d.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -40131,7 +40136,8 @@
       "description": "<p>⌨️ <strong>Tipo:</strong> Teclado multimedia con cable</p>\n<p>🏷️ <strong>Marca:</strong> Dell</p>\n<p>📌 <strong>Modelo:</strong> KB216</p>\n<p>🔌 <strong>Conectividad:</strong> USB</p>\n<p>🌐 <strong>Idioma:</strong> Inglés</p>\n<p>🎨 <strong>Color:</strong> Negro</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/09/9b82b547-42b9-4bfb-9b04-d15263842e5c.png",
       "model": "KB216",
-      "specificationsUpdated": "2026-11-07T16:09:02+00:00"
+      "specificationsUpdated": "2026-11-07T16:09:02+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "800000107564",
@@ -41021,8 +41027,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/89546/"
       ],
-      "stockQuantity": 43,
-      "stockText": "43 disponibles",
+      "stockQuantity": 38,
+      "stockText": "38 disponibles",
       "image": "img/catalogo/30501f8dfe5f5a51cbcf.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -41393,8 +41399,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111644/"
       ],
-      "stockQuantity": 91,
-      "stockText": "91 disponibles",
+      "stockQuantity": 76,
+      "stockText": "76 disponibles",
       "image": "img/catalogo/6f8f9ee34150d8ad4701.png",
       "sourceCategory": "",
       "category": "Monitores",
@@ -41625,8 +41631,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/109354/"
       ],
-      "stockQuantity": 46,
-      "stockText": "46 disponibles",
+      "stockQuantity": 42,
+      "stockText": "42 disponibles",
       "image": "img/catalogo/c3ed855883ff4551e1d6.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -41710,8 +41716,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/91621/"
       ],
-      "stockQuantity": 19,
-      "stockText": "19 disponibles",
+      "stockQuantity": 17,
+      "stockText": "17 disponibles",
       "image": "img/catalogo/1faeb49387e3d075a73c.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -43162,8 +43168,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/108535/"
       ],
-      "stockQuantity": 17,
-      "stockText": "17 disponibles",
+      "stockQuantity": 16,
+      "stockText": "16 disponibles",
       "image": "img/catalogo/4757b4ac3e0742c9f0ed.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -43223,8 +43229,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111990/"
       ],
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 19,
+      "stockText": "19 disponibles",
       "image": "img/catalogo/d7c6503681d766510d9b.webp",
       "sourceCategory": "",
       "category": "Monitores",
@@ -43926,8 +43932,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111097/"
       ],
-      "stockQuantity": 17,
-      "stockText": "17 disponibles",
+      "stockQuantity": 18,
+      "stockText": "18 disponibles",
       "image": "img/catalogo/06ece41b01547a816162.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -44364,7 +44370,7 @@
       "name": "Tóner Hp 105A W1105A Negro 1000 Páginas",
       "spec": "Cartucho de tóner HP 105A W1105A color negro con rendimiento aproximado de 1,000 páginas. Presentación con caja deteriorada.",
       "price": 3600.0,
-      "stock": true,
+      "stock": false,
       "specifications": [
         {
           "label": "Marca",
@@ -44395,8 +44401,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112182/"
       ],
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
+      "stockQuantity": 0,
+      "stockText": "Agotado",
       "image": "img/catalogo/305b662bb00984aa1598.webp",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -44406,7 +44412,8 @@
       "description": "<p>🏷️ <strong>Marca:</strong> HP</p>\n<p>🔢 <strong>Modelo:</strong> 105A (W1105A)</p>\n<p>🎨 <strong>Color:</strong> Negro</p>\n<p>📄 <strong>Rendimiento:</strong> 1,000 páginas</p>\n<p>🖨️ <strong>Compatibilidad:</strong> LaserJet 103A, 107A, 107R, 107W, 108A, 108W, 131A, 133PN, 135AG, 135R, 135W, 135WG, M137FNW</p>\n<p>📦 <strong>Estado del empaque:</strong> Caja deteriorada</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/11/hp-w1105a-105a-black-toner-58-98.webp",
       "model": "105A (W1105A)",
-      "specificationsUpdated": "2026-11-20T18:23:22+00:00"
+      "specificationsUpdated": "2026-11-20T18:23:22+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "80000093783",
@@ -44693,8 +44700,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/109360/"
       ],
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "image": "img/catalogo/f4a0ac10c947fdd54c2a.jpg",
       "sourceCategory": "",
       "category": "Monitores",
@@ -44816,8 +44823,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/109401/"
       ],
-      "stockQuantity": 200,
-      "stockText": "200 disponibles",
+      "stockQuantity": 199,
+      "stockText": "199 disponibles",
       "image": "img/catalogo/00009fa11e8b02b33c0d.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -45241,8 +45248,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111941/"
       ],
-      "stockQuantity": 55,
-      "stockText": "55 disponibles",
+      "stockQuantity": 66,
+      "stockText": "66 disponibles",
       "image": "img/catalogo/7629ba0550fa251f336e.webp",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -45485,34 +45492,38 @@
     {
       "id": "800000112070",
       "reference": "112070",
-      "name": "Altavoz Tipo Columna Hikvision 20W Exterior Ip66 Blanco",
-      "spec": "Altavoz tipo columna Hikvision de 20W con grado de protección IP66 para exterior, montaje en L y acabado en color blanco.",
+      "name": "Amplificador Hikvision Bluetooth 2 Canales 30W Por Canal",
+      "spec": "Amplificador Hikvision de 2 canales con conectividad Bluetooth y 30 W de potencia por canal. Diseñado para música ambiental con control de volumen independiente y operación en una zona.",
       "price": 7500.0,
       "stock": true,
       "specifications": [
-        {
-          "label": "Tipo de producto",
-          "value": "Altavoz tipo columna"
-        },
         {
           "label": "Marca",
           "value": "Hikvision"
         },
         {
+          "label": "Aplicación",
+          "value": "Música ambiental"
+        },
+        {
+          "label": "Conectividad",
+          "value": "Bluetooth"
+        },
+        {
+          "label": "Canales",
+          "value": "2 canales"
+        },
+        {
           "label": "Potencia",
-          "value": "20 Watts"
+          "value": "30 W por canal"
         },
         {
-          "label": "Color",
-          "value": "Blanco"
+          "label": "Control de volumen",
+          "value": "Independiente por canal"
         },
         {
-          "label": "Montaje",
-          "value": "En L"
-        },
-        {
-          "label": "Grado de protección",
-          "value": "Exterior IP66"
+          "label": "Zonas",
+          "value": "Una zona"
         }
       ],
       "features": [],
@@ -45527,9 +45538,9 @@
       "brand": "Hikvision",
       "collections": [],
       "subcategory": "Otros accesorios",
-      "description": "<p>🔊 <strong>Tipo de producto:</strong> Altavoz tipo columna</p>\n<p>🏷️ <strong>Marca:</strong> Hikvision</p>\n<p>⚡ <strong>Potencia:</strong> 20 Watts</p>\n<p>🎨 <strong>Color:</strong> Blanco</p>\n<p>🛠️ <strong>Montaje:</strong> En L</p>\n<p>🛡️ <strong>Grado de protección:</strong> Exterior IP66</p>",
+      "description": "<p>🏷️ <strong>Marca:</strong> Hikvision</p>\n<p>📻 <strong>Aplicación:</strong> Música ambiental</p>\n<p>📶 <strong>Conectividad:</strong> Bluetooth</p>\n<p>🎛️ <strong>Canales:</strong> 2 canales</p>\n<p>⚡ <strong>Potencia:</strong> 30 W por canal</p>\n<p>🎚️ <strong>Control de volumen:</strong> Independiente por canal</p>\n<p>📍 <strong>Zonas:</strong> Una zona</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/11/5fa58c20-25c2-43ed-b190-b62f83b321d7.webp",
-      "specificationsUpdated": "2026-11-21T17:10:12+00:00"
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00"
     },
     {
       "id": "80000082650",
@@ -45663,8 +45674,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/90655/"
       ],
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 22,
+      "stockText": "22 disponibles",
       "image": "img/catalogo/2540104dfdfad694df64.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -45996,8 +46007,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112033/"
       ],
-      "stockQuantity": 191,
-      "stockText": "191 disponibles",
+      "stockQuantity": 190,
+      "stockText": "190 disponibles",
       "image": "img/catalogo/250be828ee5fba5a3468.png",
       "sourceCategory": "",
       "category": "Laptops",
@@ -46070,8 +46081,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112034/"
       ],
-      "stockQuantity": 57,
-      "stockText": "57 disponibles",
+      "stockQuantity": 56,
+      "stockText": "56 disponibles",
       "image": "img/catalogo/9ebbdbb36f5e43cb6b13.png",
       "sourceCategory": "",
       "category": "Laptops",
@@ -46235,8 +46246,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/96365/"
       ],
-      "stockQuantity": 4,
-      "stockText": "4 disponibles",
+      "stockQuantity": 3,
+      "stockText": "3 disponibles",
       "image": "img/catalogo/a87b7a493178985a179f.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -46292,8 +46303,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/109404/"
       ],
-      "stockQuantity": 103,
-      "stockText": "103 disponibles",
+      "stockQuantity": 99,
+      "stockText": "99 disponibles",
       "image": "img/catalogo/6f1e433877b6cf040b1c.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -46581,8 +46592,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/110112/"
       ],
-      "stockQuantity": 39,
-      "stockText": "39 disponibles",
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
       "image": "img/catalogo/dcac79bdb881d664393f.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -46683,8 +46694,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111589/"
       ],
-      "stockQuantity": 80,
-      "stockText": "80 disponibles",
+      "stockQuantity": 81,
+      "stockText": "81 disponibles",
       "image": "img/catalogo/12d312146b8aff05e785.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -46840,8 +46851,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111594/"
       ],
-      "stockQuantity": 27,
-      "stockText": "27 disponibles",
+      "stockQuantity": 31,
+      "stockText": "31 disponibles",
       "image": "img/catalogo/5a571e25d8cf7815e05d.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -47014,8 +47025,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111598/"
       ],
-      "stockQuantity": 48,
-      "stockText": "48 disponibles",
+      "stockQuantity": 54,
+      "stockText": "54 disponibles",
       "image": "img/catalogo/c06d8d28eb0f9c51cc0e.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -47068,8 +47079,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111602/"
       ],
-      "stockQuantity": 64,
-      "stockText": "64 disponibles",
+      "stockQuantity": 68,
+      "stockText": "68 disponibles",
       "image": "img/catalogo/d1b99afa085bb2a76170.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -47228,8 +47239,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/108499/"
       ],
-      "stockQuantity": 8,
-      "stockText": "8 disponibles",
+      "stockQuantity": 5,
+      "stockText": "5 disponibles",
       "image": "img/catalogo/f4066af73aecb26a64ed.jpg",
       "sourceCategory": "",
       "category": "Componentes",
@@ -47287,8 +47298,8 @@
       "collections": [],
       "subcategory": "Discos SSD",
       "description": "<p>💾 <strong>Capacidad:</strong> 256GB</p>\n<p>📏 <strong>Formato:</strong> 2.5 pulgadas</p>\n<p>🔗 <strong>Interfaz:</strong> SATA3</p>\n<p>⚡ <strong>Velocidad De Lectura:</strong> Hasta 550 MB/s</p>\n<p>⚡ <strong>Velocidad De Escritura:</strong> Hasta 520 MB/s</p>\n<p>🎨 <strong>Color:</strong> Negro</p>",
-      "specificationsUpdated": "2026-12-02T07:37:16+00:00",
-      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/22584dce-d20a-40c9-824e-b696e8d4e9f8.png"
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/22584dce-d20a-40c9-824e-b696e8d4e9f8.png",
+      "specificationsUpdated": "2026-12-02T07:37:16+00:00"
     },
     {
       "id": "800000107236",
@@ -47332,10 +47343,1201 @@
       "collections": [],
       "subcategory": "Audífonos",
       "description": "<p>🎧 <strong>Tipo:</strong> Audífonos inalámbricos TWS con micrófono</p>\n<p>📶 <strong>Conectividad:</strong> Bluetooth 5.1</p>\n<p>🔋 <strong>Autonomía:</strong> Hasta 12 horas de reproducción (con estuche de carga)</p>\n<p>🎨 <strong>Color:</strong> Negro</p>\n<p>🏷️ <strong>Modelo:</strong> Xound (XTH-701)</p>",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/181f4dcf-4860-4f26-86aa-00609e5ef600.webp",
       "model": "Xound (XTH-701)",
-      "specificationsUpdated": "2026-12-02T07:37:16+00:00",
-      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/181f4dcf-4860-4f26-86aa-00609e5ef600.webp"
+      "specificationsUpdated": "2026-12-02T07:37:16+00:00"
+    },
+    {
+      "id": "80000087898",
+      "reference": "87898",
+      "name": "Impresora Epson Ecotank M2170 Blanco Y Negro Duplex Ethernet",
+      "spec": "Impresora Blanco Y Negro Con Duplex Ethernet Y Escaneo",
+      "price": 27600.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo",
+          "value": "Impresora Blanco y Negro"
+        },
+        {
+          "label": "Funciones",
+          "value": "Impresion, Escaneo, Copia"
+        },
+        {
+          "label": "Conectividad",
+          "value": "Ethernet, USB 2.0, Inalámbrica"
+        },
+        {
+          "label": "Resolución",
+          "value": "Hasta 1200 x 2400 dpi"
+        },
+        {
+          "label": "Velocidad",
+          "value": "39 páginas por minuto"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/87898/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/e39f8097cb8618174089.jpg",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Epson",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>🖨️ <strong>Tipo:</strong> Impresora Blanco y Negro</p>\n<p>🔄 <strong>Funciones:</strong> Impresion, Escaneo, Copia</p>\n<p>🔌 <strong>Conectividad:</strong> Ethernet, USB 2.0, Inalámbrica</p>\n<p>🎯 <strong>Resolución:</strong> Hasta 1200 x 2400 dpi</p>\n<p>⚡ <strong>Velocidad:</strong> 39 páginas por minuto</p>",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/e1033380-e0c2-4729-bba3-6c4bba318f92.png"
+    },
+    {
+      "id": "80000089411",
+      "reference": "89411",
+      "name": "TECLADO XTECH USB ESTANDAR NEGRO, INGLES (XTK-092E)",
+      "spec": "",
+      "price": 400.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/89411/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/37b801da27ca3bd0bc72.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Teclados",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/c4969b20-bc41-4160-8ef2-8d62f1e7b719.png"
+    },
+    {
+      "id": "80000090263",
+      "reference": "90263",
+      "name": "Mesa Xtech Con Tope Y Bandeja Para Teclado Color Ebano",
+      "spec": "Mesa con tope y bandeja para teclado color ebano",
+      "price": 2900.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo",
+          "value": "Mesa con tope"
+        },
+        {
+          "label": "Accesorio",
+          "value": "Bandeja para teclado"
+        },
+        {
+          "label": "Color",
+          "value": "Ebano"
+        },
+        {
+          "label": "SKU",
+          "value": "90263"
+        },
+        {
+          "label": "Categoría",
+          "value": "Muebles"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/90263/"
+      ],
+      "stockQuantity": 58,
+      "stockText": "58 disponibles",
+      "image": "img/catalogo/b737fcc1779743e1539e.jpg",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>🪑 <strong>Tipo:</strong> Mesa con tope</p>\n<p>🖥️ <strong>Accesorio:</strong> Bandeja para teclado</p>\n<p>🎨 <strong>Color:</strong> Ebano</p>\n<p>📦 <strong>SKU:</strong> 90263</p>\n<p>🛋️ <strong>Categoría:</strong> Muebles</p>",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/358729e7-4f26-4ee9-a553-a1308128553d-1.png"
+    },
+    {
+      "id": "80000094232",
+      "reference": "94232",
+      "name": "Mouse Optico Klipx Krown Vertical 6 Botones 1600 Dpi Black",
+      "spec": "Mouse óptico vertical negro con 6 botones y 1600 dpi",
+      "price": 700.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo",
+          "value": "Mouse óptico vertical"
+        },
+        {
+          "label": "Botones",
+          "value": "6 botones"
+        },
+        {
+          "label": "Resolución",
+          "value": "1600 DPI"
+        },
+        {
+          "label": "Color",
+          "value": "Negro"
+        },
+        {
+          "label": "Conectividad",
+          "value": "Cable USB"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/94232/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/fbf20d745439be313210.jpg",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Mouse",
+      "description": "<p>🖱️ <strong>Tipo:</strong> Mouse óptico vertical</p>\n<p>🎛️ <strong>Botones:</strong> 6 botones</p>\n<p>🎯 <strong>Resolución:</strong> 1600 DPI</p>\n<p>🎨 <strong>Color:</strong> Negro</p>\n<p>🔌 <strong>Conectividad:</strong> Cable USB</p>",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/c9ce5e8b-7e29-446c-994e-08ee0d433744.png"
+    },
+    {
+      "id": "80000094823",
+      "reference": "94823",
+      "name": "BULTO DE NOTEBOOK TIPO MOCHILA XTECH HARKER 15.6″ CON DETALLES NEGROS (XTB-213)",
+      "spec": "",
+      "price": 1100.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/94823/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/d1184e5f5d8841720df8.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/05695c06-d73c-421e-9346-3959b0a1c49e.png"
+    },
+    {
+      "id": "80000095114",
+      "reference": "95114",
+      "name": "MOUSE PAD XTECH DISNEY PRINCES, SUPERFICIE DE TELA, DIMENSIONES 22X18X0,2CM (XTA-D100PS)",
+      "spec": "",
+      "price": 100.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/95114/"
+      ],
+      "stockQuantity": 100,
+      "stockText": "100 disponibles",
+      "image": "img/catalogo/7dfb8662646d858debfe.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Mouse pads",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/dde441fd-6900-4730-8e07-616709219bb5.png"
+    },
+    {
+      "id": "800000106026",
+      "reference": "106026",
+      "name": "AUDIFONO CON MICROFONO XTECH AURAX, BLUETOOTH 5.0, BATERIA RECARGABLE. HASTA 8 HORAS DE REPRODUCCION, CONTROLES INTEGRADOS, NEGRO (XTH-614)",
+      "spec": "",
+      "price": 500.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/106026/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/b10443b4035a1daa5cf7.png",
+      "sourceCategory": "",
+      "category": "Audio y Video",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Audífonos",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/fd98b847-9ae9-45e9-852e-fa32cf57a127.png"
+    },
+    {
+      "id": "800000108471",
+      "reference": "108471",
+      "name": "Audífono Con Micrófono Xtech USB Estéreo Para Conferencias",
+      "spec": "Auricular estéreo Xtech con micrófono integrado y conexión USB 2.0, diseñado con estructura liviana para optimizar la comodidad en conferencias.",
+      "price": 600.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Marca",
+          "value": "Xtech"
+        },
+        {
+          "label": "Tipo",
+          "value": "Audífono con micrófono"
+        },
+        {
+          "label": "Conectividad",
+          "value": "USB 2.0"
+        },
+        {
+          "label": "Audio",
+          "value": "Estéreo"
+        },
+        {
+          "label": "Diseño",
+          "value": "Estructura liviana para conferencias"
+        },
+        {
+          "label": "SKU",
+          "value": "108471"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/108471/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/7030581f234d66624af9.png",
+      "sourceCategory": "",
+      "category": "Audio y Video",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Audífonos",
+      "description": "<p>🏷️ <strong>Marca:</strong> Xtech</p>\n<p>🎧 <strong>Tipo:</strong> Audífono con micrófono</p>\n<p>🔌 <strong>Conectividad:</strong> USB 2.0</p>\n<p>🔊 <strong>Audio:</strong> Estéreo</p>\n<p>⚙️ <strong>Diseño:</strong> Estructura liviana para conferencias</p>\n<p>🔢 <strong>SKU:</strong> 108471</p>",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/bf3bc0c8-d00e-432e-8f12-07d392c27fc7.png"
+    },
+    {
+      "id": "800000109464",
+      "reference": "109464",
+      "name": "Bulto Para Laptop Klip Xtreme Execback 15.6″ Tipo Mochila Gris",
+      "spec": "Mochila para laptop de 15.6 pulgadas con capacidad hasta 33 libras color gris",
+      "price": 1600.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo",
+          "value": "Mochila para laptop"
+        },
+        {
+          "label": "Tamaño compatible",
+          "value": "Hasta 15.6 pulgadas"
+        },
+        {
+          "label": "Capacidad de carga",
+          "value": "Soporta hasta 33 lbs"
+        },
+        {
+          "label": "Color",
+          "value": "Gris"
+        },
+        {
+          "label": "Marca",
+          "value": "Klip Xtreme"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/109464/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/2f99c0c7b1935c8341b3.jpg",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>🎒 <strong>Tipo:</strong> Mochila para laptop</p>\n<p>💻 <strong>Tamaño compatible:</strong> Hasta 15.6 pulgadas</p>\n<p>⚖️ <strong>Capacidad de carga:</strong> Soporta hasta 33 lbs</p>\n<p>🎨 <strong>Color:</strong> Gris</p>\n<p>🔒 <strong>Marca:</strong> Klip Xtreme</p>",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/05/2e56ff66-35aa-4f64-9434-4cb695110f14.png"
+    },
+    {
+      "id": "800000109979",
+      "reference": "109979",
+      "name": "Soporte Klipx De Escritorio Plegable Compatible Hasta 13 Pulgadas",
+      "spec": "Soporte De Escritorio Plegable Compatible Con Dispositivos Hasta 13 Pulgadas",
+      "price": 2000.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Compatibilidad",
+          "value": "Smartphones, tablets y monitores portátiles hasta 13″"
+        },
+        {
+          "label": "Tipo",
+          "value": "Soporte de escritorio plegable"
+        },
+        {
+          "label": "Material",
+          "value": "No especificado"
+        },
+        {
+          "label": "Funcionalidad",
+          "value": "Ajustable y portátil"
+        },
+        {
+          "label": "Modelo",
+          "value": "KMM-100"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/109979/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/feedd6afbc5f72f0b2ee.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>📱 <strong>Compatibilidad:</strong> Smartphones, tablets y monitores portátiles hasta 13″</p>\n<p>🪑 <strong>Tipo:</strong> Soporte de escritorio plegable</p>\n<p>🔧 <strong>Material:</strong> No especificado</p>\n<p>⚙️ <strong>Funcionalidad:</strong> Ajustable y portátil</p>\n<p>📦 <strong>Modelo:</strong> KMM-100</p>",
+      "model": "KMM-100",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/a6c779da-18ef-45cd-90c9-d3b30ee03647.png"
+    },
+    {
+      "id": "800000110594",
+      "reference": "110594",
+      "name": "Impresora Fotográfica Inalámbrica Epson Ecotank L8050 6 Colores Wi-Fi",
+      "spec": "Impresora fotográfica inalámbrica con sistema de tinta continua de 6 colores y conectividad Wi-Fi. Permite impresión sin bordes hasta A4 y directa sobre CD/DVD.",
+      "price": 32000.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Sistema de tinta",
+          "value": "Continuo de 6 colores"
+        },
+        {
+          "label": "Conectividad",
+          "value": "Wi-Fi y Wi-Fi Direct"
+        },
+        {
+          "label": "Impresión sin bordes",
+          "value": "Hasta tamaño A4"
+        },
+        {
+          "label": "Velocidad de impresión",
+          "value": "22 ppm negro y color"
+        },
+        {
+          "label": "Impresión directa",
+          "value": "CD/DVD y tarjetas PVC"
+        },
+        {
+          "label": "Resolución máxima",
+          "value": "5760 x 1440 dpi"
+        },
+        {
+          "label": "Compatibilidad móvil",
+          "value": "Epson Smart Panel"
+        },
+        {
+          "label": "Costo de impresión",
+          "value": "Bajo"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/110594/"
+      ],
+      "stockQuantity": 8,
+      "stockText": "8 disponibles",
+      "image": "img/catalogo/8f1f9575f9945cfb7d41.jpg",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Epson",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>🖨️ <strong>Sistema de tinta:</strong> Continuo de 6 colores</p>\n<p>📶 <strong>Conectividad:</strong> Wi-Fi y Wi-Fi Direct</p>\n<p>🖼️ <strong>Impresión sin bordes:</strong> Hasta tamaño A4</p>\n<p>⏱️ <strong>Velocidad de impresión:</strong> 22 ppm negro y color</p>\n<p>💿 <strong>Impresión directa:</strong> CD/DVD y tarjetas PVC</p>\n<p>🎯 <strong>Resolución máxima:</strong> 5760 x 1440 dpi</p>\n<p>📱 <strong>Compatibilidad móvil:</strong> Epson Smart Panel</p>\n<p>💰 <strong>Costo de impresión:</strong> Bajo</p>",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/06/28ed1f48-a38a-4d00-8f17-e78821729ad7.png"
+    },
+    {
+      "id": "800000110910",
+      "reference": "110910",
+      "name": "Audífonos Con Micrófono Klip Xtreme Duocom Kch-910 Bluetooth",
+      "spec": "Audífonos estéreo inalámbricos con tecnología Bluetooth 5.2, sistema de cancelación de ruido ambiental (ENC) para el micrófono y hasta 70 horas de autonomía con base de carga magnética.",
+      "price": 3000.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Marca",
+          "value": "Klip Xtreme"
+        },
+        {
+          "label": "Modelo",
+          "value": "Duocom (KCH-910)"
+        },
+        {
+          "label": "Conectividad",
+          "value": "Bluetooth 5.2"
+        },
+        {
+          "label": "Audio",
+          "value": "Estéreo"
+        },
+        {
+          "label": "Autonomía",
+          "value": "Hasta 70 horas"
+        },
+        {
+          "label": "Carga",
+          "value": "Base magnética"
+        },
+        {
+          "label": "Controles",
+          "value": "Control de volumen"
+        },
+        {
+          "label": "Tecnología de micrófono",
+          "value": "ENC (Control de Ruido del Entorno)"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/110910/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/1bb595e2bfcc8a4ab7c0.png",
+      "sourceCategory": "",
+      "category": "Audio y Video",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Audífonos",
+      "description": "<p>🏷️ <strong>Marca:</strong> Klip Xtreme</p>\n<p>📦 <strong>Modelo:</strong> Duocom (KCH-910)</p>\n<p>📶 <strong>Conectividad:</strong> Bluetooth 5.2</p>\n<p>🔊 <strong>Audio:</strong> Estéreo</p>\n<p>🔋 <strong>Autonomía:</strong> Hasta 70 horas</p>\n<p>🧲 <strong>Carga:</strong> Base magnética</p>\n<p>🎛️ <strong>Controles:</strong> Control de volumen</p>\n<p>🎙️ <strong>Tecnología de micrófono:</strong> ENC (Control de Ruido del Entorno)</p>",
+      "model": "Duocom (KCH-910)",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/51a48fe2-0569-48f5-98c5-66126267cdb1.png"
+    },
+    {
+      "id": "800000111310",
+      "reference": "111310",
+      "name": "Soporte De Techo Para Proyector Klipx Ajustable 20Kg",
+      "spec": "Soporte de techo KlipX para proyector con longitud ajustable de 43 cm a 65 cm, capacidad de carga de 20 kg e incluye nivel de burbuja para su instalación.",
+      "price": 1600.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Marca",
+          "value": "KlipX"
+        },
+        {
+          "label": "Tipo de montaje",
+          "value": "Techo"
+        },
+        {
+          "label": "Color",
+          "value": "Blanco"
+        },
+        {
+          "label": "Longitud ajustable",
+          "value": "43 cm a 65 cm"
+        },
+        {
+          "label": "Brazos",
+          "value": "Hasta 9.4 cm en diagonal"
+        },
+        {
+          "label": "Capacidad de carga",
+          "value": "Hasta 20 kg (42 lb)"
+        },
+        {
+          "label": "Accesorios incluidos",
+          "value": "Nivel de burbuja"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/111310/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/467c551b911c5c63a230.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>🏷️ <strong>Marca:</strong> KlipX</p>\n<p>📌 <strong>Tipo de montaje:</strong> Techo</p>\n<p>🎨 <strong>Color:</strong> Blanco</p>\n<p>📏 <strong>Longitud ajustable:</strong> 43 cm a 65 cm</p>\n<p>📐 <strong>Brazos:</strong> Hasta 9.4 cm en diagonal</p>\n<p>🏋️ <strong>Capacidad de carga:</strong> Hasta 20 kg (42 lb)</p>\n<p>🛠️ <strong>Accesorios incluidos:</strong> Nivel de burbuja</p>",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/08/5bfac832-8974-4d9a-8e43-e0376c7b78e4.png"
+    },
+    {
+      "id": "800000112078",
+      "reference": "112078",
+      "name": "CARGADOR DE PARED KLIP XTREME, DOBLE PUERTO USB-C, 65W POR CADA PUERTO, CON TECNOLOGÍA GAN – (KMC-490)",
+      "spec": "",
+      "price": 1300.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112078/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/2c189ab23d688245dce6.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/29ff34ed-9ecb-4ede-b2fc-a84db03f71e1.png"
+    },
+    {
+      "id": "800000112079",
+      "reference": "112079",
+      "name": "BULTO PARA LAPTOP KLIP XTREME ARLES 15.6″ TIPO MOCHILA, MATERIAL RESISTENTE AL AGUA, NEGRO (KNB-576)",
+      "spec": "",
+      "price": 1300.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112079/"
+      ],
+      "stockQuantity": 30,
+      "stockText": "30 disponibles",
+      "image": "img/catalogo/6653ce0b0748216678d3.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/6651990a-3ee6-4e08-bdfa-1e9999902c25.png"
+    },
+    {
+      "id": "800000112081",
+      "reference": "112081",
+      "name": "BULTO PARA LAPTOP KLIP XTREME SQUARESHIELD 15.6″ TIPO SLEEVE, GRIS (KNS-220GR)",
+      "spec": "",
+      "price": 700.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112081/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/d24b484182c21f2230fd.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/992a8b9b-5a50-4e06-8326-f8ab82da28ea.png"
+    },
+    {
+      "id": "800000112082",
+      "reference": "112082",
+      "name": "BULTO PARA LAPTOP KLIPX SQUAREPRO 15.6″ TIPO SLEEVE, MARRON (KNS-420BR)",
+      "spec": "",
+      "price": 800.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112082/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/500e1e820b2b3cd6712e.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/d79c3eb6-9794-498e-902a-3755d1849a3d.png"
+    },
+    {
+      "id": "800000112083",
+      "reference": "112083",
+      "name": "SOPORTE KLIP XTREME DOBLE PARA MONITORES PLANOS O CURVOS 13-32″ NEGRO, BRACKET TIPO C, SOPORTA HASTA 17.6LB POR CADA BRAZO (KMM-410)",
+      "spec": "",
+      "price": 2700.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112083/"
+      ],
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
+      "image": "img/catalogo/9aaab2cc7bb1deaeddc2.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/b024e125-6e24-469f-a531-7c6ce2f32928.png"
+    },
+    {
+      "id": "800000112084",
+      "reference": "112084",
+      "name": "AUDIFONO CON MICROFONO KLIPX XTREME QUAN BUDS, BLUETOOTH 6.0, HASTA 25 HORAS DE REPRODUCCION COMBINADA, RESISTE SALPICADURA DE SUDOR Y AGUA, ESTUCHE CON BATERIA, NEGRO (KTE-011BK)",
+      "spec": "",
+      "price": 800.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112084/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/9fc75d5deba70e46d72e.png",
+      "sourceCategory": "",
+      "category": "Audio y Video",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Audífonos",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/066c22cc-56d4-46b8-b210-643ea5e42c87.png"
+    },
+    {
+      "id": "800000112085",
+      "reference": "112085",
+      "name": "AUDIFONO CON MICROFONO KLIPX XTREME QUAN BUDS, BLUETOOTH 6.0, HASTA 25 HORAS DE REPRODUCCION COMBINADA, RESISTE SALPICADURA DE SUDOR Y AGUA, ESTUCHE CON BATERIA, BLANCO (KTE-011WH)",
+      "spec": "",
+      "price": 800.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112085/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/09d23733c299b8e06276.png",
+      "sourceCategory": "",
+      "category": "Audio y Video",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Audífonos",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/0acabedb-e542-4bbe-a73c-d3bc145dd4fc.png"
+    },
+    {
+      "id": "800000112086",
+      "reference": "112086",
+      "name": "BOCINA KLIPX ULTRABLASTER, 100 WATTS RMS, 2 MICROFONOS WIRELESS, 1 X TRIPODE, SUBWOOFER 8″ + 1 TWEETER 1.5″, BT, TWS, PUERTOS USB, AUX, TF, MILTICOLOR LED 6, 8 HORAS DE REPRODUCCION (KLS-653)",
+      "spec": "",
+      "price": 6600.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112086/"
+      ],
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
+      "image": "img/catalogo/a29dc8950c7e072f939d.png",
+      "sourceCategory": "",
+      "category": "Audio y Video",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Bocinas",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/0856a8a6-64f4-48b1-a029-31c41c58b440.png"
+    },
+    {
+      "id": "800000112087",
+      "reference": "112087",
+      "name": "BOCINA KLIP XTREME BOOMFIRE PRO II, 100 WATTS RMS, 1 X MICROFONO WIRELESS, 2X ENTRADA PARA MICROFONO CON CABLE, BT 5.0, TWS, PUERTOS USB, LECTOR MICRO SD, 11 MODOS LUCES LEDS (KLS-663)",
+      "spec": "",
+      "price": 12400.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112087/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/1929212cf95778a87507.png",
+      "sourceCategory": "",
+      "category": "Audio y Video",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Bocinas",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/cf314e93-0a49-4cea-8cbc-15f5fc2c496f.png"
+    },
+    {
+      "id": "800000112088",
+      "reference": "112088",
+      "name": "CARGADOR PARA CARRO WIRELESS KLIP XTREME POWERCAR DOCK, CARGA RAPIDA 15W USB-C, MAGNETICO (MAGSAFE), FLEXIBLE, (KCW-250)",
+      "spec": "",
+      "price": 1200.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112088/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/db0950b74af1ffd393e9.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/76909871-9759-464a-a532-3834c38ba613.png"
+    },
+    {
+      "id": "800000112089",
+      "reference": "112089",
+      "name": "CARGADOR DE PARED UNIVERSAL PARA VIAJE KLIP XTREME UNI 30, 30W 2X PUERTOS USB-C, 1X USB-A (KMC-350)",
+      "spec": "",
+      "price": 1300.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112089/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/80b1cd1695efe47fd19b.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/943828b8-94e3-491a-9267-64f4c1285e73.png"
+    },
+    {
+      "id": "800000112090",
+      "reference": "112090",
+      "name": "CARGADOR DE PARED UNIVERSAL PARA VIAJE KLIP XTREME UNI 100, 100W 3X PUERTOS USB-C, 1X USB-A (KMC-750)",
+      "spec": "",
+      "price": 3000.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112090/"
+      ],
+      "stockQuantity": 50,
+      "stockText": "50 disponibles",
+      "image": "img/catalogo/a446483103ef53b63370.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/ff44c742-b7a0-42da-bf9a-0b762cdb0592.png"
+    },
+    {
+      "id": "800000112093",
+      "reference": "112093",
+      "name": "MOUSE WIRELESS KLIP XTREME VERTICAL ULTRA EVEREST NAX, 6 BOTONES ERGONOMICO, 2.4 GHZ,800/1200/1600DPI, BATERIA INTERNA RECARGABLE, HASTA 48 HORAS DE USO, NEGRO",
+      "spec": "",
+      "price": 1100.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112093/"
+      ],
+      "stockQuantity": 30,
+      "stockText": "30 disponibles",
+      "image": "img/catalogo/d23aea64f47a357d8cb7.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Mouse",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/665e0b24-4abd-412c-b1b0-8ec5a3fa6ee6.png"
+    },
+    {
+      "id": "800000112094",
+      "reference": "112094",
+      "name": "TECLADO MOUSE KLIP XTREME LINKEY DUO, BT 5.1, MULTIMEDIA, DISEÑO PRIMIUM, MOUSE CON 3 BOTONES, 1600 DPI, BATERIA RECARGABLE, ESPAÑOL (KBK-850)",
+      "spec": "",
+      "price": 2100.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112094/"
+      ],
+      "stockQuantity": 36,
+      "stockText": "36 disponibles",
+      "image": "img/catalogo/0407aeaa2734a4e9f865.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Combos de teclado y mouse",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/6d6f7949-312f-406e-99ed-da8b44873a36.png"
+    },
+    {
+      "id": "800000112095",
+      "reference": "112095",
+      "name": "TECLADO WIRELESS KLIP XTREME CURVELINK, CURVO, TRIMODO (BT / WIRELESS / CABLE UCB-C, ESPAÑOL, NEGRO",
+      "spec": "",
+      "price": 2600.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112095/"
+      ],
+      "stockQuantity": 30,
+      "stockText": "30 disponibles",
+      "image": "img/catalogo/6420e84e98950ea58184.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Teclados",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/814aa94f-25b8-4fad-837a-2874df6087f6.png"
+    },
+    {
+      "id": "800000112096",
+      "reference": "112096",
+      "name": "BULTO PARA TABLETA KLIP XTREME 11″ TIPO SLEEVE – GRIS (KNS-411GR)",
+      "spec": "",
+      "price": 600.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112096/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/9064bf12429d928ff881.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/6b22c01a-3f36-4428-8e7d-c9acd0c81066.png"
+    },
+    {
+      "id": "800000112097",
+      "reference": "112097",
+      "name": "BULTO PARA TABLETA KLIP XTREME 11″ TIPO SLEEVE – AZUL (KNS-411BL)",
+      "spec": "",
+      "price": 600.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112097/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/d79fd5e546b84e0de46c.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Klip Xtreme",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/8b0583b5-80c9-4705-b9cb-a04d21c9469f.png"
+    },
+    {
+      "id": "800000112098",
+      "reference": "112098",
+      "name": "SILLA GAMING PRIMUS THRONOS 103T, JUJUTSU KAISEN, ESPALDAR ALTO AJUSTABLE, REPOSO DE BRAZOS, ESPALDA Y CABEZA, ALTURA AJUSTABLE Y BASE CON RUEDAS ROBUSTAS, (PCH-C105JK)",
+      "spec": "",
+      "price": 14100.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112098/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/8bbac32ec84c3dab2bad.png",
+      "sourceCategory": "",
+      "category": "Mobiliario",
+      "brand": "Primus",
+      "collections": [
+        "Zona Gamer"
+      ],
+      "subcategory": "Sillas",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/520dd696-99a8-4cca-8619-06f403698cc0.png"
+    },
+    {
+      "id": "800000112099",
+      "reference": "112099",
+      "name": "AUDIFONO XTECH IN EAR, USB-C, CONTROL DE VOLUMEN, (XTH-300)",
+      "spec": "",
+      "price": 300.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112099/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/5ca3c269ded3a5fde985.png",
+      "sourceCategory": "",
+      "category": "Audio y Video",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Audífonos",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/825e49c0-b21d-477b-883f-863b54550e43.png"
+    },
+    {
+      "id": "800000112100",
+      "reference": "112100",
+      "name": "MOUSE XTECH GAMING INALAMBRICO , 1600DPI, 4 BOTONES, AZUL, XTM-315BL",
+      "spec": "",
+      "price": 300.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112100/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/4850004f32ca4d69baf2.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Xtech",
+      "collections": [
+        "Zona Gamer"
+      ],
+      "subcategory": "Mouse",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/2e1d6cc6-c0fd-4771-90a1-05ca907ff1e2.png"
+    },
+    {
+      "id": "800000112101",
+      "reference": "112101",
+      "name": "BULTO PARA LAPTOP XTECH DURHAM 15.6″ TIPO MOCHILA, POLIESTER, COLOR AZUL (XTB-220)",
+      "spec": "",
+      "price": 800.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112101/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/02f49d6c8ac4fd7685b5.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/686f16cf-509e-4b3b-afde-209a52fd68b3.png"
+    },
+    {
+      "id": "800000112102",
+      "reference": "112102",
+      "name": "BULTO PARA LAPTOP XTECH DURHAM 15.6″ TIPO MOCHILA, POLIESTER, COLOR NEGRO (XTB-222)",
+      "spec": "",
+      "price": 900.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112102/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/745589d6e6ffe4b78a16.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/abb3105b-58f4-4087-8766-f643ce3f785f.png"
+    },
+    {
+      "id": "800000112103",
+      "reference": "112103",
+      "name": "BULTO PARA LAPTOP XTECH BRISTOL 15.6″ TIPO MOCHILA, NEGRO CON DETALLES NEGROS (XTB-212BK)",
+      "spec": "",
+      "price": 1000.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112103/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/745589d6e6ffe4b78a16.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/d9e9f509-d90d-4b7b-8e6e-c4896b0718b3.png"
+    },
+    {
+      "id": "800000112104",
+      "reference": "112104",
+      "name": "BULTO DE NOTEBOOK TIPO MOCHILA XTECH URBANPRO 15.6″ CON DETALLES NEGROS (XTB-224)",
+      "spec": "",
+      "price": 1200.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112104/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/1ca1192cf2ab9313792e.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/179ee382-c8b4-4eff-bc32-4437186cb827.png"
+    },
+    {
+      "id": "800000112105",
+      "reference": "112105",
+      "name": "SOPLADORA Y ASPIRADORA XTECH BLITZAIR, INALAMBRICO, 60,000 RPM, BATERIA 3600 MAH (2X 2000 MAH) PARA MULTIPLES USOS, CARROS, JUGUETES INFLABLES, ACCESORIOS DE COMPUTADORAS",
+      "spec": "",
+      "price": 2100.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112105/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/11eeee7fa38eaed45374.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/5607626c-a071-4f9a-92c2-ef4df085c686.png"
+    },
+    {
+      "id": "800000112107",
+      "reference": "112107",
+      "name": "ADAPTADOR XTECH USB TYPE C, A VGA HEMBRA Y HDMI (XTC-542)",
+      "spec": "",
+      "price": 600.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112107/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/f5c619e65008b6cc6305.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/8c0c1c0a-71b9-4664-91bc-9c26d4347b98.png"
+    },
+    {
+      "id": "800000112109",
+      "reference": "112109",
+      "name": "SWITCH HDMI XTECH, HDMI 2.1, 2 ENTRADAS – 1 SALIDA (2 EQUIPOS – 1 MONITOR O TV), 8K@60HZ, SOPORTE DE DYNAMIC HDR, EARC Y VRR",
+      "spec": "",
+      "price": 700.0,
+      "stock": true,
+      "specifications": [],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112109/"
+      ],
+      "stockQuantity": 40,
+      "stockText": "40 disponibles",
+      "image": "img/catalogo/8c1c526505bfadbdc5c3.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Xtech",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "",
+      "specificationsUpdated": "2026-12-03T12:20:45+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/12/c02d5ec6-115c-4e20-a71a-8a47b1c7cc8d.png"
     }
   ],
-  "updated": "2026-12-02T07:37:16+00:00"
+  "updated": "2026-12-03T12:20:46+00:00"
 }
