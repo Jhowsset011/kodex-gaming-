@@ -1,6 +1,6 @@
 {
   "source": "Nexcom — API pública (sku = referencia)",
-  "count": 911,
+  "count": 916,
   "products": [
     {
       "id": "19182",
@@ -34965,7 +34965,7 @@
       "name": "Batería Lifepo4 16 Kwh 51.2V 314Ah",
       "spec": "Batería de litio ferrofosfato (LiFePO4) con capacidad de almacenamiento de 16 kWh, voltaje nominal de 51.2 V y 314 Ah.",
       "price": 150100.0,
-      "stock": false,
+      "stock": true,
       "specifications": [
         {
           "label": "Tecnología",
@@ -34992,8 +34992,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/110979/"
       ],
-      "stockQuantity": 0,
-      "stockText": "Agotado",
+      "stockQuantity": 6,
+      "stockText": "6 disponibles",
       "image": "img/catalogo/edd2febec192e8595ad2.webp",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -35002,8 +35002,7 @@
       "subcategory": "Otros accesorios",
       "description": "<p>🔋 <strong>Tecnología:</strong> LiFePO4</p>\n<p>⚡ <strong>Capacidad de energía:</strong> 16 kWh</p>\n<p>🔌 <strong>Voltaje nominal:</strong> 51.2 V</p>\n<p>🔋 <strong>Capacidad de corriente:</strong> 314 Ah</p>\n<p>🏷️ <strong>SKU:</strong> 110979</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/bateria-lifepo4-16-kwh-51-2v-314ah.webp",
-      "specificationsUpdated": "2026-10-27T15:46:52+00:00",
-      "sourceUnavailable": true
+      "specificationsUpdated": "2026-10-27T15:46:52+00:00"
     },
     {
       "id": "800000111094",
@@ -49727,7 +49726,249 @@
       "specificationsUpdated": "2026-12-04T18:48:02+00:00",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/11/3e568fab-9e41-4670-8b9c-d33738cf6a0f.png",
       "sourceUnavailable": true
+    },
+    {
+      "id": "800000110980",
+      "reference": "110980",
+      "name": "Batería De Litio Fla24171-Eu 25.6V 171Ah 4.4Kwh",
+      "spec": "Batería de litio modelo FLA24171-EU con especificaciones técnicas de 25.6V, capacidad de 171Ah y energía total de 4.4kWh.",
+      "price": 55200.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo de batería",
+          "value": "Litio"
+        },
+        {
+          "label": "Modelo",
+          "value": "FLA24171-EU"
+        },
+        {
+          "label": "Voltaje",
+          "value": "25.6V"
+        },
+        {
+          "label": "Capacidad",
+          "value": "171Ah"
+        },
+        {
+          "label": "Energía",
+          "value": "4.4 kWh"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/110980/"
+      ],
+      "stockQuantity": 31,
+      "stockText": "31 disponibles",
+      "image": "img/catalogo/c9b30768ec244dc96558.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Genérico",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>⚙️ <strong>Tipo de batería:</strong> Litio</p>\n<p>🔋 <strong>Modelo:</strong> FLA24171-EU</p>\n<p>⚡ <strong>Voltaje:</strong> 25.6V</p>\n<p>🪫 <strong>Capacidad:</strong> 171Ah</p>\n<p>🔌 <strong>Energía:</strong> 4.4 kWh</p>",
+      "model": "FLA24171-EU",
+      "specificationsUpdated": "2026-12-06T18:35:12+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/09/9805682e-c5e7-4b29-ba2f-6dad45e3a294.png"
+    },
+    {
+      "id": "800000111674",
+      "reference": "111674",
+      "name": "Batería De Litio Fla48100 51.2V 100Ah 5.12Kwh",
+      "spec": "Batería de litio modelo FLA48100 con voltaje nominal de 51.2V, capacidad de 100Ah y acumulación de energía de 5.12kWh.",
+      "price": 62500.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo",
+          "value": "Batería de litio"
+        },
+        {
+          "label": "Modelo",
+          "value": "FLA48100"
+        },
+        {
+          "label": "Voltaje",
+          "value": "51.2V"
+        },
+        {
+          "label": "Capacidad",
+          "value": "100Ah"
+        },
+        {
+          "label": "Energía",
+          "value": "5.12kWh"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/111674/"
+      ],
+      "stockQuantity": 35,
+      "stockText": "35 disponibles",
+      "image": "img/catalogo/d8514231970484e2635b.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Genérico",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>🔋 <strong>Tipo:</strong> Batería de litio</p>\n<p>🏷️ <strong>Modelo:</strong> FLA48100</p>\n<p>⚡ <strong>Voltaje:</strong> 51.2V</p>\n<p>🔋 <strong>Capacidad:</strong> 100Ah</p>\n<p>⚡ <strong>Energía:</strong> 5.12kWh</p>",
+      "model": "FLA48100",
+      "specificationsUpdated": "2026-12-06T18:35:12+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/09/6556146d-d069-4f61-bed8-3e4fca6c311b.png"
+    },
+    {
+      "id": "800000111675",
+      "reference": "111675",
+      "name": "Batería De Litio Fla48460-Eu 51.2V 460Ah 23.5Kwh",
+      "spec": "Batería de litio modelo FLA48460-EU con voltaje nominal de 51.2V, capacidad de 460Ah y energía de 23.5kWh.",
+      "price": 243300.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo de batería",
+          "value": "Litio"
+        },
+        {
+          "label": "Modelo",
+          "value": "FLA48460-EU"
+        },
+        {
+          "label": "Voltaje nominal",
+          "value": "51.2V"
+        },
+        {
+          "label": "Capacidad",
+          "value": "460Ah"
+        },
+        {
+          "label": "Energía",
+          "value": "23.5kWh"
+        },
+        {
+          "label": "SKU",
+          "value": "111675"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/111675/"
+      ],
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
+      "image": "img/catalogo/4d145bff0dafa651f710.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Genérico",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>🔋 <strong>Tipo de batería:</strong> Litio</p>\n<p>🏷️ <strong>Modelo:</strong> FLA48460-EU</p>\n<p>⚡ <strong>Voltaje nominal:</strong> 51.2V</p>\n<p>📊 <strong>Capacidad:</strong> 460Ah</p>\n<p>💡 <strong>Energía:</strong> 23.5kWh</p>\n<p>🔢 <strong>SKU:</strong> 111675</p>",
+      "model": "FLA48460-EU",
+      "specificationsUpdated": "2026-12-06T18:35:12+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/09/a0b59f55-b500-4b73-84b9-620f36a07392.png"
+    },
+    {
+      "id": "800000111676",
+      "reference": "111676",
+      "name": "Batería De Litio Fla48280-Eu 51.2V 280Ah 14.3Kwh",
+      "spec": "Batería de litio modelo FLA48280-EU con voltaje nominal de 51.2V, capacidad de 280Ah y energía de 14.3kWh.",
+      "price": 140300.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Modelo",
+          "value": "FLA48280-EU"
+        },
+        {
+          "label": "Tipo de batería",
+          "value": "Litio"
+        },
+        {
+          "label": "Voltaje nominal",
+          "value": "51.2V"
+        },
+        {
+          "label": "Capacidad",
+          "value": "280Ah"
+        },
+        {
+          "label": "Energía",
+          "value": "14.3kWh"
+        },
+        {
+          "label": "SKU",
+          "value": "111676"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/111676/"
+      ],
+      "stockQuantity": 2,
+      "stockText": "2 disponibles",
+      "image": "img/catalogo/6bfa679c1019d3f27fc0.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Genérico",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>🏷️ <strong>Modelo:</strong> FLA48280-EU</p>\n<p>🔋 <strong>Tipo de batería:</strong> Litio</p>\n<p>⚡ <strong>Voltaje nominal:</strong> 51.2V</p>\n<p>🪫 <strong>Capacidad:</strong> 280Ah</p>\n<p>💡 <strong>Energía:</strong> 14.3kWh</p>\n<p>🔢 <strong>SKU:</strong> 111676</p>",
+      "model": "FLA48280-EU",
+      "specificationsUpdated": "2026-12-06T18:35:12+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/09/9ea7ad86-fee1-47cc-9b47-c733c46acf1c.png"
+    },
+    {
+      "id": "800000111678",
+      "reference": "111678",
+      "name": "Batería De Litio Fla48171-Eu 51.2V 171Ah 8.8Kwh",
+      "spec": "Batería de litio modelo FLA48171-EU con voltaje nominal de 51.2V, capacidad de 171Ah y almacenamiento de energía de 8.8kWh.",
+      "price": 98200.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo",
+          "value": "Litio"
+        },
+        {
+          "label": "Modelo",
+          "value": "FLA48171-EU"
+        },
+        {
+          "label": "Voltaje",
+          "value": "51.2V"
+        },
+        {
+          "label": "Capacidad",
+          "value": "171Ah"
+        },
+        {
+          "label": "Capacidad de energía",
+          "value": "8.8kWh"
+        },
+        {
+          "label": "SKU",
+          "value": "111678"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/111678/"
+      ],
+      "stockQuantity": 5,
+      "stockText": "5 disponibles",
+      "image": "img/catalogo/0de532ddcfe28b149a6a.png",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Genérico",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>🔋 <strong>Tipo:</strong> Litio</p>\n<p>🏷️ <strong>Modelo:</strong> FLA48171-EU</p>\n<p>⚡ <strong>Voltaje:</strong> 51.2V</p>\n<p>🪫 <strong>Capacidad:</strong> 171Ah</p>\n<p>💡 <strong>Capacidad de energía:</strong> 8.8kWh</p>\n<p>🔢 <strong>SKU:</strong> 111678</p>",
+      "model": "FLA48171-EU",
+      "specificationsUpdated": "2026-12-06T18:35:12+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/09/d6a09ce3-5cf0-47d3-bf11-80ddfe1408cf.png"
     }
   ],
-  "updated": "2026-12-05T18:40:04+00:00"
+  "updated": "2026-12-06T18:35:12+00:00"
 }
