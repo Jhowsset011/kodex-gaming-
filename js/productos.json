@@ -1,6 +1,6 @@
 {
   "source": "Nexcom — API pública (sku = referencia)",
-  "count": 921,
+  "count": 930,
   "products": [
     {
       "id": "19182",
@@ -272,8 +272,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 166,
-      "stockText": "166 disponibles",
+      "stockQuantity": 164,
+      "stockText": "164 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -335,8 +335,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 105,
-      "stockText": "105 disponibles",
+      "stockQuantity": 102,
+      "stockText": "102 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -1190,8 +1190,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 130,
-      "stockText": "130 disponibles",
+      "stockQuantity": 129,
+      "stockText": "129 disponibles",
       "model": "DTXG2/256GB",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1282,8 +1282,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 1,
-      "stockText": "1 disponibles",
+      "stockQuantity": 26,
+      "stockText": "26 disponibles",
       "model": "Data Traveler Exodia",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1605,8 +1605,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 1001,
-      "stockText": "1001 disponibles",
+      "stockQuantity": 995,
+      "stockText": "995 disponibles",
       "model": "DataTraveler Exodia M",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -1769,8 +1769,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 19,
-      "stockText": "19 disponibles",
+      "stockQuantity": 17,
+      "stockText": "17 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -3479,8 +3479,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 129,
-      "stockText": "129 disponibles",
+      "stockQuantity": 131,
+      "stockText": "131 disponibles",
       "model": "xtk-160e",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -3525,8 +3525,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 166,
-      "stockText": "166 disponibles",
+      "stockQuantity": 156,
+      "stockText": "156 disponibles",
       "model": "xtk-160s",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -3706,8 +3706,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 59,
-      "stockText": "59 disponibles",
+      "stockQuantity": 46,
+      "stockText": "46 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -4044,8 +4044,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 7,
-      "stockText": "7 disponibles",
+      "stockQuantity": 6,
+      "stockText": "6 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -4378,8 +4378,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 437,
-      "stockText": "437 disponibles",
+      "stockQuantity": 432,
+      "stockText": "432 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -5598,8 +5598,8 @@
       ],
       "collections": [],
       "sourceCategory": "Disco Duro & Ssd",
-      "stockQuantity": 42,
-      "stockText": "42 disponibles",
+      "stockQuantity": 41,
+      "stockText": "41 disponibles",
       "model": "WD44PURZ",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -5694,8 +5694,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 25,
-      "stockText": "25 disponibles",
+      "stockQuantity": 18,
+      "stockText": "18 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -6099,8 +6099,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 32,
-      "stockText": "32 disponibles",
+      "stockQuantity": 31,
+      "stockText": "31 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -6156,8 +6156,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 202,
-      "stockText": "202 disponibles",
+      "stockQuantity": 205,
+      "stockText": "205 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -7259,8 +7259,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 237,
-      "stockText": "237 disponibles",
+      "stockQuantity": 235,
+      "stockText": "235 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -7381,7 +7381,7 @@
       "subcategory": "De escritorio",
       "brand": "Lenovo",
       "price": 7100.0,
-      "stock": true,
+      "stock": false,
       "image": "img/catalogo/2e3e983594141a288136.png",
       "sourceImage": "https://sis.omega.com.do/ProductImages/34ebc3ef-0d12-423a-9831-aee1914a4149.png",
       "description": "<p>📺 <strong>Tamaño:</strong> 22 pulgadas</p>\n<p>🖥️ <strong>Resolución:</strong> 1920 x 1080 Full HD</p>\n<p>🎨 <strong>Colores:</strong> 16.7 millones</p>\n<p>💡 <strong>Brillo:</strong> 300 nits</p>\n<p>⏱️ <strong>Tiempo de respuesta:</strong> 4 ms</p>\n<p>🔄 <strong>Frecuencia de actualización:</strong> 100 Hz</p>\n<p>🖲️ <strong>Conectividad:</strong> HDMI y VGA</p>\n<p>🛡️ <strong>Características:</strong> Tecnología IPS, anti-reflejo</p>\n<p>⚖️ <strong>Relación de contraste:</strong> 1500:1</p>\n<p>🖱️ <strong>Soporte:</strong> Inclinable y montaje VESA 100×100 mm</p>",
@@ -7433,9 +7433,10 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 4,
-      "stockText": "4 disponibles",
-      "specificationsUpdated": "2026-10-21T01:49:02+00:00"
+      "stockQuantity": 0,
+      "stockText": "Agotado",
+      "specificationsUpdated": "2026-10-21T01:49:02+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "29382",
@@ -7913,8 +7914,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 83,
-      "stockText": "83 disponibles",
+      "stockQuantity": 82,
+      "stockText": "82 disponibles",
       "model": "M170",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -8911,8 +8912,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 123,
-      "stockText": "123 disponibles",
+      "stockQuantity": 120,
+      "stockText": "120 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9012,8 +9013,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 102,
-      "stockText": "102 disponibles",
+      "stockQuantity": 100,
+      "stockText": "100 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9179,8 +9180,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 50,
-      "stockText": "50 disponibles",
+      "stockQuantity": 48,
+      "stockText": "48 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9389,8 +9390,8 @@
       ],
       "collections": [],
       "sourceCategory": "Monitor",
-      "stockQuantity": 34,
-      "stockText": "34 disponibles",
+      "stockQuantity": 31,
+      "stockText": "31 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -9767,8 +9768,8 @@
       ],
       "collections": [],
       "sourceCategory": "Memoria Usb",
-      "stockQuantity": 116,
-      "stockText": "116 disponibles",
+      "stockQuantity": 109,
+      "stockText": "109 disponibles",
       "model": "DataTraveler 70",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -9911,8 +9912,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 375,
-      "stockText": "375 disponibles",
+      "stockQuantity": 369,
+      "stockText": "369 disponibles",
       "model": "M170",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -10155,8 +10156,8 @@
       ],
       "collections": [],
       "sourceCategory": "Bocina",
-      "stockQuantity": 5,
-      "stockText": "5 disponibles",
+      "stockQuantity": 205,
+      "stockText": "205 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -10934,8 +10935,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 31,
-      "stockText": "31 disponibles",
+      "stockQuantity": 21,
+      "stockText": "21 disponibles",
       "model": "XTK-140S",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -11458,8 +11459,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Cases",
-      "stockQuantity": 463,
-      "stockText": "463 disponibles",
+      "stockQuantity": 460,
+      "stockText": "460 disponibles",
       "model": "AGI-C015",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -12132,8 +12133,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 68,
-      "stockText": "68 disponibles",
+      "stockQuantity": 69,
+      "stockText": "69 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -15772,8 +15773,8 @@
       ],
       "collections": [],
       "sourceCategory": "Mouse",
-      "stockQuantity": 81,
-      "stockText": "81 disponibles",
+      "stockQuantity": 91,
+      "stockText": "91 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -17283,8 +17284,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 26,
-      "stockText": "26 disponibles",
+      "stockQuantity": 24,
+      "stockText": "24 disponibles",
       "model": "MAG 245F X24",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -17792,8 +17793,8 @@
       ],
       "collections": [],
       "sourceCategory": "Abanico Para Cpu",
-      "stockQuantity": 7,
-      "stockText": "7 disponibles",
+      "stockQuantity": 4,
+      "stockText": "4 disponibles",
       "model": "MAG COREFROZR AA13",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -18427,8 +18428,8 @@
       ],
       "collections": [],
       "sourceCategory": "Cases",
-      "stockQuantity": 144,
-      "stockText": "144 disponibles",
+      "stockQuantity": 142,
+      "stockText": "142 disponibles",
       "model": "MAG PANO M110A",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -20713,8 +20714,8 @@
       ],
       "collections": [],
       "sourceCategory": "Power Supply",
-      "stockQuantity": 179,
-      "stockText": "179 disponibles",
+      "stockQuantity": 178,
+      "stockText": "178 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -21161,8 +21162,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 26,
-      "stockText": "26 disponibles",
+      "stockQuantity": 25,
+      "stockText": "25 disponibles",
       "model": "Forge GK320 Combo Red US",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -21605,8 +21606,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 28,
-      "stockText": "28 disponibles",
+      "stockQuantity": 24,
+      "stockText": "24 disponibles",
       "model": "C27G2",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -22335,8 +22336,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Gaming",
-      "stockQuantity": 129,
-      "stockText": "129 disponibles",
+      "stockQuantity": 120,
+      "stockText": "120 disponibles",
       "model": "LS24D366GANXZ",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -22415,8 +22416,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Gaming",
-      "stockQuantity": 9,
-      "stockText": "9 disponibles",
+      "stockQuantity": 7,
+      "stockText": "7 disponibles",
       "model": "LS27D366GANXZA",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -22723,8 +22724,8 @@
         "Zona Gamer"
       ],
       "sourceCategory": "Monitor",
-      "stockQuantity": 8,
-      "stockText": "8 disponibles",
+      "stockQuantity": 6,
+      "stockText": "6 disponibles",
       "model": "G242L E14",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -23594,8 +23595,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 90,
-      "stockText": "90 disponibles",
+      "stockQuantity": 88,
+      "stockText": "88 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -23663,8 +23664,8 @@
       ],
       "collections": [],
       "sourceCategory": "Teclados",
-      "stockQuantity": 82,
-      "stockText": "82 disponibles",
+      "stockQuantity": 81,
+      "stockText": "81 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -24984,8 +24985,8 @@
       ],
       "collections": [],
       "sourceCategory": "Audifono Con Microfono",
-      "stockQuantity": 564,
-      "stockText": "564 disponibles",
+      "stockQuantity": 521,
+      "stockText": "521 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -25180,8 +25181,8 @@
       ],
       "collections": [],
       "sourceCategory": "Camara Web",
-      "stockQuantity": 354,
-      "stockText": "354 disponibles",
+      "stockQuantity": 353,
+      "stockText": "353 disponibles",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
     {
@@ -25399,8 +25400,8 @@
       ],
       "collections": [],
       "sourceCategory": "Electros",
-      "stockQuantity": 6,
-      "stockText": "6 disponibles",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "model": "TM30",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -28675,8 +28676,8 @@
       ],
       "collections": [],
       "sourceCategory": "Bocina",
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 1,
+      "stockText": "1 disponibles",
       "model": "JBL Go 5",
       "specificationsUpdated": "2026-10-21T01:49:02+00:00"
     },
@@ -29972,8 +29973,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/87676/"
       ],
-      "stockQuantity": 151,
-      "stockText": "151 disponibles",
+      "stockQuantity": 145,
+      "stockText": "145 disponibles",
       "image": "img/catalogo/28da9d9cac465c6f1cfe.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -30214,8 +30215,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/106199/"
       ],
-      "stockQuantity": 91,
-      "stockText": "91 disponibles",
+      "stockQuantity": 89,
+      "stockText": "89 disponibles",
       "image": "img/catalogo/9cf20fff0e0a8ceff8c2.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -30260,8 +30261,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/106200/"
       ],
-      "stockQuantity": 98,
-      "stockText": "98 disponibles",
+      "stockQuantity": 96,
+      "stockText": "96 disponibles",
       "image": "img/catalogo/7b0c2b6e293ec00b4ab5.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31009,8 +31010,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/95746/"
       ],
-      "stockQuantity": 30,
-      "stockText": "30 disponibles",
+      "stockQuantity": 29,
+      "stockText": "29 disponibles",
       "image": "img/catalogo/b01eae7d0a918e0bc71d.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31112,8 +31113,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/96688/"
       ],
-      "stockQuantity": 12,
-      "stockText": "12 disponibles",
+      "stockQuantity": 8,
+      "stockText": "8 disponibles",
       "image": "img/catalogo/46e5127a34232bb633b3.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31843,8 +31844,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104944/"
       ],
-      "stockQuantity": 60,
-      "stockText": "60 disponibles",
+      "stockQuantity": 59,
+      "stockText": "59 disponibles",
       "image": "img/catalogo/514780ee0d8ac3560099.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -31939,8 +31940,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/105754/"
       ],
-      "stockQuantity": 38,
-      "stockText": "38 disponibles",
+      "stockQuantity": 35,
+      "stockText": "35 disponibles",
       "image": "img/catalogo/06c02d6683793df10e79.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -32783,8 +32784,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/106933/"
       ],
-      "stockQuantity": 230,
-      "stockText": "230 disponibles",
+      "stockQuantity": 200,
+      "stockText": "200 disponibles",
       "image": "img/catalogo/0c233d8f51e56ee37a13.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -33917,8 +33918,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/110776/"
       ],
-      "stockQuantity": 6,
-      "stockText": "6 disponibles",
+      "stockQuantity": 5,
+      "stockText": "5 disponibles",
       "image": "img/catalogo/b987f2ae2c9fbe323250.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -35563,7 +35564,7 @@
       "name": "Computadora Dell Pro Intel Core Ultra 5 16Gb Ram 512Gb SSD",
       "spec": "Computadora de escritorio Dell Pro equipada con procesador Intel Core Ultra 5 235 vPro, 16GB de memoria RAM DDR5 y 512GB SSD. Incluye teclado en español KB216 y garantía de 3 años.",
       "price": 107800.0,
-      "stock": true,
+      "stock": false,
       "specifications": [
         {
           "label": "Modelo",
@@ -35590,8 +35591,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111356/"
       ],
-      "stockQuantity": 2,
-      "stockText": "2 disponibles",
+      "stockQuantity": 0,
+      "stockText": "Agotado",
       "image": "img/catalogo/b7b1948368ec5def55e5.png",
       "sourceCategory": "",
       "category": "Computadoras",
@@ -35601,7 +35602,8 @@
       "description": "<p>💻 <strong>Modelo:</strong> Dell Pro</p>\n<p>🧠 <strong>Procesador:</strong> Intel Core Ultra 5 235 vPro</p>\n<p>⚡ <strong>Memoria RAM:</strong> 16GB DDR5</p>\n<p>💾 <strong>Almacenamiento:</strong> 512GB SSD</p>\n<p>⌨️ <strong>Teclado:</strong> Español con cable KB216</p>\n<p>🛡️ <strong>Garantía:</strong> 3 años</p>",
       "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/09/1200588e-c129-499b-9d7f-ca850148f7d6.png",
       "model": "Dell Pro",
-      "specificationsUpdated": "2026-10-28T16:28:59+00:00"
+      "specificationsUpdated": "2026-10-28T16:28:59+00:00",
+      "sourceUnavailable": true
     },
     {
       "id": "80000060882",
@@ -35748,7 +35750,7 @@
       "reference": "93053",
       "name": "Toner Negro Hp 151A W1510A 3050 Páginas Laserjet 4003 4102 4103",
       "spec": "Toner negro HP 151A W1510A para impresoras LaserJet con rendimiento de 3,050 páginas.",
-      "price": 10500.0,
+      "price": 11000.0,
       "stock": true,
       "specifications": [
         {
@@ -35776,8 +35778,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/93053/"
       ],
-      "stockQuantity": 99,
-      "stockText": "99 disponibles",
+      "stockQuantity": 92,
+      "stockText": "92 disponibles",
       "image": "img/catalogo/91737c24628d2c0b75b1.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -35794,7 +35796,7 @@
       "reference": "95014",
       "name": "Toner Hp 230A W2300A Negro 2000 Paginas Laserjet",
       "spec": "Toner negro 230a para impresoras laserjet con capacidad de 2000 paginas",
-      "price": 8000.0,
+      "price": 8300.0,
       "stock": true,
       "specifications": [
         {
@@ -35822,8 +35824,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/95014/"
       ],
-      "stockQuantity": 170,
-      "stockText": "170 disponibles",
+      "stockQuantity": 191,
+      "stockText": "191 disponibles",
       "image": "img/catalogo/21d65de585cba65faa8d.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -36396,8 +36398,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/94293/"
       ],
-      "stockQuantity": 5,
-      "stockText": "5 disponibles",
+      "stockQuantity": 4,
+      "stockText": "4 disponibles",
       "image": "img/catalogo/a7e5e8fb9a88b1f2cf7b.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -36494,8 +36496,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/95271/"
       ],
-      "stockQuantity": 42,
-      "stockText": "42 disponibles",
+      "stockQuantity": 30,
+      "stockText": "30 disponibles",
       "image": "img/catalogo/7cbb7b8f7814b752dbcb.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -36598,8 +36600,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/110388/"
       ],
-      "stockQuantity": 28,
-      "stockText": "28 disponibles",
+      "stockQuantity": 31,
+      "stockText": "31 disponibles",
       "image": "img/catalogo/e3e529a08227ee8eeb8e.jpg",
       "sourceCategory": "",
       "category": "Computadoras",
@@ -36897,8 +36899,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111806/"
       ],
-      "stockQuantity": 14,
-      "stockText": "14 disponibles",
+      "stockQuantity": 13,
+      "stockText": "13 disponibles",
       "image": "img/catalogo/8428a77fa52febb2c53b.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -40260,8 +40262,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/107604/"
       ],
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 19,
+      "stockText": "19 disponibles",
       "image": "img/catalogo/2fed06311f3d1ba59d14.webp",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -41408,8 +41410,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111644/"
       ],
-      "stockQuantity": 15,
-      "stockText": "15 disponibles",
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
       "image": "img/catalogo/6f8f9ee34150d8ad4701.png",
       "sourceCategory": "",
       "category": "Monitores",
@@ -44559,8 +44561,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/104624/"
       ],
-      "stockQuantity": 40,
-      "stockText": "40 disponibles",
+      "stockQuantity": 39,
+      "stockText": "39 disponibles",
       "image": "img/catalogo/0d35ebec60d94832a8f0.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -45204,8 +45206,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111940/"
       ],
-      "stockQuantity": 27,
-      "stockText": "27 disponibles",
+      "stockQuantity": 28,
+      "stockText": "28 disponibles",
       "image": "img/catalogo/7c6b6a7d07bc23df0ce3.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -45310,8 +45312,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/111942/"
       ],
-      "stockQuantity": 19,
-      "stockText": "19 disponibles",
+      "stockQuantity": 17,
+      "stockText": "17 disponibles",
       "image": "img/catalogo/7c39ef976acd84076ad6.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -45683,8 +45685,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/90655/"
       ],
-      "stockQuantity": 22,
-      "stockText": "22 disponibles",
+      "stockQuantity": 14,
+      "stockText": "14 disponibles",
       "image": "img/catalogo/2540104dfdfad694df64.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -47390,8 +47392,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/87898/"
       ],
-      "stockQuantity": 14,
-      "stockText": "14 disponibles",
+      "stockQuantity": 13,
+      "stockText": "13 disponibles",
       "image": "img/catalogo/e39f8097cb8618174089.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -47583,8 +47585,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/94823/"
       ],
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 10,
+      "stockText": "10 disponibles",
       "image": "img/catalogo/d1184e5f5d8841720df8.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -47761,8 +47763,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/109464/"
       ],
-      "stockQuantity": 40,
-      "stockText": "40 disponibles",
+      "stockQuantity": 25,
+      "stockText": "25 disponibles",
       "image": "img/catalogo/2f99c0c7b1935c8341b3.jpg",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -48079,8 +48081,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112079/"
       ],
-      "stockQuantity": 30,
-      "stockText": "30 disponibles",
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
       "image": "img/catalogo/6653ce0b0748216678d3.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -48129,8 +48131,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112081/"
       ],
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
       "image": "img/catalogo/d24b484182c21f2230fd.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -48175,8 +48177,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112082/"
       ],
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 10,
+      "stockText": "10 disponibles",
       "image": "img/catalogo/500e1e820b2b3cd6712e.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -48847,8 +48849,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112096/"
       ],
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 10,
+      "stockText": "10 disponibles",
       "image": "img/catalogo/9064bf12429d928ff881.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -48897,8 +48899,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112097/"
       ],
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 10,
+      "stockText": "10 disponibles",
       "image": "img/catalogo/d79fd5e546b84e0de46c.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -49084,8 +49086,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112101/"
       ],
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
       "image": "img/catalogo/02f49d6c8ac4fd7685b5.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -49185,8 +49187,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112103/"
       ],
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
       "image": "img/catalogo/745589d6e6ffe4b78a16.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -49235,8 +49237,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/112104/"
       ],
-      "stockQuantity": 20,
-      "stockText": "20 disponibles",
+      "stockQuantity": 10,
+      "stockText": "10 disponibles",
       "image": "img/catalogo/1ca1192cf2ab9313792e.png",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -49568,8 +49570,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/96928/"
       ],
-      "stockQuantity": 31,
-      "stockText": "31 disponibles",
+      "stockQuantity": 34,
+      "stockText": "34 disponibles",
       "image": "img/catalogo/b15a839aa348041b4c35.webp",
       "sourceCategory": "",
       "category": "Periféricos",
@@ -49679,8 +49681,8 @@
       "specificationSources": [
         "https://nexcomtienda.com.do/item/107208/"
       ],
-      "stockQuantity": 100,
-      "stockText": "100 disponibles",
+      "stockQuantity": 90,
+      "stockText": "90 disponibles",
       "image": "img/catalogo/256857652ce4efb9b0a2.png",
       "sourceCategory": "",
       "category": "Almacenamiento",
@@ -50080,8 +50082,8 @@
       "collections": [],
       "subcategory": "Otros accesorios",
       "description": "<p>📄 <strong>Tipo:</strong> Document Scanner</p>\n<p>📏 <strong>Tamaño de escaneo:</strong> 8.5 in x 34 in</p>\n<p>🖼️ <strong>Resolución:</strong> 600 dpi x 600 dpi</p>\n<p>📑 <strong>Velocidad:</strong> Hasta 40 ppm (mono y color)</p>\n<p>📂 <strong>Alimentador automático:</strong> ADF 50 hojas</p>\n<p>🔄 <strong>Ciclo diario:</strong> Hasta 1000 escaneos por día</p>\n<p>🔌 <strong>Conectividad:</strong> USB 3.0</p>",
-      "specificationsUpdated": "2026-12-08T19:33:10+00:00",
-      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/b3a10822-b184-4702-827d-576e96eacb86.png"
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/b3a10822-b184-4702-827d-576e96eacb86.png",
+      "specificationsUpdated": "2026-12-08T19:33:10+00:00"
     },
     {
       "id": "80000090890",
@@ -50149,8 +50151,8 @@
       "collections": [],
       "subcategory": "Otros accesorios",
       "description": "<p><strong>🖨️ Tipo de dispositivo y funciones:</strong><br>🖨️ Impresora multifunción láser monocromo<br>📑 Funciones: impresión, copiado y escaneado<br>📥 Alimentador automático de documentos: hasta 40 hojas<br>🔁 Impresión automática a doble cara (dúplex)</p>\n<p><strong>📄 Tipos de papel y soportes:</strong><br>📦 Soporta papel común, rugoso, vitela, sobres, etiquetas, cartulina y postales<br>📄 Capacidad de entrada: hasta 150 hojas</p>\n<p><strong>⚙️ Rendimiento y velocidad:</strong><br>⚡ Velocidad de impresión en blanco y negro: hasta 29 ppm<br>📅 Ciclo mensual recomendado: hasta 20,000 páginas<br>🎯 Resolución de impresión: hasta 600 x 600 dpi (HP FastRes 1200)</p>\n<p><strong>📠 Escaneado:</strong><br>📷 Resolución óptica de escaneo: hasta 600 ppp<br>🗂️ Ideal para digitalizar documentos personales y empresariales</p>\n<p><strong>🌐 Conectividad y redes:</strong><br>🔌 Conexiones:<br>✔️ 1× USB 2.0 de alta velocidad<br>✔️ 1× Ethernet Fast 10/100<br>✔️ Wi-Fi 802.11 b/g/n<br>✔️ Bluetooth de bajo consumo<br>📱 Compatible con impresión móvil y redes de oficina</p>",
-      "specificationsUpdated": "2026-12-08T19:33:10+00:00",
-      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/a2ec3f38-55ba-4ebb-82a2-cb1b3c9f4fec-1.png"
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/a2ec3f38-55ba-4ebb-82a2-cb1b3c9f4fec-1.png",
+      "specificationsUpdated": "2026-12-08T19:33:10+00:00"
     },
     {
       "id": "80000092017",
@@ -50194,8 +50196,8 @@
       "collections": [],
       "subcategory": "Discos HDD",
       "description": "<p>💾 <strong>Capacidad:</strong> 8TB<br>🔌 <strong>Interfaz:</strong> SATA 6.0Gb/s<br>📐 <strong>Formato:</strong> 3.5″<br>⚙️ <strong>Velocidad de Rotación:</strong> 5400RPM<br>⚡ <strong>Memoria Caché:</strong> 256MB</p>",
-      "specificationsUpdated": "2026-12-08T19:33:10+00:00",
-      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/de101d74-c93a-47e3-bb1f-290abafc3f25-1.png"
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/de101d74-c93a-47e3-bb1f-290abafc3f25-1.png",
+      "specificationsUpdated": "2026-12-08T19:33:10+00:00"
     },
     {
       "id": "80000096831",
@@ -50239,9 +50241,446 @@
       "collections": [],
       "subcategory": "Discos HDD",
       "description": "<p>💾 <strong>Capacidad:</strong> 1TB</p>\n<p>🔌 <strong>Interfaz:</strong> USB-C, USB 3.2 Gen 2</p>\n<p>📏 <strong>Tamaño:</strong> Portátil, tamaño de bolsillo</p>\n<p>⚡ <strong>Velocidad de lectura:</strong> Hasta 1050 MB/s</p>\n<p>⚡ <strong>Velocidad de escritura:</strong> Hasta 1000 MB/s</p>",
-      "specificationsUpdated": "2026-12-08T19:33:10+00:00",
-      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/05/bdd7f857-2a48-43c3-9dd9-39414a0f98fb.png"
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/05/bdd7f857-2a48-43c3-9dd9-39414a0f98fb.png",
+      "specificationsUpdated": "2026-12-08T19:33:10+00:00"
+    },
+    {
+      "id": "800000104713",
+      "reference": "104713",
+      "name": "Disco Duro HDD Seagate SkyHawk 4TB 3.5″ SATA 5900RPM",
+      "spec": "Diseñado para videovigilancia continua, el Seagate SkyHawk de 4TB ofrece grabación estable, rendimiento óptimo y alta durabilidad para sistemas DVR/NVR. Refuerza tu sistema de seguridad con almacenamiento confiable. ¡Ordénalo hoy!",
+      "price": 15100.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Capacidad",
+          "value": "4TB"
+        },
+        {
+          "label": "Uso",
+          "value": "Videovigilancia"
+        },
+        {
+          "label": "Modelo",
+          "value": "Seagate SkyHawk"
+        },
+        {
+          "label": "Factor de forma",
+          "value": "3.5″"
+        },
+        {
+          "label": "Interfaz",
+          "value": "SATA 6Gb/s"
+        },
+        {
+          "label": "Velocidad de rotación",
+          "value": "5900RPM"
+        },
+        {
+          "label": "Memoria caché",
+          "value": "256MB"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/104713/"
+      ],
+      "stockQuantity": 250,
+      "stockText": "250 disponibles",
+      "image": "img/catalogo/1396620ea615c60cfc47.png",
+      "sourceCategory": "",
+      "category": "Almacenamiento",
+      "brand": "Seagate",
+      "collections": [],
+      "subcategory": "Discos HDD",
+      "description": "<p>💾 <strong>Capacidad:</strong> 4TB<br>🔍 <strong>Uso:</strong> Videovigilancia<br>🏷️ <strong>Modelo:</strong> Seagate SkyHawk<br>📐 <strong>Factor de forma:</strong> 3.5″<br>🔌 <strong>Interfaz:</strong> SATA 6Gb/s<br>⚙️ <strong>Velocidad de rotación:</strong> 5900RPM<br>🧠 <strong>Memoria caché:</strong> 256MB</p>",
+      "model": "Seagate SkyHawk",
+      "specificationsUpdated": "2026-12-08T21:48:33+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2025/11/Disco-Duro-Seagate-SkyHawk-4TB-3.5-SATA-5900RPM.png"
+    },
+    {
+      "id": "800000109910",
+      "reference": "109910",
+      "name": "Escritorio Eléctrico Ajustable Myo Sit-Delectbk Negro 1200X600Mm",
+      "spec": "Escritorio de altura ajustable con sistema de marco eléctrico en color negro, dimensiones de 1200 x 600 mm y base modelo SIT-DELECTBK.",
+      "price": 9100.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Marca",
+          "value": "MYO"
+        },
+        {
+          "label": "Dimensiones",
+          "value": "1200 x 600 mm"
+        },
+        {
+          "label": "Sistema",
+          "value": "Ajuste de altura con marco eléctrico"
+        },
+        {
+          "label": "Color",
+          "value": "Negro"
+        },
+        {
+          "label": "Modelo de base",
+          "value": "SIT-DELECTBK"
+        },
+        {
+          "label": "Presentación",
+          "value": "Suministrado en 2 cajas (base en caja aparte)"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/109910/"
+      ],
+      "stockQuantity": 100,
+      "stockText": "100 disponibles",
+      "image": "img/catalogo/1e0f911211a5c05959cc.png",
+      "sourceCategory": "",
+      "category": "Mobiliario",
+      "brand": "Myo",
+      "collections": [],
+      "subcategory": "Escritorios",
+      "description": "<p>🏷️ <strong>Marca:</strong> MYO</p>\n<p>📐 <strong>Dimensiones:</strong> 1200 x 600 mm</p>\n<p>⚙️ <strong>Sistema:</strong> Ajuste de altura con marco eléctrico</p>\n<p>🎨 <strong>Color:</strong> Negro</p>\n<p>🆔 <strong>Modelo de base:</strong> SIT-DELECTBK</p>\n<p>📦 <strong>Presentación:</strong> Suministrado en 2 cajas (base en caja aparte)</p>",
+      "specificationsUpdated": "2026-12-08T21:48:33+00:00",
+      "sourceImage": "https://nexcomtienda.com.do/wp-content/uploads/2026/07/e83a4cdc-c752-469c-b0a1-00714a66a466.png"
+    },
+    {
+      "id": "800000112252",
+      "reference": "112252",
+      "name": "Escritorio Movible Myo Para Laptop",
+      "spec": "Escritorio movible marca MYO diseñado para laptops, ideal para optimizar el espacio de trabajo con movilidad y practicidad.",
+      "price": 5500.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Marca",
+          "value": "MYO"
+        },
+        {
+          "label": "Tipo de producto",
+          "value": "Escritorio movible"
+        },
+        {
+          "label": "Uso recomendado",
+          "value": "Laptop"
+        },
+        {
+          "label": "SKU",
+          "value": "112252"
+        },
+        {
+          "label": "Categoría",
+          "value": "Laptops"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112252/"
+      ],
+      "stockQuantity": 20,
+      "stockText": "20 disponibles",
+      "image": "img/catalogo/sin-imagen.svg",
+      "sourceCategory": "",
+      "category": "Mobiliario",
+      "brand": "Myo",
+      "collections": [],
+      "subcategory": "Escritorios",
+      "description": "<p>🏷️ <strong>Marca:</strong> MYO</p>\n<p>📦 <strong>Tipo de producto:</strong> Escritorio movible</p>\n<p>💻 <strong>Uso recomendado:</strong> Laptop</p>\n<p>🔢 <strong>SKU:</strong> 112252</p>\n<p>📁 <strong>Categoría:</strong> Laptops</p>",
+      "specificationsUpdated": "2026-12-08T21:48:33+00:00"
+    },
+    {
+      "id": "800000112253",
+      "reference": "112253",
+      "name": "Escritorio Eléctrico Ajustable Myo Sit-Delectbk 1200X600Mm Negro",
+      "spec": "Escritorio de altura ajustable MYO equipado con marco eléctrico de dos motores en color negro. Posee unas dimensiones de 1200 x 600 mm.",
+      "price": 15700.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Marca",
+          "value": "MYO"
+        },
+        {
+          "label": "Modelo",
+          "value": "SIT-DELECTBK"
+        },
+        {
+          "label": "SKU",
+          "value": "112253"
+        },
+        {
+          "label": "Mecanismo",
+          "value": "Marco eléctrico de 2 motores"
+        },
+        {
+          "label": "Dimensiones",
+          "value": "1200 x 600 mm"
+        },
+        {
+          "label": "Color",
+          "value": "Negro"
+        },
+        {
+          "label": "Empaque",
+          "value": "2 cajas"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112253/"
+      ],
+      "stockQuantity": 15,
+      "stockText": "15 disponibles",
+      "image": "img/catalogo/sin-imagen.svg",
+      "sourceCategory": "",
+      "category": "Mobiliario",
+      "brand": "Myo",
+      "collections": [],
+      "subcategory": "Escritorios",
+      "description": "<p>🏷️ <strong>Marca:</strong> MYO</p>\n<p>📌 <strong>Modelo:</strong> SIT-DELECTBK</p>\n<p>🔢 <strong>SKU:</strong> 112253</p>\n<p>⚙️ <strong>Mecanismo:</strong> Marco eléctrico de 2 motores</p>\n<p>📐 <strong>Dimensiones:</strong> 1200 x 600 mm</p>\n<p>🎨 <strong>Color:</strong> Negro</p>\n<p>📦 <strong>Empaque:</strong> 2 cajas</p>",
+      "model": "SIT-DELECTBK",
+      "specificationsUpdated": "2026-12-08T21:48:33+00:00"
+    },
+    {
+      "id": "800000112254",
+      "reference": "112254",
+      "name": "Escritorio Eléctrico Myo 2 Motores Blanco 1200X600Mm Sit-Delectw",
+      "spec": "Escritorio de altura ajustable con marco eléctrico MYO de dos motores. Cuenta con superficie de 1200 x 600 mm en color blanco.",
+      "price": 15700.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Marca",
+          "value": "MYO"
+        },
+        {
+          "label": "Modelo",
+          "value": "SIT-DELECTW"
+        },
+        {
+          "label": "Mecanismo",
+          "value": "Marco eléctrico de dos motores"
+        },
+        {
+          "label": "Dimensiones",
+          "value": "1200 x 600 mm"
+        },
+        {
+          "label": "Color",
+          "value": "Blanco"
+        },
+        {
+          "label": "Funcionalidad",
+          "value": "Altura ajustable"
+        },
+        {
+          "label": "Empaque",
+          "value": "Presentación en 2 cajas (incluye base)"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112254/"
+      ],
+      "stockQuantity": 15,
+      "stockText": "15 disponibles",
+      "image": "img/catalogo/sin-imagen.svg",
+      "sourceCategory": "",
+      "category": "Mobiliario",
+      "brand": "Myo",
+      "collections": [],
+      "subcategory": "Escritorios",
+      "description": "<p>🏷️ <strong>Marca:</strong> MYO</p>\n<p>🔢 <strong>Modelo:</strong> SIT-DELECTW</p>\n<p>⚙️ <strong>Mecanismo:</strong> Marco eléctrico de dos motores</p>\n<p>📏 <strong>Dimensiones:</strong> 1200 x 600 mm</p>\n<p>🎨 <strong>Color:</strong> Blanco</p>\n<p>📐 <strong>Funcionalidad:</strong> Altura ajustable</p>\n<p>📦 <strong>Empaque:</strong> Presentación en 2 cajas (incluye base)</p>",
+      "model": "SIT-DELECTW",
+      "specificationsUpdated": "2026-12-08T21:48:33+00:00"
+    },
+    {
+      "id": "800000112259",
+      "reference": "112259",
+      "name": "Soporte Para Monitor Myo Mi2 Negro (Myo-2Gmomitbk)",
+      "spec": "Soporte para monitor MYO modelo MI2 en color negro. Referencia de fabricante MYO-2GMOMITBK.",
+      "price": 3000.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo de producto",
+          "value": "Soporte para monitor"
+        },
+        {
+          "label": "Marca",
+          "value": "MYO"
+        },
+        {
+          "label": "Modelo",
+          "value": "MI2"
+        },
+        {
+          "label": "Número de parte",
+          "value": "MYO-2GMOMITBK"
+        },
+        {
+          "label": "Color",
+          "value": "Negro"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112259/"
+      ],
+      "stockQuantity": 8,
+      "stockText": "8 disponibles",
+      "image": "img/catalogo/sin-imagen.svg",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Myo",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>🖥️ <strong>Tipo de producto:</strong> Soporte para monitor</p>\n<p>🏷️ <strong>Marca:</strong> MYO</p>\n<p>📌 <strong>Modelo:</strong> MI2</p>\n<p>🔢 <strong>Número de parte:</strong> MYO-2GMOMITBK</p>\n<p>🎨 <strong>Color:</strong> Negro</p>",
+      "model": "MI2",
+      "specificationsUpdated": "2026-12-08T21:48:33+00:00"
+    },
+    {
+      "id": "800000112262",
+      "reference": "112262",
+      "name": "Soporte Para Monitor Myo Ni2 Blanco (Myo-2Gmonitwt)",
+      "spec": "Soporte técnico para monitor marca MYO modelo NI2 en acabado color blanco, diseñado para la fijación y organización de pantallas.",
+      "price": 3000.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo de producto",
+          "value": "Soporte para monitor"
+        },
+        {
+          "label": "Marca",
+          "value": "MYO"
+        },
+        {
+          "label": "Modelo",
+          "value": "NI2 (MYO-2GMONITWT)"
+        },
+        {
+          "label": "Color",
+          "value": "Blanco"
+        },
+        {
+          "label": "Categoría",
+          "value": "Soportes"
+        },
+        {
+          "label": "SKU",
+          "value": "112262"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112262/"
+      ],
+      "stockQuantity": 8,
+      "stockText": "8 disponibles",
+      "image": "img/catalogo/sin-imagen.svg",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Myo",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>📌 <strong>Tipo de producto:</strong> Soporte para monitor</p>\n<p>🏷️ <strong>Marca:</strong> MYO</p>\n<p>🔢 <strong>Modelo:</strong> NI2 (MYO-2GMONITWT)</p>\n<p>🎨 <strong>Color:</strong> Blanco</p>\n<p>📂 <strong>Categoría:</strong> Soportes</p>\n<p>🆔 <strong>SKU:</strong> 112262</p>",
+      "model": "NI2 (MYO-2GMONITWT)",
+      "specificationsUpdated": "2026-12-08T21:48:33+00:00"
+    },
+    {
+      "id": "800000112263",
+      "reference": "112263",
+      "name": "Soporte Para Monitor Myo Ni1 Negro (Myo-1Gmonitbk)",
+      "spec": "Soporte para monitor marca MYO modelo NI1 (MYO-1GMONITBK) en color negro.",
+      "price": 1800.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo",
+          "value": "Soporte para monitor"
+        },
+        {
+          "label": "Marca",
+          "value": "MYO"
+        },
+        {
+          "label": "Modelo",
+          "value": "NI1"
+        },
+        {
+          "label": "Código de fabricante",
+          "value": "MYO-1GMONITBK"
+        },
+        {
+          "label": "Color",
+          "value": "Negro"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112263/"
+      ],
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
+      "image": "img/catalogo/sin-imagen.svg",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Myo",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>🖥️ <strong>Tipo:</strong> Soporte para monitor</p>\n<p>🏷️ <strong>Marca:</strong> MYO</p>\n<p>📌 <strong>Modelo:</strong> NI1</p>\n<p>🔢 <strong>Código de fabricante:</strong> MYO-1GMONITBK</p>\n<p>🎨 <strong>Color:</strong> Negro</p>",
+      "model": "NI1",
+      "specificationsUpdated": "2026-12-08T21:48:33+00:00"
+    },
+    {
+      "id": "800000112264",
+      "reference": "112264",
+      "name": "Soporte Para Monitor Myo Ni1 Blanco (Myo-1Gmonitwt)",
+      "spec": "Soporte para monitor de escritorio MYO modelo NI1 (MYO-1GMONITWT) en acabado color blanco.",
+      "price": 1800.0,
+      "stock": true,
+      "specifications": [
+        {
+          "label": "Tipo de producto",
+          "value": "Soporte para monitor"
+        },
+        {
+          "label": "Marca",
+          "value": "MYO"
+        },
+        {
+          "label": "Modelo",
+          "value": "NI1 (MYO-1GMONITWT)"
+        },
+        {
+          "label": "Color",
+          "value": "Blanco"
+        },
+        {
+          "label": "SKU",
+          "value": "112264"
+        }
+      ],
+      "features": [],
+      "specificationSources": [
+        "https://nexcomtienda.com.do/item/112264/"
+      ],
+      "stockQuantity": 12,
+      "stockText": "12 disponibles",
+      "image": "img/catalogo/sin-imagen.svg",
+      "sourceCategory": "",
+      "category": "Periféricos",
+      "brand": "Myo",
+      "collections": [],
+      "subcategory": "Otros accesorios",
+      "description": "<p>🖥️ <strong>Tipo de producto:</strong> Soporte para monitor</p>\n<p>🏷️ <strong>Marca:</strong> MYO</p>\n<p>📌 <strong>Modelo:</strong> NI1 (MYO-1GMONITWT)</p>\n<p>🎨 <strong>Color:</strong> Blanco</p>\n<p>🔢 <strong>SKU:</strong> 112264</p>",
+      "model": "NI1 (MYO-1GMONITWT)",
+      "specificationsUpdated": "2026-12-08T21:48:33+00:00"
     }
   ],
-  "updated": "2026-12-08T19:33:10+00:00"
+  "updated": "2026-12-08T21:48:33+00:00"
 }
