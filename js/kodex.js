@@ -208,6 +208,8 @@ function renderProducts(resetPage = true) {
     return sort === 'price-asc' ? a.price - b.price : b.price - a.price;
   });
   if (sort === 'name') list.sort((a,b) => a.name.localeCompare(b.name, 'es'));
+  // Disponibles primero, agotados al final; se conserva el orden elegido dentro de cada grupo.
+  list.sort((a,b) => Number(canOrder(b)) - Number(canOrder(a)));
   const totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
   currentPage = Math.min(currentPage, totalPages);
   const start = (currentPage - 1) * PAGE_SIZE;

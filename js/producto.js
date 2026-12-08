@@ -46,7 +46,7 @@ function renderProductPage() {
   if (view.dataset.prerendered === product.id) {
     const stockValue = $('#product-view .product-stock span');
     if (stockValue) stockValue.textContent = stockLabel(product);
-    const related = products.filter(item => item.category === product.category && item.id !== product.id).slice(0, 3);
+    const related = products.filter(item => item.category === product.category && item.id !== product.id).sort((a,b) => Number(canOrder(b)) - Number(canOrder(a))).slice(0, 3);
     $('#related-products').innerHTML = related.map(productCard).join('');
     $('#related-section').hidden = !related.length;
     window.KodexPixel?.viewProduct(product);
@@ -90,7 +90,7 @@ function renderProductPage() {
     <div class="section-heading"><div><span class="eyebrow">CONOCE TU PRÓXIMO UPGRADE</span><h2 id="specifications-title">Descripción y características</h2></div></div>
     <div class="specifications-card">${paragraphs ? `<div class="product-description product-description-full">${paragraphs}</div>` : ''}${rows ? `<dl class="specifications-list">${rows}</dl>` : ''}${features.length ? `<div class="product-highlights"><h3>Lo más destacado</h3><ul class="product-features">${features.map(feature => `<li>${escapeHTML(feature)}</li>`).join('')}</ul></div>` : ''}${!rows && !features.length && !description && !product.specificationNote ? '<p class="specification-note">Consulta los detalles de este producto con nuestro equipo.</p>' : ''}${product.specificationNote ? `<p class="specification-note">${escapeHTML(product.specificationNote)}</p>` : ''}${sources}</div>
   </section>`;
-  const related = products.filter(item => item.category === product.category && item.id !== product.id).slice(0, 3);
+  const related = products.filter(item => item.category === product.category && item.id !== product.id).sort((a,b) => Number(canOrder(b)) - Number(canOrder(a))).slice(0, 3);
   $('#related-products').innerHTML = related.map(productCard).join('');
   $('#related-section').hidden = !related.length;
   window.KodexPixel?.viewProduct(product);
